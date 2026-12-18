@@ -1,0 +1,37 @@
+event_id,event_name,event_type,venue_region,event_date,capacity,data_origin
+EVT-001,Secondary Schools Tournament #1,Secondary Schools Tournament,Auckland,2025-11-22,1200,synthetic
+EVT-002,Secondary Schools Tournament #2,Secondary Schools Tournament,Canterbury,2025-02-19,1200,synthetic
+EVT-003,Secondary Schools Tournament #3,Secondary Schools Tournament,Waikato,2025-03-10,1200,synthetic
+EVT-004,Secondary Schools Tournament #4,Secondary Schools Tournament,Auckland,2025-07-08,1200,synthetic
+EVT-005,Secondary Schools Tournament #5,Secondary Schools Tournament,Bay of Plenty,2025-08-15,1200,synthetic
+EVT-006,Secondary Schools Tournament #6,Secondary Schools Tournament,Canterbury,2025-08-13,1200,synthetic
+EVT-007,National Club Championship #1,National Club Championship,Southland,2025-08-27,1800,synthetic
+EVT-008,National Club Championship #2,National Club Championship,Canterbury,2025-10-16,1800,synthetic
+EVT-009,National Club Championship #3,National Club Championship,Nelson-Marlborough,2025-06-22,1800,synthetic
+EVT-010,National Club Championship #4,National Club Championship,Auckland,2025-08-27,1800,synthetic
+EVT-011,National Club Championship #5,National Club Championship,Bay of Plenty,2025-05-12,1800,synthetic
+EVT-012,National League Round #1,National League Round,Auckland,2025-07-23,2200,synthetic
+EVT-013,National League Round #2,National League Round,Otago,2025-10-12,2200,synthetic
+EVT-014,National League Round #3,National League Round,Nelson-Marlborough,2025-02-22,2200,synthetic
+EVT-015,National League Round #4,National League Round,Auckland,2025-09-25,2200,synthetic
+EVT-016,National League Round #5,National League Round,Northland,2025-09-24,2200,synthetic
+EVT-017,National League Round #6,National League Round,Auckland,2025-06-07,2200,synthetic
+EVT-018,National League Round #7,National League Round,Auckland,2025-11-26,2200,synthetic
+EVT-019,National League Round #8,National League Round,Canterbury,2025-07-19,2200,synthetic
+EVT-020,National League Round #9,National League Round,Taranaki,2025-03-03,2200,synthetic
+EVT-021,National League Round #10,National League Round,Wellington,2025-04-26,2200,synthetic
+EVT-022,National League Round #11,National League Round,Auckland,2025-09-09,2200,synthetic
+EVT-023,National League Round #12,National League Round,Auckland,2025-03-06,2200,synthetic
+EVT-024,National League Round #13,National League Round,Waikato,2025-06-04,2200,synthetic
+EVT-025,National League Round #14,National League Round,Waikato,2025-11-14,2200,synthetic
+EVT-026,International Test (home) #1,International Test (home),Wellington,2025-06-10,5000,synthetic
+EVT-027,International Test (home) #2,International Test (home),Auckland,2025-08-14,5000,synthetic
+EVT-028,International Test (home) #3,International Test (home),Auckland,2025-08-12,5000,synthetic
+EVT-029,International Test (home) #4,International Test (home),Wellington,2025-02-10,5000,synthetic
+EVT-030,International Test (home) #5,International Test (home),Canterbury,2025-07-24,5000,synthetic
+EVT-031,Junior Festival #1,Junior Festival,Manawatū-Whanganui,2025-06-23,800,synthetic
+EVT-032,Junior Festival #2,Junior Festival,Manawatū-Whanganui,2025-03-14,800,synthetic
+EVT-033,Junior Festival #3,Junior Festival,Auckland,2025-03-27,800,synthetic
+EVT-034,Junior Festival #4,Junior Festival,Wellington,2025-07-23,800,synthetic
+EVT-035,Junior Festival #5,Junior Festival,Manawatū-Whanganui,2025-07-18,800,synthetic
+EVT-036,Junior Festival #6,Junior Festival,Northland,2025-04-26,800,synthetic

@@ -1,0 +1,48 @@
+population_group,dimension,category,share,unweighted_base,base_note,data_origin
+adults_18_plus,age,18-24 years,0.367,142,,real
+adults_18_plus,age,35-49 years,0.331,142,,real
+adults_18_plus,age,25-34 years,0.263,142,,real
+adults_18_plus,age,50-64 years,0.039,142,,real
+adults_18_plus,gender,Male,0.811,142,,real
+adults_18_plus,gender,Female,0.189,142,,real
+adults_18_plus,region_rst,North Harbour,0.147,142,,real
+adults_18_plus,region_rst,Counties Manukau,0.146,142,,real
+adults_18_plus,region_rst,Canterbury,0.124,142,,real
+adults_18_plus,region_rst,Auckland,0.113,142,,real
+adults_18_plus,region_rst,Waikato,0.087,142,,real
+adults_18_plus,region_rst,Wellington,0.085,142,,real
+adults_18_plus,region_rst,Waitakere,0.058,142,,real
+adults_18_plus,region_rst,Bay of Plenty,0.057,142,,real
+adults_18_plus,region_rst,Tasman,0.041,142,,real
+adults_18_plus,region_rst,Hawkes Bay,0.039,142,,real
+adults_18_plus,region_rst,Otago,0.036,142,,real
+adults_18_plus,region_rst,Taranaki,0.023,142,,real
+adults_18_plus,region_rst,Northland,0.018,142,,real
+adults_18_plus,region_rst,Whanganui,0.018,142,,real
+adults_18_plus,region_rst,Gisborne,0.004,142,,real
+adults_18_plus,region_rst,Manawatu,0.004,142,,real
+adults_18_plus,region_rst,Southland,0.002,142,,real
+young_people_5_17,age,12 to 14 years,0.421,695,,real
+young_people_5_17,age,8 to 11 years,0.327,695,,real
+young_people_5_17,age,15 to 17 years,0.169,695,,real
+young_people_5_17,age,5 to 7 years,0.084,695,,real
+young_people_5_17,gender,Male,0.75,695,,real
+young_people_5_17,gender,Female,0.246,695,,real
+young_people_5_17,gender,Gender diverse,0.004,695,,real
+young_people_5_17,region_rst,Sport Canterbury,0.123,695,,real
+young_people_5_17,region_rst,Harbour Sport,0.114,695,,real
+young_people_5_17,region_rst,Counties Manukau Sport,0.108,695,,real
+young_people_5_17,region_rst,Sport Wellington,0.106,695,,real
+young_people_5_17,region_rst,Sport Waikato,0.103,695,,real
+young_people_5_17,region_rst,Auckland,0.071,695,,real
+young_people_5_17,region_rst,Sport Bay of Plenty,0.059,695,,real
+young_people_5_17,region_rst,Sport Otago,0.055,695,,real
+young_people_5_17,region_rst,Sport Waitakere,0.051,695,,real
+young_people_5_17,region_rst,Sport Northland,0.038,695,,real
+young_people_5_17,region_rst,Sport Tasman,0.038,695,,real
+young_people_5_17,region_rst,Sport Hawkes Bay,0.033,695,,real
+young_people_5_17,region_rst,Sport Manawatu,0.033,695,,real
+young_people_5_17,region_rst,Sport Southland,0.021,695,,real
+young_people_5_17,region_rst,Sport Taranaki,0.02,695,,real
+young_people_5_17,region_rst,Sport Gisborne,0.015,695,,real
+young_people_5_17,region_rst,Sport Whanganui,0.01,695,,real

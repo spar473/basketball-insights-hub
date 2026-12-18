@@ -1,0 +1,13 @@
+category_id,category_name,category_type
+R1,Government & partner funding,Revenue
+R2,Sponsorship,Revenue
+R3,Participation levies & fees,Revenue
+R4,Ticketing,Revenue
+R5,Merchandise,Revenue
+R6,Other income,Revenue
+E1,Staffing,Expense
+E2,Events delivery,Expense
+E3,High performance programmes,Expense
+E4,Marketing & digital,Expense
+E5,Technology & platforms,Expense
+E6,Admin & governance,Expense

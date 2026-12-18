@@ -1,0 +1,13 @@
+category_type,category_name,budget_nzd,actual_nzd,variance_nzd,variance_pct,direction
+Revenue,Ticketing,1421470.0,1269170.0,-152300.0,-10.7,Unfavourable
+Revenue,Sponsorship,1100000.0,999880.0,-100120.0,-9.1,Unfavourable
+Revenue,Participation levies & fees,950000.0,991189.0,41189.0,4.3,Favourable
+Revenue,Merchandise,177750.0,169129.0,-8621.0,-4.9,Unfavourable
+Revenue,Government & partner funding,2300000.0,2293051.0,-6949.0,-0.3,Unfavourable
+Revenue,Other income,120000.0,119119.0,-881.0,-0.7,Unfavourable
+Expense,Marketing & digital,550000.0,494918.0,-55082.0,-10.0,Favourable
+Expense,Technology & platforms,420000.0,447577.0,27577.0,6.6,Unfavourable
+Expense,Events delivery,1050000.0,1073141.0,23141.0,2.2,Unfavourable
+Expense,Staffing,2100000.0,2108262.0,8262.0,0.4,Unfavourable
+Expense,High performance programmes,1300000.0,1292626.0,-7374.0,-0.6,Favourable
+Expense,Admin & governance,380000.0,381898.0,1898.0,0.5,Unfavourable

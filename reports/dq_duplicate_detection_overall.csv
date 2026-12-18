@@ -1,0 +1,2 @@
+scope,injected_copies,flagged,true_positives,recall,precision
+duplicate rules DQ01-DQ03 combined,736,739,733,0.9959239130434783,0.9918809201623816

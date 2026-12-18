@@ -1,0 +1,31 @@
+population_group,period,rank_among_ten,activity,rate,ci95_low,ci95_high,unweighted_base,data_origin
+adults_18_plus,last_12_months,1,Football/Soccer,0.06,0.0563,0.0637,15836,real
+adults_18_plus,last_12_months,2,Basketball,0.048,0.0447,0.0513,15836,real
+adults_18_plus,last_12_months,3,Netball,0.041,0.0379,0.0441,15836,real
+adults_18_plus,last_12_months,4,Touch,0.034,0.0312,0.0368,15836,real
+adults_18_plus,last_12_months,5,Cricket,0.031,0.0283,0.0337,15836,real
+adults_18_plus,last_12_months,6,Volleyball,0.028,0.0254,0.0306,15836,real
+adults_18_plus,last_12_months,7,Rugby,0.017,0.015,0.019,15836,real
+adults_18_plus,last_12_months,8,Hockey,0.014,0.0122,0.0158,15836,real
+adults_18_plus,last_12_months,9,Softball,0.006,0.0048,0.0072,15836,real
+adults_18_plus,last_12_months,10,Rugby league,0.005,0.0039,0.0061,15836,real
+adults_18_plus,last_7_days,1,Football/Soccer,0.021,0.0188,0.0232,15674,real
+adults_18_plus,last_7_days,2,Basketball,0.013,0.0112,0.0148,15674,real
+adults_18_plus,last_7_days,2,Netball,0.013,0.0112,0.0148,15674,real
+adults_18_plus,last_7_days,4,Cricket,0.007,0.0057,0.0083,15674,real
+adults_18_plus,last_7_days,4,Touch,0.007,0.0057,0.0083,15674,real
+adults_18_plus,last_7_days,6,Rugby,0.006,0.0048,0.0072,15674,real
+adults_18_plus,last_7_days,6,Volleyball,0.006,0.0048,0.0072,15674,real
+adults_18_plus,last_7_days,8,Hockey,0.005,0.0039,0.0061,15674,real
+adults_18_plus,last_7_days,9,Rugby league,0.002,0.0013,0.0027,15674,real
+adults_18_plus,last_7_days,9,Softball,0.002,0.0013,0.0027,15674,real
+young_people_5_17,last_7_days,1,Football/Soccer,0.187,0.177,0.197,5890,real
+young_people_5_17,last_7_days,2,Basketball,0.119,0.1107,0.1273,5890,real
+young_people_5_17,last_7_days,3,Netball,0.087,0.0798,0.0942,5890,real
+young_people_5_17,last_7_days,4,Rugby,0.08,0.0731,0.0869,5890,real
+young_people_5_17,last_7_days,5,Touch,0.068,0.0616,0.0744,5890,real
+young_people_5_17,last_7_days,6,Cricket,0.046,0.0407,0.0513,5890,real
+young_people_5_17,last_7_days,7,Hockey,0.044,0.0388,0.0492,5890,real
+young_people_5_17,last_7_days,8,Volleyball,0.041,0.0359,0.0461,5890,real
+young_people_5_17,last_7_days,9,Rugby league,0.018,0.0146,0.0214,5890,real
+young_people_5_17,last_7_days,10,Softball,0.014,0.011,0.017,5890,real

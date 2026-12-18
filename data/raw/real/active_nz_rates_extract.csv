@@ -1,0 +1,181 @@
+population_group,period,activity,year,rate,unweighted_base,ci95_low,ci95_high,is_team_ball_sport,source_sheet,source_cell
+young_people_5_17,last_7_days,Football/Soccer,2017,,6004.0,,,1,YoungPeople_Participation,YoungPeople_Participation!B193
+young_people_5_17,last_7_days,Football/Soccer,2018,0.188,5595.0,0.1778,0.1982,1,YoungPeople_Participation,YoungPeople_Participation!C193
+young_people_5_17,last_7_days,Football/Soccer,2019,0.165,4799.0,0.1545,0.1755,1,YoungPeople_Participation,YoungPeople_Participation!D193
+young_people_5_17,last_7_days,Football/Soccer,2021,0.146,4824.0,0.136,0.156,1,YoungPeople_Participation,YoungPeople_Participation!E193
+young_people_5_17,last_7_days,Football/Soccer,2022,0.172,4015.0,0.1603,0.1837,1,YoungPeople_Participation,YoungPeople_Participation!F193
+young_people_5_17,last_7_days,Football/Soccer,2023,0.187,5890.0,0.177,0.197,1,YoungPeople_Participation,YoungPeople_Participation!G193
+young_people_5_17,last_7_days,Basketball,2017,0.12,6004.0,0.1118,0.1282,1,YoungPeople_Participation,YoungPeople_Participation!B189
+young_people_5_17,last_7_days,Basketball,2018,0.127,5595.0,0.1183,0.1357,1,YoungPeople_Participation,YoungPeople_Participation!C189
+young_people_5_17,last_7_days,Basketball,2019,0.117,4799.0,0.1079,0.1261,1,YoungPeople_Participation,YoungPeople_Participation!D189
+young_people_5_17,last_7_days,Basketball,2021,0.111,4824.0,0.1021,0.1199,1,YoungPeople_Participation,YoungPeople_Participation!E189
+young_people_5_17,last_7_days,Basketball,2022,0.124,4015.0,0.1138,0.1342,1,YoungPeople_Participation,YoungPeople_Participation!F189
+young_people_5_17,last_7_days,Basketball,2023,0.119,5890.0,0.1107,0.1273,1,YoungPeople_Participation,YoungPeople_Participation!G189
+young_people_5_17,last_7_days,Netball,2017,0.113,6004.0,0.105,0.121,1,YoungPeople_Participation,YoungPeople_Participation!B188
+young_people_5_17,last_7_days,Netball,2018,0.101,5595.0,0.0931,0.1089,1,YoungPeople_Participation,YoungPeople_Participation!C188
+young_people_5_17,last_7_days,Netball,2019,0.105,4799.0,0.0963,0.1137,1,YoungPeople_Participation,YoungPeople_Participation!D188
+young_people_5_17,last_7_days,Netball,2021,0.092,4824.0,0.0838,0.1002,1,YoungPeople_Participation,YoungPeople_Participation!E188
+young_people_5_17,last_7_days,Netball,2022,0.084,4015.0,0.0754,0.0926,1,YoungPeople_Participation,YoungPeople_Participation!F188
+young_people_5_17,last_7_days,Netball,2023,0.087,5890.0,0.0798,0.0942,1,YoungPeople_Participation,YoungPeople_Participation!G188
+young_people_5_17,last_7_days,Rugby,2017,0.096,6004.0,0.0885,0.1035,1,YoungPeople_Participation,YoungPeople_Participation!B183
+young_people_5_17,last_7_days,Rugby,2018,0.096,5595.0,0.0883,0.1037,1,YoungPeople_Participation,YoungPeople_Participation!C183
+young_people_5_17,last_7_days,Rugby,2019,0.086,4799.0,0.0781,0.0939,1,YoungPeople_Participation,YoungPeople_Participation!D183
+young_people_5_17,last_7_days,Rugby,2021,0.072,4824.0,0.0647,0.0793,1,YoungPeople_Participation,YoungPeople_Participation!E183
+young_people_5_17,last_7_days,Rugby,2022,0.077,4015.0,0.0688,0.0852,1,YoungPeople_Participation,YoungPeople_Participation!F183
+young_people_5_17,last_7_days,Rugby,2023,0.08,5890.0,0.0731,0.0869,1,YoungPeople_Participation,YoungPeople_Participation!G183
+young_people_5_17,last_7_days,Touch,2017,0.081,6004.0,0.0741,0.0879,1,YoungPeople_Participation,YoungPeople_Participation!B185
+young_people_5_17,last_7_days,Touch,2018,0.079,5595.0,0.0719,0.0861,1,YoungPeople_Participation,YoungPeople_Participation!C185
+young_people_5_17,last_7_days,Touch,2019,0.089,4799.0,0.0809,0.0971,1,YoungPeople_Participation,YoungPeople_Participation!D185
+young_people_5_17,last_7_days,Touch,2021,0.069,4824.0,0.0618,0.0762,1,YoungPeople_Participation,YoungPeople_Participation!E185
+young_people_5_17,last_7_days,Touch,2022,0.063,4015.0,0.0555,0.0705,1,YoungPeople_Participation,YoungPeople_Participation!F185
+young_people_5_17,last_7_days,Touch,2023,0.068,5890.0,0.0616,0.0744,1,YoungPeople_Participation,YoungPeople_Participation!G185
+young_people_5_17,last_7_days,Rugby league,2017,0.023,6004.0,0.0192,0.0268,1,YoungPeople_Participation,YoungPeople_Participation!B184
+young_people_5_17,last_7_days,Rugby league,2018,0.024,5595.0,0.02,0.028,1,YoungPeople_Participation,YoungPeople_Participation!C184
+young_people_5_17,last_7_days,Rugby league,2019,0.023,4799.0,0.0188,0.0272,1,YoungPeople_Participation,YoungPeople_Participation!D184
+young_people_5_17,last_7_days,Rugby league,2021,0.022,4824.0,0.0179,0.0261,1,YoungPeople_Participation,YoungPeople_Participation!E184
+young_people_5_17,last_7_days,Rugby league,2022,0.011,4015.0,0.0078,0.0142,1,YoungPeople_Participation,YoungPeople_Participation!F184
+young_people_5_17,last_7_days,Rugby league,2023,0.018,5890.0,0.0146,0.0214,1,YoungPeople_Participation,YoungPeople_Participation!G184
+young_people_5_17,last_7_days,Cricket,2017,0.061,6004.0,0.0549,0.0671,1,YoungPeople_Participation,YoungPeople_Participation!B190
+young_people_5_17,last_7_days,Cricket,2018,0.066,5595.0,0.0595,0.0725,1,YoungPeople_Participation,YoungPeople_Participation!C190
+young_people_5_17,last_7_days,Cricket,2019,0.059,4799.0,0.0523,0.0657,1,YoungPeople_Participation,YoungPeople_Participation!D190
+young_people_5_17,last_7_days,Cricket,2021,0.055,4824.0,0.0486,0.0614,1,YoungPeople_Participation,YoungPeople_Participation!E190
+young_people_5_17,last_7_days,Cricket,2022,0.057,4015.0,0.0498,0.0642,1,YoungPeople_Participation,YoungPeople_Participation!F190
+young_people_5_17,last_7_days,Cricket,2023,0.046,5890.0,0.0407,0.0513,1,YoungPeople_Participation,YoungPeople_Participation!G190
+young_people_5_17,last_7_days,Hockey,2017,0.059,6004.0,0.053,0.065,1,YoungPeople_Participation,YoungPeople_Participation!B196
+young_people_5_17,last_7_days,Hockey,2018,0.06,5595.0,0.0538,0.0662,1,YoungPeople_Participation,YoungPeople_Participation!C196
+young_people_5_17,last_7_days,Hockey,2019,0.063,4799.0,0.0561,0.0699,1,YoungPeople_Participation,YoungPeople_Participation!D196
+young_people_5_17,last_7_days,Hockey,2021,0.055,4824.0,0.0486,0.0614,1,YoungPeople_Participation,YoungPeople_Participation!E196
+young_people_5_17,last_7_days,Hockey,2022,0.051,4015.0,0.0442,0.0578,1,YoungPeople_Participation,YoungPeople_Participation!F196
+young_people_5_17,last_7_days,Hockey,2023,0.044,5890.0,0.0388,0.0492,1,YoungPeople_Participation,YoungPeople_Participation!G196
+young_people_5_17,last_7_days,Volleyball,2017,0.034,6004.0,0.0294,0.0386,1,YoungPeople_Participation,YoungPeople_Participation!B198
+young_people_5_17,last_7_days,Volleyball,2018,0.028,5595.0,0.0237,0.0323,1,YoungPeople_Participation,YoungPeople_Participation!C198
+young_people_5_17,last_7_days,Volleyball,2019,0.037,4799.0,0.0317,0.0423,1,YoungPeople_Participation,YoungPeople_Participation!D198
+young_people_5_17,last_7_days,Volleyball,2021,0.055,4824.0,0.0486,0.0614,1,YoungPeople_Participation,YoungPeople_Participation!E198
+young_people_5_17,last_7_days,Volleyball,2022,0.038,4015.0,0.0321,0.0439,1,YoungPeople_Participation,YoungPeople_Participation!F198
+young_people_5_17,last_7_days,Volleyball,2023,0.041,5890.0,0.0359,0.0461,1,YoungPeople_Participation,YoungPeople_Participation!G198
+young_people_5_17,last_7_days,Softball,2017,0.029,6004.0,0.0248,0.0332,1,YoungPeople_Participation,YoungPeople_Participation!B202
+young_people_5_17,last_7_days,Softball,2018,0.021,5595.0,0.0172,0.0248,1,YoungPeople_Participation,YoungPeople_Participation!C202
+young_people_5_17,last_7_days,Softball,2019,0.021,4799.0,0.0169,0.0251,1,YoungPeople_Participation,YoungPeople_Participation!D202
+young_people_5_17,last_7_days,Softball,2021,0.021,4824.0,0.017,0.025,1,YoungPeople_Participation,YoungPeople_Participation!E202
+young_people_5_17,last_7_days,Softball,2022,0.024,4015.0,0.0193,0.0287,1,YoungPeople_Participation,YoungPeople_Participation!F202
+young_people_5_17,last_7_days,Softball,2023,0.014,5890.0,0.011,0.017,1,YoungPeople_Participation,YoungPeople_Participation!G202
+adults_18_plus,last_12_months,Football/Soccer,2017,0.066,27038.0,0.063,0.069,1,Adults_Participation,Adults_Participation!B128
+adults_18_plus,last_12_months,Football/Soccer,2018,0.07,25150.0,0.0668,0.0732,1,Adults_Participation,Adults_Participation!C128
+adults_18_plus,last_12_months,Football/Soccer,2019,0.071,21972.0,0.0676,0.0744,1,Adults_Participation,Adults_Participation!D128
+adults_18_plus,last_12_months,Football/Soccer,2021,0.061,23239.0,0.0579,0.0641,1,Adults_Participation,Adults_Participation!E128
+adults_18_plus,last_12_months,Football/Soccer,2022,0.062,15118.0,0.0582,0.0658,1,Adults_Participation,Adults_Participation!F128
+adults_18_plus,last_12_months,Football/Soccer,2023,0.06,15836.0,0.0563,0.0637,1,Adults_Participation,Adults_Participation!G128
+adults_18_plus,last_12_months,Basketball,2017,0.048,27038.0,0.0455,0.0505,1,Adults_Participation,Adults_Participation!B136
+adults_18_plus,last_12_months,Basketball,2018,0.051,25150.0,0.0483,0.0537,1,Adults_Participation,Adults_Participation!C136
+adults_18_plus,last_12_months,Basketball,2019,0.048,21972.0,0.0452,0.0508,1,Adults_Participation,Adults_Participation!D136
+adults_18_plus,last_12_months,Basketball,2021,0.059,23239.0,0.056,0.062,1,Adults_Participation,Adults_Participation!E136
+adults_18_plus,last_12_months,Basketball,2022,0.053,15118.0,0.0494,0.0566,1,Adults_Participation,Adults_Participation!F136
+adults_18_plus,last_12_months,Basketball,2023,0.048,15836.0,0.0447,0.0513,1,Adults_Participation,Adults_Participation!G136
+adults_18_plus,last_12_months,Netball,2017,0.049,27038.0,0.0464,0.0516,1,Adults_Participation,Adults_Participation!B135
+adults_18_plus,last_12_months,Netball,2018,0.046,25150.0,0.0434,0.0486,1,Adults_Participation,Adults_Participation!C135
+adults_18_plus,last_12_months,Netball,2019,0.051,21972.0,0.0481,0.0539,1,Adults_Participation,Adults_Participation!D135
+adults_18_plus,last_12_months,Netball,2021,0.048,23239.0,0.0453,0.0507,1,Adults_Participation,Adults_Participation!E135
+adults_18_plus,last_12_months,Netball,2022,0.042,15118.0,0.0388,0.0452,1,Adults_Participation,Adults_Participation!F135
+adults_18_plus,last_12_months,Netball,2023,0.041,15836.0,0.0379,0.0441,1,Adults_Participation,Adults_Participation!G135
+adults_18_plus,last_12_months,Rugby,2017,0.023,27038.0,0.0212,0.0248,1,Adults_Participation,Adults_Participation!B132
+adults_18_plus,last_12_months,Rugby,2018,0.024,25150.0,0.0221,0.0259,1,Adults_Participation,Adults_Participation!C132
+adults_18_plus,last_12_months,Rugby,2019,0.023,21972.0,0.021,0.025,1,Adults_Participation,Adults_Participation!D132
+adults_18_plus,last_12_months,Rugby,2021,0.022,23239.0,0.0201,0.0239,1,Adults_Participation,Adults_Participation!E132
+adults_18_plus,last_12_months,Rugby,2022,0.021,15118.0,0.0187,0.0233,1,Adults_Participation,Adults_Participation!F132
+adults_18_plus,last_12_months,Rugby,2023,0.017,15836.0,0.015,0.019,1,Adults_Participation,Adults_Participation!G132
+adults_18_plus,last_12_months,Touch,2017,0.048,27038.0,0.0455,0.0505,1,Adults_Participation,Adults_Participation!B133
+adults_18_plus,last_12_months,Touch,2018,0.047,25150.0,0.0444,0.0496,1,Adults_Participation,Adults_Participation!C133
+adults_18_plus,last_12_months,Touch,2019,0.046,21972.0,0.0432,0.0488,1,Adults_Participation,Adults_Participation!D133
+adults_18_plus,last_12_months,Touch,2021,0.039,23239.0,0.0365,0.0415,1,Adults_Participation,Adults_Participation!E133
+adults_18_plus,last_12_months,Touch,2022,0.036,15118.0,0.033,0.039,1,Adults_Participation,Adults_Participation!F133
+adults_18_plus,last_12_months,Touch,2023,0.034,15836.0,0.0312,0.0368,1,Adults_Participation,Adults_Participation!G133
+adults_18_plus,last_12_months,Rugby league,2017,0.006,27038.0,0.0051,0.0069,1,Adults_Participation,Adults_Participation!B134
+adults_18_plus,last_12_months,Rugby league,2018,0.007,25150.0,0.006,0.008,1,Adults_Participation,Adults_Participation!C134
+adults_18_plus,last_12_months,Rugby league,2019,0.007,21972.0,0.0059,0.0081,1,Adults_Participation,Adults_Participation!D134
+adults_18_plus,last_12_months,Rugby league,2021,0.008,23239.0,0.0069,0.0091,1,Adults_Participation,Adults_Participation!E134
+adults_18_plus,last_12_months,Rugby league,2022,0.006,15118.0,0.0048,0.0072,1,Adults_Participation,Adults_Participation!F134
+adults_18_plus,last_12_months,Rugby league,2023,0.005,15836.0,0.0039,0.0061,1,Adults_Participation,Adults_Participation!G134
+adults_18_plus,last_12_months,Cricket,2017,0.043,27038.0,0.0406,0.0454,1,Adults_Participation,Adults_Participation!B137
+adults_18_plus,last_12_months,Cricket,2018,0.043,25150.0,0.0405,0.0455,1,Adults_Participation,Adults_Participation!C137
+adults_18_plus,last_12_months,Cricket,2019,0.043,21972.0,0.0403,0.0457,1,Adults_Participation,Adults_Participation!D137
+adults_18_plus,last_12_months,Cricket,2021,0.044,23239.0,0.0414,0.0466,1,Adults_Participation,Adults_Participation!E137
+adults_18_plus,last_12_months,Cricket,2022,0.037,15118.0,0.034,0.04,1,Adults_Participation,Adults_Participation!F137
+adults_18_plus,last_12_months,Cricket,2023,0.031,15836.0,0.0283,0.0337,1,Adults_Participation,Adults_Participation!G137
+adults_18_plus,last_12_months,Hockey,2017,0.021,27038.0,0.0193,0.0227,1,Adults_Participation,Adults_Participation!B138
+adults_18_plus,last_12_months,Hockey,2018,0.02,25150.0,0.0183,0.0217,1,Adults_Participation,Adults_Participation!C138
+adults_18_plus,last_12_months,Hockey,2019,0.023,21972.0,0.021,0.025,1,Adults_Participation,Adults_Participation!D138
+adults_18_plus,last_12_months,Hockey,2021,0.019,23239.0,0.0172,0.0208,1,Adults_Participation,Adults_Participation!E138
+adults_18_plus,last_12_months,Hockey,2022,0.017,15118.0,0.0149,0.0191,1,Adults_Participation,Adults_Participation!F138
+adults_18_plus,last_12_months,Hockey,2023,0.014,15836.0,0.0122,0.0158,1,Adults_Participation,Adults_Participation!G138
+adults_18_plus,last_12_months,Volleyball,2017,0.027,27038.0,0.0251,0.0289,1,Adults_Participation,Adults_Participation!B146
+adults_18_plus,last_12_months,Volleyball,2018,0.03,25150.0,0.0279,0.0321,1,Adults_Participation,Adults_Participation!C146
+adults_18_plus,last_12_months,Volleyball,2019,0.027,21972.0,0.0249,0.0291,1,Adults_Participation,Adults_Participation!D146
+adults_18_plus,last_12_months,Volleyball,2021,0.034,23239.0,0.0317,0.0363,1,Adults_Participation,Adults_Participation!E146
+adults_18_plus,last_12_months,Volleyball,2022,0.031,15118.0,0.0282,0.0338,1,Adults_Participation,Adults_Participation!F146
+adults_18_plus,last_12_months,Volleyball,2023,0.028,15836.0,0.0254,0.0306,1,Adults_Participation,Adults_Participation!G146
+adults_18_plus,last_12_months,Softball,2017,0.009,27038.0,0.0079,0.0101,1,Adults_Participation,Adults_Participation!B145
+adults_18_plus,last_12_months,Softball,2018,0.009,25150.0,0.0078,0.0102,1,Adults_Participation,Adults_Participation!C145
+adults_18_plus,last_12_months,Softball,2019,0.007,21972.0,0.0059,0.0081,1,Adults_Participation,Adults_Participation!D145
+adults_18_plus,last_12_months,Softball,2021,0.01,23239.0,0.0087,0.0113,1,Adults_Participation,Adults_Participation!E145
+adults_18_plus,last_12_months,Softball,2022,0.006,15118.0,0.0048,0.0072,1,Adults_Participation,Adults_Participation!F145
+adults_18_plus,last_12_months,Softball,2023,0.006,15836.0,0.0048,0.0072,1,Adults_Participation,Adults_Participation!G145
+adults_18_plus,last_7_days,Football/Soccer,2017,0.021,26854.0,0.0193,0.0227,1,Adults_Participation,Adults_Participation!B239
+adults_18_plus,last_7_days,Football/Soccer,2018,0.024,24996.0,0.0221,0.0259,1,Adults_Participation,Adults_Participation!C239
+adults_18_plus,last_7_days,Football/Soccer,2019,0.022,21690.0,0.02,0.024,1,Adults_Participation,Adults_Participation!D239
+adults_18_plus,last_7_days,Football/Soccer,2021,0.02,23169.0,0.0182,0.0218,1,Adults_Participation,Adults_Participation!E239
+adults_18_plus,last_7_days,Football/Soccer,2022,0.022,14944.0,0.0196,0.0244,1,Adults_Participation,Adults_Participation!F239
+adults_18_plus,last_7_days,Football/Soccer,2023,0.021,15674.0,0.0188,0.0232,1,Adults_Participation,Adults_Participation!G239
+adults_18_plus,last_7_days,Basketball,2017,0.014,26854.0,0.0126,0.0154,1,Adults_Participation,Adults_Participation!B247
+adults_18_plus,last_7_days,Basketball,2018,0.013,24996.0,0.0116,0.0144,1,Adults_Participation,Adults_Participation!C247
+adults_18_plus,last_7_days,Basketball,2019,0.014,21690.0,0.0124,0.0156,1,Adults_Participation,Adults_Participation!D247
+adults_18_plus,last_7_days,Basketball,2021,0.015,23169.0,0.0134,0.0166,1,Adults_Participation,Adults_Participation!E247
+adults_18_plus,last_7_days,Basketball,2022,0.016,14944.0,0.014,0.018,1,Adults_Participation,Adults_Participation!F247
+adults_18_plus,last_7_days,Basketball,2023,0.013,15674.0,0.0112,0.0148,1,Adults_Participation,Adults_Participation!G247
+adults_18_plus,last_7_days,Netball,2017,0.015,26854.0,0.0135,0.0165,1,Adults_Participation,Adults_Participation!B246
+adults_18_plus,last_7_days,Netball,2018,0.013,24996.0,0.0116,0.0144,1,Adults_Participation,Adults_Participation!C246
+adults_18_plus,last_7_days,Netball,2019,0.014,21690.0,0.0124,0.0156,1,Adults_Participation,Adults_Participation!D246
+adults_18_plus,last_7_days,Netball,2021,0.014,23169.0,0.0125,0.0155,1,Adults_Participation,Adults_Participation!E246
+adults_18_plus,last_7_days,Netball,2022,0.014,14944.0,0.0121,0.0159,1,Adults_Participation,Adults_Participation!F246
+adults_18_plus,last_7_days,Netball,2023,0.013,15674.0,0.0112,0.0148,1,Adults_Participation,Adults_Participation!G246
+adults_18_plus,last_7_days,Rugby,2017,0.006,26854.0,0.0051,0.0069,1,Adults_Participation,Adults_Participation!B242
+adults_18_plus,last_7_days,Rugby,2018,0.005,24996.0,0.0041,0.0059,1,Adults_Participation,Adults_Participation!C242
+adults_18_plus,last_7_days,Rugby,2019,0.005,21690.0,0.0041,0.0059,1,Adults_Participation,Adults_Participation!D242
+adults_18_plus,last_7_days,Rugby,2021,0.005,23169.0,0.0041,0.0059,1,Adults_Participation,Adults_Participation!E242
+adults_18_plus,last_7_days,Rugby,2022,0.009,14944.0,0.0075,0.0105,1,Adults_Participation,Adults_Participation!F242
+adults_18_plus,last_7_days,Rugby,2023,0.006,15674.0,0.0048,0.0072,1,Adults_Participation,Adults_Participation!G242
+adults_18_plus,last_7_days,Touch,2017,0.01,26854.0,0.0088,0.0112,1,Adults_Participation,Adults_Participation!B243
+adults_18_plus,last_7_days,Touch,2018,0.01,24996.0,0.0088,0.0112,1,Adults_Participation,Adults_Participation!C243
+adults_18_plus,last_7_days,Touch,2019,0.01,21690.0,0.0087,0.0113,1,Adults_Participation,Adults_Participation!D243
+adults_18_plus,last_7_days,Touch,2021,0.008,23169.0,0.0069,0.0091,1,Adults_Participation,Adults_Participation!E243
+adults_18_plus,last_7_days,Touch,2022,0.008,14944.0,0.0066,0.0094,1,Adults_Participation,Adults_Participation!F243
+adults_18_plus,last_7_days,Touch,2023,0.007,15674.0,0.0057,0.0083,1,Adults_Participation,Adults_Participation!G243
+adults_18_plus,last_7_days,Rugby league,2017,0.001,26854.0,0.0006,0.0014,1,Adults_Participation,Adults_Participation!B244
+adults_18_plus,last_7_days,Rugby league,2018,0.001,24996.0,0.0006,0.0014,1,Adults_Participation,Adults_Participation!C244
+adults_18_plus,last_7_days,Rugby league,2019,0.002,21690.0,0.0014,0.0026,1,Adults_Participation,Adults_Participation!D244
+adults_18_plus,last_7_days,Rugby league,2021,0.001,23169.0,0.0006,0.0014,1,Adults_Participation,Adults_Participation!E244
+adults_18_plus,last_7_days,Rugby league,2022,0.002,14944.0,0.0013,0.0027,1,Adults_Participation,Adults_Participation!F244
+adults_18_plus,last_7_days,Rugby league,2023,0.002,15674.0,0.0013,0.0027,1,Adults_Participation,Adults_Participation!G244
+adults_18_plus,last_7_days,Cricket,2017,0.008,26854.0,0.0069,0.0091,1,Adults_Participation,Adults_Participation!B248
+adults_18_plus,last_7_days,Cricket,2018,0.008,24996.0,0.0069,0.0091,1,Adults_Participation,Adults_Participation!C248
+adults_18_plus,last_7_days,Cricket,2019,0.008,21690.0,0.0068,0.0092,1,Adults_Participation,Adults_Participation!D248
+adults_18_plus,last_7_days,Cricket,2021,0.008,23169.0,0.0069,0.0091,1,Adults_Participation,Adults_Participation!E248
+adults_18_plus,last_7_days,Cricket,2022,0.008,14944.0,0.0066,0.0094,1,Adults_Participation,Adults_Participation!F248
+adults_18_plus,last_7_days,Cricket,2023,0.007,15674.0,0.0057,0.0083,1,Adults_Participation,Adults_Participation!G248
+adults_18_plus,last_7_days,Hockey,2017,0.007,26854.0,0.006,0.008,1,Adults_Participation,Adults_Participation!B249
+adults_18_plus,last_7_days,Hockey,2018,0.005,24996.0,0.0041,0.0059,1,Adults_Participation,Adults_Participation!C249
+adults_18_plus,last_7_days,Hockey,2019,0.007,21690.0,0.0059,0.0081,1,Adults_Participation,Adults_Participation!D249
+adults_18_plus,last_7_days,Hockey,2021,0.005,23169.0,0.0041,0.0059,1,Adults_Participation,Adults_Participation!E249
+adults_18_plus,last_7_days,Hockey,2022,0.007,14944.0,0.0057,0.0083,1,Adults_Participation,Adults_Participation!F249
+adults_18_plus,last_7_days,Hockey,2023,0.005,15674.0,0.0039,0.0061,1,Adults_Participation,Adults_Participation!G249
+adults_18_plus,last_7_days,Volleyball,2017,0.005,26854.0,0.0042,0.0058,1,Adults_Participation,Adults_Participation!B257
+adults_18_plus,last_7_days,Volleyball,2018,0.005,24996.0,0.0041,0.0059,1,Adults_Participation,Adults_Participation!C257
+adults_18_plus,last_7_days,Volleyball,2019,0.004,21690.0,0.0032,0.0048,1,Adults_Participation,Adults_Participation!D257
+adults_18_plus,last_7_days,Volleyball,2021,0.008,23169.0,0.0069,0.0091,1,Adults_Participation,Adults_Participation!E257
+adults_18_plus,last_7_days,Volleyball,2022,0.006,14944.0,0.0048,0.0072,1,Adults_Participation,Adults_Participation!F257
+adults_18_plus,last_7_days,Volleyball,2023,0.006,15674.0,0.0048,0.0072,1,Adults_Participation,Adults_Participation!G257
+adults_18_plus,last_7_days,Softball,2017,0.002,26854.0,0.0015,0.0025,1,Adults_Participation,Adults_Participation!B256
+adults_18_plus,last_7_days,Softball,2018,0.002,24996.0,0.0014,0.0026,1,Adults_Participation,Adults_Participation!C256
+adults_18_plus,last_7_days,Softball,2019,0.001,21690.0,0.0006,0.0014,1,Adults_Participation,Adults_Participation!D256
+adults_18_plus,last_7_days,Softball,2021,0.002,23169.0,0.0014,0.0026,1,Adults_Participation,Adults_Participation!E256
+adults_18_plus,last_7_days,Softball,2022,0.002,14944.0,0.0013,0.0027,1,Adults_Participation,Adults_Participation!F256
+adults_18_plus,last_7_days,Softball,2023,0.002,15674.0,0.0013,0.0027,1,Adults_Participation,Adults_Participation!G256

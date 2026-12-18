@@ -1,0 +1,15 @@
+rule_id,rule_name,severity,fix_route,issues,pct_of_all_records
+DQ08,Region text non-standard,minor,auto,1293,5.6
+DQ04,Date of birth missing,major,needs association,1254,5.43
+DQ13,Gender value non-standard,minor,auto,1087,4.7
+DQ11,Marketing consent missing,major,needs association,910,3.94
+DQ10,Email invalid or missing,minor,needs association,419,1.81
+DQ01,Duplicate - same association,blocking,needs association,342,1.48
+DQ06,Date of birth not in ISO format,minor,auto,334,1.45
+DQ07,Age outside programme range,major,needs association,286,1.24
+DQ03,Probable duplicate - name variant,blocking,needs association,212,0.92
+DQ02,Duplicate - different association,blocking,needs association,185,0.8
+DQ05,Date of birth impossible,major,needs association,185,0.8
+DQ09,Region conflicts with association,major,needs association,181,0.78
+DQ12,Registration date outside season,minor,needs association,132,0.57
+DQ14,Fee outlier,major,needs association,94,0.41

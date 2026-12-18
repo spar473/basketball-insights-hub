@@ -1,0 +1,379 @@
+population_group,dimension,category,is_rollup,year,share,unweighted_base,base_note,source_sheet,source_cell
+young_people_5_17,region_rst,Sport Northland,0,2017,0.018,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR13
+young_people_5_17,region_rst,Sport Northland,0,2018,0.028,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS13
+young_people_5_17,region_rst,Sport Northland,0,2019,0.026,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT13
+young_people_5_17,region_rst,Sport Northland,0,2021,0.03,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU13
+young_people_5_17,region_rst,Sport Northland,0,2022,0.044,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV13
+young_people_5_17,region_rst,Sport Northland,0,2023,0.038,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW13
+young_people_5_17,region_rst,Aktive,1,2017,0.337,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR14
+young_people_5_17,region_rst,Aktive,1,2018,0.326,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS14
+young_people_5_17,region_rst,Aktive,1,2019,0.399,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT14
+young_people_5_17,region_rst,Aktive,1,2021,0.324,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU14
+young_people_5_17,region_rst,Aktive,1,2022,0.278,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV14
+young_people_5_17,region_rst,Aktive,1,2023,0.344,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW14
+young_people_5_17,region_rst,Harbour Sport,0,2017,0.101,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR15
+young_people_5_17,region_rst,Harbour Sport,0,2018,0.083,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS15
+young_people_5_17,region_rst,Harbour Sport,0,2019,0.099,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT15
+young_people_5_17,region_rst,Harbour Sport,0,2021,0.059,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU15
+young_people_5_17,region_rst,Harbour Sport,0,2022,0.09,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV15
+young_people_5_17,region_rst,Harbour Sport,0,2023,0.114,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW15
+young_people_5_17,region_rst,Auckland,0,2017,0.081,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR16
+young_people_5_17,region_rst,Auckland,0,2018,0.063,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS16
+young_people_5_17,region_rst,Auckland,0,2019,0.104,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT16
+young_people_5_17,region_rst,Auckland,0,2021,0.059,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU16
+young_people_5_17,region_rst,Auckland,0,2022,0.051,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV16
+young_people_5_17,region_rst,Auckland,0,2023,0.071,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW16
+young_people_5_17,region_rst,Counties Manukau Sport,0,2017,0.101,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR17
+young_people_5_17,region_rst,Counties Manukau Sport,0,2018,0.137,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS17
+young_people_5_17,region_rst,Counties Manukau Sport,0,2019,0.161,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT17
+young_people_5_17,region_rst,Counties Manukau Sport,0,2021,0.141,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU17
+young_people_5_17,region_rst,Counties Manukau Sport,0,2022,0.116,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV17
+young_people_5_17,region_rst,Counties Manukau Sport,0,2023,0.108,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW17
+young_people_5_17,region_rst,Sport Waitakere,0,2017,0.054,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR18
+young_people_5_17,region_rst,Sport Waitakere,0,2018,0.044,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS18
+young_people_5_17,region_rst,Sport Waitakere,0,2019,0.034,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT18
+young_people_5_17,region_rst,Sport Waitakere,0,2021,0.065,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU18
+young_people_5_17,region_rst,Sport Waitakere,0,2022,0.021,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV18
+young_people_5_17,region_rst,Sport Waitakere,0,2023,0.051,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW18
+young_people_5_17,region_rst,Sport Waikato,0,2017,0.086,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR19
+young_people_5_17,region_rst,Sport Waikato,0,2018,0.105,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS19
+young_people_5_17,region_rst,Sport Waikato,0,2019,0.096,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT19
+young_people_5_17,region_rst,Sport Waikato,0,2021,0.111,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU19
+young_people_5_17,region_rst,Sport Waikato,0,2022,0.119,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV19
+young_people_5_17,region_rst,Sport Waikato,0,2023,0.103,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW19
+young_people_5_17,region_rst,Sport Bay of Plenty,0,2017,0.071,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR20
+young_people_5_17,region_rst,Sport Bay of Plenty,0,2018,0.066,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS20
+young_people_5_17,region_rst,Sport Bay of Plenty,0,2019,0.042,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT20
+young_people_5_17,region_rst,Sport Bay of Plenty,0,2021,0.052,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU20
+young_people_5_17,region_rst,Sport Bay of Plenty,0,2022,0.081,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV20
+young_people_5_17,region_rst,Sport Bay of Plenty,0,2023,0.059,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW20
+young_people_5_17,region_rst,Sport Gisborne,0,2017,0.01,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR21
+young_people_5_17,region_rst,Sport Gisborne,0,2018,0.009,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS21
+young_people_5_17,region_rst,Sport Gisborne,0,2019,0.004,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT21
+young_people_5_17,region_rst,Sport Gisborne,0,2021,0.012,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU21
+young_people_5_17,region_rst,Sport Gisborne,0,2022,0.013,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV21
+young_people_5_17,region_rst,Sport Gisborne,0,2023,0.015,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW21
+young_people_5_17,region_rst,Sport Taranaki,0,2017,0.031,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR22
+young_people_5_17,region_rst,Sport Taranaki,0,2018,0.035,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS22
+young_people_5_17,region_rst,Sport Taranaki,0,2019,0.021,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT22
+young_people_5_17,region_rst,Sport Taranaki,0,2021,0.042,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU22
+young_people_5_17,region_rst,Sport Taranaki,0,2022,0.028,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV22
+young_people_5_17,region_rst,Sport Taranaki,0,2023,0.02,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW22
+young_people_5_17,region_rst,Sport Whanganui,0,2017,0.012,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR23
+young_people_5_17,region_rst,Sport Whanganui,0,2018,0.013,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS23
+young_people_5_17,region_rst,Sport Whanganui,0,2019,0.012,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT23
+young_people_5_17,region_rst,Sport Whanganui,0,2021,0.01,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU23
+young_people_5_17,region_rst,Sport Whanganui,0,2022,0.011,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV23
+young_people_5_17,region_rst,Sport Whanganui,0,2023,0.01,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW23
+young_people_5_17,region_rst,Sport Hawkes Bay,0,2017,0.063,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR24
+young_people_5_17,region_rst,Sport Hawkes Bay,0,2018,0.036,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS24
+young_people_5_17,region_rst,Sport Hawkes Bay,0,2019,0.032,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT24
+young_people_5_17,region_rst,Sport Hawkes Bay,0,2021,0.037,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU24
+young_people_5_17,region_rst,Sport Hawkes Bay,0,2022,0.041,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV24
+young_people_5_17,region_rst,Sport Hawkes Bay,0,2023,0.033,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW24
+young_people_5_17,region_rst,Sport Manawatu,0,2017,0.022,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR25
+young_people_5_17,region_rst,Sport Manawatu,0,2018,0.042,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS25
+young_people_5_17,region_rst,Sport Manawatu,0,2019,0.033,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT25
+young_people_5_17,region_rst,Sport Manawatu,0,2021,0.028,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU25
+young_people_5_17,region_rst,Sport Manawatu,0,2022,0.026,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV25
+young_people_5_17,region_rst,Sport Manawatu,0,2023,0.033,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW25
+young_people_5_17,region_rst,Sport Wellington,0,2017,0.113,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR26
+young_people_5_17,region_rst,Sport Wellington,0,2018,0.114,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS26
+young_people_5_17,region_rst,Sport Wellington,0,2019,0.134,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT26
+young_people_5_17,region_rst,Sport Wellington,0,2021,0.128,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU26
+young_people_5_17,region_rst,Sport Wellington,0,2022,0.12,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV26
+young_people_5_17,region_rst,Sport Wellington,0,2023,0.106,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW26
+young_people_5_17,region_rst,Sport Tasman,0,2017,0.027,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR27
+young_people_5_17,region_rst,Sport Tasman,0,2018,0.021,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS27
+young_people_5_17,region_rst,Sport Tasman,0,2019,0.018,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT27
+young_people_5_17,region_rst,Sport Tasman,0,2021,0.026,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU27
+young_people_5_17,region_rst,Sport Tasman,0,2022,0.036,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV27
+young_people_5_17,region_rst,Sport Tasman,0,2023,0.038,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW27
+young_people_5_17,region_rst,Sport Canterbury,0,2017,0.144,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR28
+young_people_5_17,region_rst,Sport Canterbury,0,2018,0.135,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS28
+young_people_5_17,region_rst,Sport Canterbury,0,2019,0.122,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT28
+young_people_5_17,region_rst,Sport Canterbury,0,2021,0.13,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU28
+young_people_5_17,region_rst,Sport Canterbury,0,2022,0.128,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV28
+young_people_5_17,region_rst,Sport Canterbury,0,2023,0.123,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW28
+young_people_5_17,region_rst,Sport Otago,0,2017,0.044,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR29
+young_people_5_17,region_rst,Sport Otago,0,2018,0.049,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS29
+young_people_5_17,region_rst,Sport Otago,0,2019,0.035,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT29
+young_people_5_17,region_rst,Sport Otago,0,2021,0.048,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU29
+young_people_5_17,region_rst,Sport Otago,0,2022,0.046,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV29
+young_people_5_17,region_rst,Sport Otago,0,2023,0.055,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW29
+young_people_5_17,region_rst,Sport Southland,0,2017,0.023,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR30
+young_people_5_17,region_rst,Sport Southland,0,2018,0.022,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS30
+young_people_5_17,region_rst,Sport Southland,0,2019,0.026,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT30
+young_people_5_17,region_rst,Sport Southland,0,2021,0.021,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU30
+young_people_5_17,region_rst,Sport Southland,0,2022,0.028,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV30
+young_people_5_17,region_rst,Sport Southland,0,2023,0.021,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW30
+young_people_5_17,region_rst,NET North Island,1,2017,0.762,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR31
+young_people_5_17,region_rst,NET North Island,1,2018,0.773,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS31
+young_people_5_17,region_rst,NET North Island,1,2019,0.799,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT31
+young_people_5_17,region_rst,NET North Island,1,2021,0.775,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU31
+young_people_5_17,region_rst,NET North Island,1,2022,0.762,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV31
+young_people_5_17,region_rst,NET North Island,1,2023,0.763,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW31
+young_people_5_17,region_rst,NET South Island,1,2017,0.238,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR32
+young_people_5_17,region_rst,NET South Island,1,2018,0.227,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS32
+young_people_5_17,region_rst,NET South Island,1,2019,0.201,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT32
+young_people_5_17,region_rst,NET South Island,1,2021,0.225,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU32
+young_people_5_17,region_rst,NET South Island,1,2022,0.238,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV32
+young_people_5_17,region_rst,NET South Island,1,2023,0.237,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW32
+young_people_5_17,region_rst,NET Auckland,1,2017,0.337,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR33
+young_people_5_17,region_rst,NET Auckland,1,2018,0.326,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS33
+young_people_5_17,region_rst,NET Auckland,1,2019,0.399,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT33
+young_people_5_17,region_rst,NET Auckland,1,2021,0.324,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU33
+young_people_5_17,region_rst,NET Auckland,1,2022,0.278,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV33
+young_people_5_17,region_rst,NET Auckland,1,2023,0.344,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW33
+young_people_5_17,region_rst,NET North Island (Excl. Auckland RST),1,2017,0.681,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR34
+young_people_5_17,region_rst,NET North Island (Excl. Auckland RST),1,2018,0.71,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS34
+young_people_5_17,region_rst,NET North Island (Excl. Auckland RST),1,2019,0.695,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT34
+young_people_5_17,region_rst,NET North Island (Excl. Auckland RST),1,2021,0.715,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU34
+young_people_5_17,region_rst,NET North Island (Excl. Auckland RST),1,2022,0.711,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV34
+young_people_5_17,region_rst,NET North Island (Excl. Auckland RST),1,2023,0.692,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW34
+young_people_5_17,region_rst,NET Upper North Island (Excl. Auckland combined),1,2017,0.184,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR35
+young_people_5_17,region_rst,NET Upper North Island (Excl. Auckland combined),1,2018,0.208,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS35
+young_people_5_17,region_rst,NET Upper North Island (Excl. Auckland combined),1,2019,0.169,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT35
+young_people_5_17,region_rst,NET Upper North Island (Excl. Auckland combined),1,2021,0.206,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU35
+young_people_5_17,region_rst,NET Upper North Island (Excl. Auckland combined),1,2022,0.256,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV35
+young_people_5_17,region_rst,NET Upper North Island (Excl. Auckland combined),1,2023,0.216,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW35
+young_people_5_17,region_rst,NET Lower North Island,1,2017,0.241,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR36
+young_people_5_17,region_rst,NET Lower North Island,1,2018,0.239,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS36
+young_people_5_17,region_rst,NET Lower North Island,1,2019,0.231,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT36
+young_people_5_17,region_rst,NET Lower North Island,1,2021,0.245,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU36
+young_people_5_17,region_rst,NET Lower North Island,1,2022,0.227,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV36
+young_people_5_17,region_rst,NET Lower North Island,1,2023,0.203,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW36
+young_people_5_17,age,5 to 7 years,0,2017,0.069,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR45
+young_people_5_17,age,5 to 7 years,0,2018,0.077,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS45
+young_people_5_17,age,5 to 7 years,0,2019,0.095,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT45
+young_people_5_17,age,5 to 7 years,0,2021,0.088,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU45
+young_people_5_17,age,5 to 7 years,0,2022,0.108,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV45
+young_people_5_17,age,5 to 7 years,0,2023,0.084,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW45
+young_people_5_17,age,8 to 11 years,0,2017,0.275,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR46
+young_people_5_17,age,8 to 11 years,0,2018,0.241,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS46
+young_people_5_17,age,8 to 11 years,0,2019,0.235,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT46
+young_people_5_17,age,8 to 11 years,0,2021,0.261,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU46
+young_people_5_17,age,8 to 11 years,0,2022,0.416,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV46
+young_people_5_17,age,8 to 11 years,0,2023,0.327,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW46
+young_people_5_17,age,12 to 14 years,0,2017,0.48,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR47
+young_people_5_17,age,12 to 14 years,0,2018,0.452,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS47
+young_people_5_17,age,12 to 14 years,0,2019,0.426,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT47
+young_people_5_17,age,12 to 14 years,0,2021,0.468,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU47
+young_people_5_17,age,12 to 14 years,0,2022,0.35,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV47
+young_people_5_17,age,12 to 14 years,0,2023,0.421,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW47
+young_people_5_17,age,15 to 17 years,0,2017,0.176,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR48
+young_people_5_17,age,15 to 17 years,0,2018,0.23,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS48
+young_people_5_17,age,15 to 17 years,0,2019,0.243,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT48
+young_people_5_17,age,15 to 17 years,0,2021,0.183,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU48
+young_people_5_17,age,15 to 17 years,0,2022,0.126,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV48
+young_people_5_17,age,15 to 17 years,0,2023,0.169,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW48
+young_people_5_17,age,Tamariki: 5 to 11 years,1,2017,0.344,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR49
+young_people_5_17,age,Tamariki: 5 to 11 years,1,2018,0.318,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS49
+young_people_5_17,age,Tamariki: 5 to 11 years,1,2019,0.33,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT49
+young_people_5_17,age,Tamariki: 5 to 11 years,1,2021,0.349,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU49
+young_people_5_17,age,Tamariki: 5 to 11 years,1,2022,0.524,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV49
+young_people_5_17,age,Tamariki: 5 to 11 years,1,2023,0.41,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW49
+young_people_5_17,age,Rangatahi: 12 to 17 years,1,2017,0.656,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR50
+young_people_5_17,age,Rangatahi: 12 to 17 years,1,2018,0.682,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS50
+young_people_5_17,age,Rangatahi: 12 to 17 years,1,2019,0.67,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT50
+young_people_5_17,age,Rangatahi: 12 to 17 years,1,2021,0.651,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU50
+young_people_5_17,age,Rangatahi: 12 to 17 years,1,2022,0.476,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV50
+young_people_5_17,age,Rangatahi: 12 to 17 years,1,2023,0.59,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW50
+young_people_5_17,age,NET: 14 to 17 years,1,2017,0.312,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR51
+young_people_5_17,age,NET: 14 to 17 years,1,2018,0.357,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS51
+young_people_5_17,age,NET: 14 to 17 years,1,2019,0.375,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT51
+young_people_5_17,age,NET: 14 to 17 years,1,2021,0.333,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU51
+young_people_5_17,age,NET: 14 to 17 years,1,2022,0.225,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV51
+young_people_5_17,age,NET: 14 to 17 years,1,2023,0.275,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW51
+young_people_5_17,gender,Male,0,2017,0.65,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR105
+young_people_5_17,gender,Male,0,2018,0.685,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS105
+young_people_5_17,gender,Male,0,2019,0.718,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT105
+young_people_5_17,gender,Male,0,2021,0.683,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU105
+young_people_5_17,gender,Male,0,2022,0.737,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV105
+young_people_5_17,gender,Male,0,2023,0.75,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW105
+young_people_5_17,gender,Female,0,2017,0.346,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR106
+young_people_5_17,gender,Female,0,2018,0.315,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS106
+young_people_5_17,gender,Female,0,2019,0.278,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT106
+young_people_5_17,gender,Female,0,2021,0.314,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU106
+young_people_5_17,gender,Female,0,2022,0.26,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV106
+young_people_5_17,gender,Female,0,2023,0.246,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW106
+young_people_5_17,gender,Gender diverse,0,2017,0.004,593.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GR107
+young_people_5_17,gender,Gender diverse,0,2018,,556.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GS107
+young_people_5_17,gender,Gender diverse,0,2019,0.004,444.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GT107
+young_people_5_17,gender,Gender diverse,0,2021,0.003,457.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GU107
+young_people_5_17,gender,Gender diverse,0,2022,0.003,494.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GV107
+young_people_5_17,gender,Gender diverse,0,2023,0.004,695.0,,YoungPeople_Last 7 days,YoungPeople_Last 7 days!GW107
+adults_18_plus,region_rst,Northland,0,2017,0.031,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR13
+adults_18_plus,region_rst,Northland,0,2018,0.026,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS13
+adults_18_plus,region_rst,Northland,0,2019,0.036,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT13
+adults_18_plus,region_rst,Northland,0,2021,0.03,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU13
+adults_18_plus,region_rst,Northland,0,2022,0.03,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV13
+adults_18_plus,region_rst,Northland,0,2023,0.018,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW13
+adults_18_plus,region_rst,Auckland combined,1,2017,0.453,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR14
+adults_18_plus,region_rst,Auckland combined,1,2018,0.525,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS14
+adults_18_plus,region_rst,Auckland combined,1,2019,0.419,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT14
+adults_18_plus,region_rst,Auckland combined,1,2021,0.379,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU14
+adults_18_plus,region_rst,Auckland combined,1,2022,0.384,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV14
+adults_18_plus,region_rst,Auckland combined,1,2023,0.464,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW14
+adults_18_plus,region_rst,North Harbour,0,2017,0.082,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR15
+adults_18_plus,region_rst,North Harbour,0,2018,0.123,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS15
+adults_18_plus,region_rst,North Harbour,0,2019,0.092,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT15
+adults_18_plus,region_rst,North Harbour,0,2021,0.09,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU15
+adults_18_plus,region_rst,North Harbour,0,2022,0.133,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV15
+adults_18_plus,region_rst,North Harbour,0,2023,0.147,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW15
+adults_18_plus,region_rst,Auckland,0,2017,0.155,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR16
+adults_18_plus,region_rst,Auckland,0,2018,0.143,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS16
+adults_18_plus,region_rst,Auckland,0,2019,0.137,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT16
+adults_18_plus,region_rst,Auckland,0,2021,0.139,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU16
+adults_18_plus,region_rst,Auckland,0,2022,0.103,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV16
+adults_18_plus,region_rst,Auckland,0,2023,0.113,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW16
+adults_18_plus,region_rst,Counties Manukau,0,2017,0.148,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR17
+adults_18_plus,region_rst,Counties Manukau,0,2018,0.201,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS17
+adults_18_plus,region_rst,Counties Manukau,0,2019,0.159,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT17
+adults_18_plus,region_rst,Counties Manukau,0,2021,0.116,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU17
+adults_18_plus,region_rst,Counties Manukau,0,2022,0.125,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV17
+adults_18_plus,region_rst,Counties Manukau,0,2023,0.146,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW17
+adults_18_plus,region_rst,Waitakere,0,2017,0.068,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR18
+adults_18_plus,region_rst,Waitakere,0,2018,0.058,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS18
+adults_18_plus,region_rst,Waitakere,0,2019,0.032,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT18
+adults_18_plus,region_rst,Waitakere,0,2021,0.034,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU18
+adults_18_plus,region_rst,Waitakere,0,2022,0.023,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV18
+adults_18_plus,region_rst,Waitakere,0,2023,0.058,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW18
+adults_18_plus,region_rst,Waikato,0,2017,0.064,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR19
+adults_18_plus,region_rst,Waikato,0,2018,0.062,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS19
+adults_18_plus,region_rst,Waikato,0,2019,0.068,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT19
+adults_18_plus,region_rst,Waikato,0,2021,0.089,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU19
+adults_18_plus,region_rst,Waikato,0,2022,0.12,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV19
+adults_18_plus,region_rst,Waikato,0,2023,0.087,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW19
+adults_18_plus,region_rst,Bay of Plenty,0,2017,0.073,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR20
+adults_18_plus,region_rst,Bay of Plenty,0,2018,0.017,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS20
+adults_18_plus,region_rst,Bay of Plenty,0,2019,0.049,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT20
+adults_18_plus,region_rst,Bay of Plenty,0,2021,0.033,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU20
+adults_18_plus,region_rst,Bay of Plenty,0,2022,0.07,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV20
+adults_18_plus,region_rst,Bay of Plenty,0,2023,0.057,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW20
+adults_18_plus,region_rst,Gisborne,0,2017,0.003,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR21
+adults_18_plus,region_rst,Gisborne,0,2018,0.012,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS21
+adults_18_plus,region_rst,Gisborne,0,2019,0.004,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT21
+adults_18_plus,region_rst,Gisborne,0,2021,0.001,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU21
+adults_18_plus,region_rst,Gisborne,0,2022,0.007,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV21
+adults_18_plus,region_rst,Gisborne,0,2023,0.004,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW21
+adults_18_plus,region_rst,Taranaki,0,2017,0.023,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR22
+adults_18_plus,region_rst,Taranaki,0,2018,0.027,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS22
+adults_18_plus,region_rst,Taranaki,0,2019,0.018,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT22
+adults_18_plus,region_rst,Taranaki,0,2021,0.034,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU22
+adults_18_plus,region_rst,Taranaki,0,2022,0.012,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV22
+adults_18_plus,region_rst,Taranaki,0,2023,0.023,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW22
+adults_18_plus,region_rst,Whanganui,0,2017,0.007,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR23
+adults_18_plus,region_rst,Whanganui,0,2018,0.01,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS23
+adults_18_plus,region_rst,Whanganui,0,2019,0.01,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT23
+adults_18_plus,region_rst,Whanganui,0,2021,0.009,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU23
+adults_18_plus,region_rst,Whanganui,0,2022,0.012,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV23
+adults_18_plus,region_rst,Whanganui,0,2023,0.018,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW23
+adults_18_plus,region_rst,Hawkes Bay,0,2017,0.012,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR24
+adults_18_plus,region_rst,Hawkes Bay,0,2018,0.01,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS24
+adults_18_plus,region_rst,Hawkes Bay,0,2019,0.014,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT24
+adults_18_plus,region_rst,Hawkes Bay,0,2021,0.021,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU24
+adults_18_plus,region_rst,Hawkes Bay,0,2022,0.048,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV24
+adults_18_plus,region_rst,Hawkes Bay,0,2023,0.039,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW24
+adults_18_plus,region_rst,Manawatu,0,2017,0.025,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR25
+adults_18_plus,region_rst,Manawatu,0,2018,0.026,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS25
+adults_18_plus,region_rst,Manawatu,0,2019,0.038,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT25
+adults_18_plus,region_rst,Manawatu,0,2021,0.062,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU25
+adults_18_plus,region_rst,Manawatu,0,2022,0.008,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV25
+adults_18_plus,region_rst,Manawatu,0,2023,0.004,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW25
+adults_18_plus,region_rst,Wellington,0,2017,0.105,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR26
+adults_18_plus,region_rst,Wellington,0,2018,0.096,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS26
+adults_18_plus,region_rst,Wellington,0,2019,0.12,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT26
+adults_18_plus,region_rst,Wellington,0,2021,0.079,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU26
+adults_18_plus,region_rst,Wellington,0,2022,0.089,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV26
+adults_18_plus,region_rst,Wellington,0,2023,0.085,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW26
+adults_18_plus,region_rst,Tasman,0,2017,0.034,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR27
+adults_18_plus,region_rst,Tasman,0,2018,0.044,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS27
+adults_18_plus,region_rst,Tasman,0,2019,0.026,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT27
+adults_18_plus,region_rst,Tasman,0,2021,0.06,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU27
+adults_18_plus,region_rst,Tasman,0,2022,0.03,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV27
+adults_18_plus,region_rst,Tasman,0,2023,0.041,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW27
+adults_18_plus,region_rst,Canterbury,0,2017,0.117,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR28
+adults_18_plus,region_rst,Canterbury,0,2018,0.103,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS28
+adults_18_plus,region_rst,Canterbury,0,2019,0.163,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT28
+adults_18_plus,region_rst,Canterbury,0,2021,0.156,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU28
+adults_18_plus,region_rst,Canterbury,0,2022,0.134,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV28
+adults_18_plus,region_rst,Canterbury,0,2023,0.124,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW28
+adults_18_plus,region_rst,Otago,0,2017,0.035,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR29
+adults_18_plus,region_rst,Otago,0,2018,0.03,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS29
+adults_18_plus,region_rst,Otago,0,2019,0.023,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT29
+adults_18_plus,region_rst,Otago,0,2021,0.03,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU29
+adults_18_plus,region_rst,Otago,0,2022,0.048,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV29
+adults_18_plus,region_rst,Otago,0,2023,0.036,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW29
+adults_18_plus,region_rst,Southland,0,2017,0.017,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR30
+adults_18_plus,region_rst,Southland,0,2018,0.012,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS30
+adults_18_plus,region_rst,Southland,0,2019,0.012,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT30
+adults_18_plus,region_rst,Southland,0,2021,0.016,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU30
+adults_18_plus,region_rst,Southland,0,2022,0.008,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV30
+adults_18_plus,region_rst,Southland,0,2023,0.002,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW30
+adults_18_plus,region_rst,NET: North Island,1,2017,0.797,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR31
+adults_18_plus,region_rst,NET: North Island,1,2018,0.811,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS31
+adults_18_plus,region_rst,NET: North Island,1,2019,0.776,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT31
+adults_18_plus,region_rst,NET: North Island,1,2021,0.738,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU31
+adults_18_plus,region_rst,NET: North Island,1,2022,0.78,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV31
+adults_18_plus,region_rst,NET: North Island,1,2023,0.798,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW31
+adults_18_plus,region_rst,NET: South Island,1,2017,0.203,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR32
+adults_18_plus,region_rst,NET: South Island,1,2018,0.189,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS32
+adults_18_plus,region_rst,NET: South Island,1,2019,0.224,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT32
+adults_18_plus,region_rst,NET: South Island,1,2021,0.262,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU32
+adults_18_plus,region_rst,NET: South Island,1,2022,0.22,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV32
+adults_18_plus,region_rst,NET: South Island,1,2023,0.202,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW32
+adults_18_plus,age,18-24 years,0,2017,0.412,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR56
+adults_18_plus,age,18-24 years,0,2018,0.376,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS56
+adults_18_plus,age,18-24 years,0,2019,0.444,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT56
+adults_18_plus,age,18-24 years,0,2021,0.395,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU56
+adults_18_plus,age,18-24 years,0,2022,0.377,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV56
+adults_18_plus,age,18-24 years,0,2023,0.367,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW56
+adults_18_plus,age,25-34 years,0,2017,0.268,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR57
+adults_18_plus,age,25-34 years,0,2018,0.307,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS57
+adults_18_plus,age,25-34 years,0,2019,0.226,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT57
+adults_18_plus,age,25-34 years,0,2021,0.198,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU57
+adults_18_plus,age,25-34 years,0,2022,0.268,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV57
+adults_18_plus,age,25-34 years,0,2023,0.263,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW57
+adults_18_plus,age,35-49 years,0,2017,0.253,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR58
+adults_18_plus,age,35-49 years,0,2018,0.219,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS58
+adults_18_plus,age,35-49 years,0,2019,0.27,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT58
+adults_18_plus,age,35-49 years,0,2021,0.322,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU58
+adults_18_plus,age,35-49 years,0,2022,0.286,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV58
+adults_18_plus,age,35-49 years,0,2023,0.331,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW58
+adults_18_plus,age,50-64 years,0,2017,0.057,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR59
+adults_18_plus,age,50-64 years,0,2018,0.094,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS59
+adults_18_plus,age,50-64 years,0,2019,0.058,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT59
+adults_18_plus,age,50-64 years,0,2021,0.072,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU59
+adults_18_plus,age,50-64 years,0,2022,0.062,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV59
+adults_18_plus,age,50-64 years,0,2023,0.039,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW59
+adults_18_plus,age,65-74 years,0,2017,0.009,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR60
+adults_18_plus,age,65-74 years,0,2018,0.001,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS60
+adults_18_plus,age,65-74 years,0,2019,0.001,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT60
+adults_18_plus,age,65-74 years,0,2021,0.008,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU60
+adults_18_plus,age,65-74 years,0,2022,0.006,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV60
+adults_18_plus,age,65-74 years,0,2023,,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW60
+adults_18_plus,age,75+ years,0,2017,0.001,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR61
+adults_18_plus,age,75+ years,0,2018,0.003,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS61
+adults_18_plus,age,75+ years,0,2019,,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT61
+adults_18_plus,age,75+ years,0,2021,0.006,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU61
+adults_18_plus,age,75+ years,0,2022,,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV61
+adults_18_plus,age,75+ years,0,2023,,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW61
+adults_18_plus,gender,Male,0,2017,0.779,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR43
+adults_18_plus,gender,Male,0,2018,0.772,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS43
+adults_18_plus,gender,Male,0,2019,0.766,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT43
+adults_18_plus,gender,Male,0,2021,0.784,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU43
+adults_18_plus,gender,Male,0,2022,0.786,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV43
+adults_18_plus,gender,Male,0,2023,0.811,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW43
+adults_18_plus,gender,Female,0,2017,0.21,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR44
+adults_18_plus,gender,Female,0,2018,0.228,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS44
+adults_18_plus,gender,Female,0,2019,0.222,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT44
+adults_18_plus,gender,Female,0,2021,0.215,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU44
+adults_18_plus,gender,Female,0,2022,0.214,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV44
+adults_18_plus,gender,Female,0,2023,0.189,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW44
+adults_18_plus,gender,Gender diverse,0,2017,0.011,290.0,,Adults_Last 7 days,Adults_Last 7 days!GR45
+adults_18_plus,gender,Gender diverse,0,2018,,285.0,,Adults_Last 7 days,Adults_Last 7 days!GS45
+adults_18_plus,gender,Gender diverse,0,2019,0.012,222.0,,Adults_Last 7 days,Adults_Last 7 days!GT45
+adults_18_plus,gender,Gender diverse,0,2021,0.001,289.0,,Adults_Last 7 days,Adults_Last 7 days!GU45
+adults_18_plus,gender,Gender diverse,0,2022,,177.0,,Adults_Last 7 days,Adults_Last 7 days!GV45
+adults_18_plus,gender,Gender diverse,0,2023,,142.0,,Adults_Last 7 days,Adults_Last 7 days!GW45

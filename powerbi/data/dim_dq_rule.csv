@@ -1,0 +1,15 @@
+rule_id,rule_name,severity,auto_fixable,description
+DQ01,Duplicate - same association,blocking,0,Same person registered twice in the same season at the same association. Surplus copy excluded from counts.
+DQ02,Duplicate - different association,blocking,0,Same person registered in the same season at two associations. Surplus copy excluded; association to confirm.
+DQ03,Probable duplicate - name variant,blocking,0,Same season plus matching date of birth or email and a near-identical name (typo or spelling variant).
+DQ04,Date of birth missing,major,0,"No date of birth: cannot age-band, deduplicate by DOB or track retention."
+DQ05,Date of birth impossible,major,0,"Implied age under 3, over 90, or birth date after the season."
+DQ06,Date of birth not in ISO format,minor,1,Not YYYY-MM-DD (for example DD/MM/YYYY). Parsed day-first and standardised.
+DQ07,Age outside programme range,major,0,Age at season is outside the programme's eligible range. Check DOB or programme.
+DQ08,Region text non-standard,minor,1,"Region label differs from the standard list (case, spacing, macrons, abbreviations). Mapped automatically."
+DQ09,Region conflicts with association,major,0,Region on the record differs from the association's region. Association region used for reporting.
+DQ10,Email invalid or missing,minor,0,Email missing or not a valid address: marketing and re-engagement cannot reach this person.
+DQ11,Marketing consent missing,major,0,Consent flag blank. Treated as NO consent for any marketing use until confirmed.
+DQ12,Registration date outside season,minor,0,Registration date year differs from the season year.
+DQ13,Gender value non-standard,minor,1,Value differs from the standard list. Mapped automatically.
+DQ14,Fee outlier,major,0,Fee is negative or more than 3x the programme's standard fee.

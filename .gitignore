@@ -1,0 +1,30 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+~$*.xlsx
+.DS_Store
+_to_delete/
+
+# Rebuilt by `python run_all.py`
+db/insights.sqlite
+
+# Real inputs that must not be published: raw downloads and any personal/organisational numbers.
+# The Active NZ workbook carries a Verian "confidential and proprietary" notice; only derived aggregates are committed.
+data/raw/real/campaign_weekly_real.csv
+data/raw/real/ga4_*.csv
+data/raw/real/*.xlsx
+
+# Power BI autosaves; only the final report is published (older versions and test copies live in archive/)
+*.pbi~
+powerbi/*.pbix
+!powerbi/Basketball_Insights_final.pbix
+
+# Local archive: superseded reports, raw screenshots, old images
+archive/
+
+# Private working notes (application planning and interview prep)
+docs/PLAN.md
+docs/jd_evidence_map.md
+
+# Ground-truth defect log is committed on purpose (it is how the rules are validated).

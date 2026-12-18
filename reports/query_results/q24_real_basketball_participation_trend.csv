@@ -1,0 +1,19 @@
+population_group,period,year,rate,ci95_low,ci95_high,unweighted_base,population_estimate,est_players,est_players_low,est_players_high,players_basis,data_origin
+adults_18_plus,last_12_months,2017,0.048,0.0455,0.0505,27038,,,,,no matching Stats NZ population year,real
+adults_18_plus,last_12_months,2018,0.051,0.0483,0.0537,25150,3763740.0,192000.0,182000.0,202000.0,rate x Stats NZ population; 15-19 split 60/40,real
+adults_18_plus,last_12_months,2019,0.048,0.0452,0.0508,21972,,,,,no matching Stats NZ population year,real
+adults_18_plus,last_12_months,2021,0.059,0.056,0.062,23239,,,,,no matching Stats NZ population year,real
+adults_18_plus,last_12_months,2022,0.053,0.0494,0.0566,15118,,,,,no matching Stats NZ population year,real
+adults_18_plus,last_12_months,2023,0.048,0.0447,0.0513,15836,4029660.0,193000.0,180000.0,207000.0,rate x Stats NZ population; 15-19 split 60/40,real
+adults_18_plus,last_7_days,2017,0.014,0.0126,0.0154,26854,,,,,no matching Stats NZ population year,real
+adults_18_plus,last_7_days,2018,0.013,0.0116,0.0144,24996,3763740.0,49000.0,44000.0,54000.0,rate x Stats NZ population; 15-19 split 60/40,real
+adults_18_plus,last_7_days,2019,0.014,0.0124,0.0156,21690,,,,,no matching Stats NZ population year,real
+adults_18_plus,last_7_days,2021,0.015,0.0134,0.0166,23169,,,,,no matching Stats NZ population year,real
+adults_18_plus,last_7_days,2022,0.016,0.014,0.018,14944,,,,,no matching Stats NZ population year,real
+adults_18_plus,last_7_days,2023,0.013,0.0112,0.0148,15674,4029660.0,52000.0,45000.0,60000.0,rate x Stats NZ population; 15-19 split 60/40,real
+young_people_5_17,last_7_days,2017,0.12,0.1118,0.1282,6004,,,,,no matching Stats NZ population year,real
+young_people_5_17,last_7_days,2018,0.127,0.1183,0.1357,5595,831830.0,106000.0,98000.0,113000.0,rate x Stats NZ population; 15-19 split 60/40,real
+young_people_5_17,last_7_days,2019,0.117,0.1079,0.1261,4799,,,,,no matching Stats NZ population year,real
+young_people_5_17,last_7_days,2021,0.111,0.1021,0.1199,4824,,,,,no matching Stats NZ population year,real
+young_people_5_17,last_7_days,2022,0.124,0.1138,0.1342,4015,,,,,no matching Stats NZ population year,real
+young_people_5_17,last_7_days,2023,0.119,0.1107,0.1273,5890,868030.0,103000.0,96000.0,111000.0,rate x Stats NZ population; 15-19 split 60/40,real

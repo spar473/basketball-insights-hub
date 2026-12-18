@@ -1,0 +1,4 @@
+device,sessions,reg_starts,reg_completes,start_rate_pct,completion_rate_pct,engagement_rate_pct
+mobile,408064,22853,11858,5.6,51.9,60.7
+desktop,287935,16925,12100,5.88,71.5,63.7
+tablet,25094,1438,828,5.73,57.6,63.7

@@ -1,0 +1,641 @@
+respondent_id,survey_date,region,age_band,games_attended_last_season,ticket_type,nps_score,main_barrier,preferred_channel,data_origin
+S0001,2025-06-18,Otago,25-34,1-2,General,3,Travel distance,TikTok,synthetic
+S0002,2025-07-16,Wellington,18-24,1-2,Family,5,Venue facilities,Email,synthetic
+S0003,2025-08-18,Bay of Plenty,35-44,0,No ticket,7,Cost,Instagram,synthetic
+S0004,2025-06-19,Waikato,45+,6+,Student,10,No barrier,Instagram,synthetic
+S0005,2025-07-30,Bay of Plenty,35-44,0,No ticket,5,Time,Email,synthetic
+S0006,2025-08-20,Canterbury,35-44,1-2,Student,5,Time,Facebook,synthetic
+S0007,2025-07-07,Manawatū-Whanganui,25-34,0,No ticket,4,Not sure when games are,TikTok,synthetic
+S0008,2025-06-22,Taranaki,25-34,6+,General,7,No barrier,TikTok,synthetic
+S0009,2025-06-24,Auckland,18-24,0,No ticket,4,Venue facilities,TikTok,synthetic
+S0010,2025-06-01,Otago,35-44,0,No ticket,8,Not sure when games are,Facebook,synthetic
+S0011,2025-07-08,Canterbury,18-24,1-2,Family,6,Cost,Instagram,synthetic
+S0012,2025-06-22,Hawke's Bay,25-34,0,No ticket,7,Cost,Email,synthetic
+S0013,2025-08-06,Canterbury,45+,1-2,Family,5,Not sure when games are,Instagram,synthetic
+S0014,2025-07-30,Auckland,25-34,0,No ticket,2,No barrier,Email,synthetic
+S0015,2025-08-09,Northland,45+,6+,General,9,Cost,Website,synthetic
+S0016,2025-07-05,Auckland,18-24,1-2,Family,7,No barrier,Facebook,synthetic
+S0017,2025-06-27,Auckland,13-17,0,No ticket,7,Cost,TikTok,synthetic
+S0018,2025-07-29,Manawatū-Whanganui,35-44,1-2,General,5,Travel distance,Email,synthetic
+S0019,2025-08-09,Hawke's Bay,45+,1-2,Student,2,Travel distance,Email,synthetic
+S0020,2025-07-06,Gisborne,35-44,0,No ticket,6,Not sure when games are,Website,synthetic
+S0021,2025-06-27,Auckland,35-44,0,No ticket,9,Cost,Email,synthetic
+S0022,2025-06-23,Auckland,13-17,6+,Student,9,Not sure when games are,TikTok,synthetic
+S0023,2025-06-10,Nelson-Marlborough,35-44,0,No ticket,7,Travel distance,Email,synthetic
+S0024,2025-07-27,Northland,25-34,3-5,Family,9,No barrier,Email,synthetic
+S0025,2025-07-28,Bay of Plenty,25-34,1-2,General,5,Travel distance,TikTok,synthetic
+S0026,2025-08-01,Canterbury,18-24,1-2,Family,9,Travel distance,TikTok,synthetic
+S0027,2025-07-25,Hawke's Bay,35-44,3-5,General,8,Cost,TikTok,synthetic
+S0028,2025-06-18,Canterbury,13-17,1-2,Student,6,Time,Website,synthetic
+S0029,2025-06-13,Hawke's Bay,18-24,3-5,Student,10,Not sure when games are,Facebook,synthetic
+S0030,2025-06-23,Auckland,13-17,0,No ticket,7,Cost,Instagram,synthetic
+S0031,2025-06-26,Canterbury,35-44,0,No ticket,5,Venue facilities,Facebook,synthetic
+S0032,2025-06-17,Otago,13-17,1-2,Student,6,Venue facilities,TikTok,synthetic
+S0033,2025-06-19,Waikato,35-44,0,No ticket,9,Cost,Website,synthetic
+S0034,2025-06-27,Manawatū-Whanganui,25-34,1-2,Family,10,Time,Facebook,synthetic
+S0035,2025-08-19,Hawke's Bay,45+,0,No ticket,7,Time,Website,synthetic
+S0036,2025-07-08,Auckland,25-34,3-5,Family,6,Cost,Facebook,synthetic
+S0037,2025-07-29,Northland,45+,3-5,Student,10,Not sure when games are,Email,synthetic
+S0038,2025-07-27,Waikato,35-44,1-2,General,10,Time,Email,synthetic
+S0039,2025-08-06,Auckland,35-44,1-2,General,6,Cost,TikTok,synthetic
+S0040,2025-06-18,Canterbury,25-34,1-2,General,9,Travel distance,Website,synthetic
+S0041,2025-06-30,Auckland,35-44,0,No ticket,6,Cost,Website,synthetic
+S0042,2025-08-29,Canterbury,45+,0,No ticket,5,Travel distance,Email,synthetic
+S0043,2025-08-03,Auckland,13-17,6+,General,10,Cost,TikTok,synthetic
+S0044,2025-06-09,Bay of Plenty,18-24,1-2,Family,7,Cost,TikTok,synthetic
+S0045,2025-08-24,Auckland,18-24,3-5,General,7,Venue facilities,TikTok,synthetic
+S0046,2025-08-28,Auckland,13-17,6+,General,9,No barrier,Instagram,synthetic
+S0047,2025-07-26,Waikato,35-44,1-2,Student,8,Time,Facebook,synthetic
+S0048,2025-06-21,Canterbury,35-44,3-5,General,8,Cost,Email,synthetic
+S0049,2025-06-04,Canterbury,25-34,3-5,General,3,Travel distance,Website,synthetic
+S0050,2025-07-16,Northland,13-17,3-5,General,8,Travel distance,Instagram,synthetic
+S0051,2025-06-13,Wellington,18-24,1-2,Student,8,Time,Facebook,synthetic
+S0052,2025-06-26,Canterbury,35-44,3-5,General,6,No barrier,Website,synthetic
+S0053,2025-06-13,Nelson-Marlborough,45+,1-2,Family,5,Cost,Facebook,synthetic
+S0054,2025-06-29,Canterbury,45+,0,No ticket,8,Cost,Email,synthetic
+S0055,2025-06-21,Auckland,25-34,1-2,General,5,Travel distance,Website,synthetic
+S0056,2025-06-20,Wellington,18-24,1-2,Student,8,Travel distance,Website,synthetic
+S0057,2025-06-18,Taranaki,25-34,1-2,Student,7,Time,TikTok,synthetic
+S0058,2025-06-08,Waikato,18-24,3-5,General,10,Cost,Website,synthetic
+S0059,2025-06-29,Waikato,18-24,6+,General,6,Venue facilities,TikTok,synthetic
+S0060,2025-06-05,Auckland,18-24,3-5,General,10,Cost,Facebook,synthetic
+S0061,2025-07-22,Auckland,45+,6+,General,7,Travel distance,Email,synthetic
+S0062,2025-07-29,Auckland,25-34,0,No ticket,7,Venue facilities,Website,synthetic
+S0063,2025-08-01,Northland,13-17,0,No ticket,5,No barrier,TikTok,synthetic
+S0064,2025-08-21,Wellington,18-24,1-2,General,5,Cost,TikTok,synthetic
+S0065,2025-07-17,Auckland,13-17,0,No ticket,6,Cost,Instagram,synthetic
+S0066,2025-07-06,Wellington,13-17,1-2,General,8,Time,TikTok,synthetic
+S0067,2025-07-01,Auckland,18-24,0,No ticket,2,Venue facilities,TikTok,synthetic
+S0068,2025-06-10,Auckland,45+,1-2,General,6,Cost,Website,synthetic
+S0069,2025-08-27,Auckland,13-17,3-5,Student,8,Venue facilities,TikTok,synthetic
+S0070,2025-07-31,Canterbury,25-34,0,No ticket,8,Cost,Email,synthetic
+S0071,2025-08-18,Waikato,25-34,6+,Student,10,Cost,Email,synthetic
+S0072,2025-07-31,Wellington,18-24,3-5,Student,7,Cost,TikTok,synthetic
+S0073,2025-07-11,Canterbury,13-17,1-2,Family,7,Travel distance,Email,synthetic
+S0074,2025-07-19,Auckland,18-24,3-5,Family,9,Venue facilities,TikTok,synthetic
+S0075,2025-08-21,Wellington,18-24,1-2,General,5,Time,TikTok,synthetic
+S0076,2025-08-14,Wellington,45+,0,No ticket,6,Travel distance,Instagram,synthetic
+S0077,2025-06-01,Auckland,45+,0,No ticket,7,No barrier,Email,synthetic
+S0078,2025-08-29,Auckland,25-34,1-2,Student,7,Cost,Website,synthetic
+S0079,2025-06-18,Auckland,45+,0,No ticket,7,Cost,Website,synthetic
+S0080,2025-06-22,Manawatū-Whanganui,25-34,0,No ticket,7,Travel distance,Instagram,synthetic
+S0081,2025-07-04,Auckland,35-44,0,No ticket,8,Not sure when games are,Email,synthetic
+S0082,2025-08-23,Waikato,13-17,3-5,Family,7,Venue facilities,Instagram,synthetic
+S0083,2025-07-07,Canterbury,35-44,1-2,General,7,Time,TikTok,synthetic
+S0084,2025-08-19,Wellington,18-24,1-2,General,9,Time,Instagram,synthetic
+S0085,2025-07-02,Wellington,35-44,0,No ticket,9,Travel distance,TikTok,synthetic
+S0086,2025-08-28,Auckland,13-17,0,No ticket,6,Time,Instagram,synthetic
+S0087,2025-06-09,West Coast,13-17,0,No ticket,6,Not sure when games are,TikTok,synthetic
+S0088,2025-07-28,Auckland,13-17,0,No ticket,9,Time,TikTok,synthetic
+S0089,2025-07-07,Hawke's Bay,35-44,1-2,Family,5,No barrier,Website,synthetic
+S0090,2025-06-24,Canterbury,18-24,0,No ticket,4,Cost,TikTok,synthetic
+S0091,2025-08-19,Auckland,18-24,0,No ticket,2,Time,TikTok,synthetic
+S0092,2025-07-26,West Coast,45+,3-5,Student,7,Time,Facebook,synthetic
+S0093,2025-07-02,Manawatū-Whanganui,18-24,0,No ticket,7,Cost,Facebook,synthetic
+S0094,2025-08-08,Auckland,35-44,0,No ticket,5,Venue facilities,Email,synthetic
+S0095,2025-08-12,Auckland,35-44,0,No ticket,5,Venue facilities,Facebook,synthetic
+S0096,2025-07-22,Auckland,18-24,0,No ticket,3,Venue facilities,Website,synthetic
+S0097,2025-07-21,Canterbury,18-24,1-2,Student,9,Travel distance,TikTok,synthetic
+S0098,2025-07-26,Wellington,18-24,0,No ticket,10,Cost,TikTok,synthetic
+S0099,2025-07-01,Bay of Plenty,18-24,1-2,Family,3,Not sure when games are,TikTok,synthetic
+S0100,2025-06-19,Gisborne,18-24,3-5,General,5,No barrier,Facebook,synthetic
+S0101,2025-07-14,Auckland,35-44,1-2,Student,7,Not sure when games are,Email,synthetic
+S0102,2025-07-23,Auckland,25-34,6+,General,10,No barrier,Facebook,synthetic
+S0103,2025-07-19,Auckland,35-44,0,No ticket,8,No barrier,Website,synthetic
+S0104,2025-07-07,Auckland,35-44,1-2,General,9,Time,Email,synthetic
+S0105,2025-06-17,Bay of Plenty,45+,1-2,General,8,Not sure when games are,Email,synthetic
+S0106,2025-08-18,Waikato,18-24,3-5,Family,9,Time,TikTok,synthetic
+S0107,2025-07-22,Auckland,35-44,6+,General,10,Cost,Facebook,synthetic
+S0108,2025-06-08,Hawke's Bay,18-24,6+,General,8,No barrier,TikTok,synthetic
+S0109,2025-06-14,Wellington,35-44,6+,Student,6,Not sure when games are,Facebook,synthetic
+S0110,2025-06-01,Northland,35-44,0,No ticket,9,Venue facilities,Email,synthetic
+S0111,2025-08-18,Auckland,45+,1-2,General,6,Travel distance,Facebook,synthetic
+S0112,2025-06-18,Manawatū-Whanganui,45+,0,No ticket,5,Cost,Facebook,synthetic
+S0113,2025-06-08,Auckland,18-24,1-2,General,7,Cost,Facebook,synthetic
+S0114,2025-06-11,Canterbury,45+,3-5,General,6,Not sure when games are,Website,synthetic
+S0115,2025-07-23,Auckland,35-44,0,No ticket,8,Travel distance,TikTok,synthetic
+S0116,2025-06-29,Waikato,18-24,6+,General,7,Cost,TikTok,synthetic
+S0117,2025-06-09,Nelson-Marlborough,25-34,1-2,Family,9,No barrier,Email,synthetic
+S0118,2025-08-04,Bay of Plenty,35-44,6+,General,8,Cost,Website,synthetic
+S0119,2025-07-11,Wellington,18-24,1-2,General,7,Travel distance,Facebook,synthetic
+S0120,2025-06-25,Manawatū-Whanganui,25-34,0,No ticket,3,Cost,Facebook,synthetic
+S0121,2025-07-06,Northland,18-24,0,No ticket,9,Travel distance,Facebook,synthetic
+S0122,2025-08-28,Bay of Plenty,18-24,1-2,General,10,Time,TikTok,synthetic
+S0123,2025-08-25,Waikato,25-34,0,No ticket,6,Travel distance,TikTok,synthetic
+S0124,2025-06-17,Hawke's Bay,25-34,3-5,General,7,Cost,Website,synthetic
+S0125,2025-07-17,Auckland,25-34,0,No ticket,5,Time,Facebook,synthetic
+S0126,2025-08-17,Northland,25-34,0,No ticket,4,Not sure when games are,Facebook,synthetic
+S0127,2025-07-20,Auckland,18-24,1-2,General,6,No barrier,Website,synthetic
+S0128,2025-08-12,Waikato,25-34,1-2,General,6,Cost,Email,synthetic
+S0129,2025-07-17,Auckland,35-44,0,No ticket,8,Cost,Website,synthetic
+S0130,2025-07-28,Southland,45+,0,No ticket,6,Not sure when games are,Website,synthetic
+S0131,2025-06-19,Nelson-Marlborough,13-17,0,No ticket,7,Venue facilities,Instagram,synthetic
+S0132,2025-08-03,Auckland,45+,3-5,General,7,Travel distance,TikTok,synthetic
+S0133,2025-08-27,Canterbury,13-17,0,No ticket,6,Travel distance,TikTok,synthetic
+S0134,2025-07-09,Auckland,35-44,3-5,General,7,Cost,Instagram,synthetic
+S0135,2025-08-24,Auckland,25-34,1-2,General,10,Cost,Email,synthetic
+S0136,2025-06-02,Hawke's Bay,25-34,1-2,Family,9,Cost,Facebook,synthetic
+S0137,2025-07-11,Canterbury,13-17,0,No ticket,5,Cost,TikTok,synthetic
+S0138,2025-06-22,Auckland,35-44,1-2,Family,7,Cost,Facebook,synthetic
+S0139,2025-07-08,Northland,35-44,3-5,General,4,Time,Website,synthetic
+S0140,2025-08-07,Wellington,18-24,3-5,General,7,Cost,TikTok,synthetic
+S0141,2025-08-15,Auckland,45+,1-2,Family,7,Venue facilities,Facebook,synthetic
+S0142,2025-07-31,Otago,45+,6+,General,9,Cost,Email,synthetic
+S0143,2025-07-29,Otago,45+,6+,Student,9,Time,Website,synthetic
+S0144,2025-08-16,Auckland,18-24,3-5,General,8,Travel distance,Email,synthetic
+S0145,2025-08-02,Otago,35-44,0,No ticket,7,Cost,Email,synthetic
+S0146,2025-07-06,Canterbury,18-24,0,No ticket,7,Time,Instagram,synthetic
+S0147,2025-08-17,Auckland,25-34,0,No ticket,6,Time,Email,synthetic
+S0148,2025-08-02,Auckland,25-34,1-2,Student,8,Venue facilities,Website,synthetic
+S0149,2025-07-15,Wellington,13-17,0,No ticket,6,Cost,TikTok,synthetic
+S0150,2025-08-21,Auckland,25-34,1-2,Student,6,Venue facilities,Facebook,synthetic
+S0151,2025-07-28,Wellington,45+,1-2,General,5,Cost,Facebook,synthetic
+S0152,2025-07-03,Auckland,13-17,0,No ticket,6,Cost,Website,synthetic
+S0153,2025-06-02,Auckland,45+,6+,General,9,No barrier,Facebook,synthetic
+S0154,2025-08-14,Bay of Plenty,35-44,1-2,General,6,Cost,Facebook,synthetic
+S0155,2025-07-06,Auckland,13-17,1-2,Family,5,Travel distance,TikTok,synthetic
+S0156,2025-07-27,Bay of Plenty,45+,1-2,General,5,Venue facilities,Email,synthetic
+S0157,2025-08-28,Canterbury,35-44,6+,General,9,Cost,TikTok,synthetic
+S0158,2025-07-22,Waikato,35-44,6+,Student,10,Time,Email,synthetic
+S0159,2025-08-12,Auckland,45+,1-2,Student,5,Not sure when games are,Website,synthetic
+S0160,2025-08-18,Hawke's Bay,35-44,3-5,General,7,Not sure when games are,Website,synthetic
+S0161,2025-06-04,Auckland,45+,1-2,Student,4,Not sure when games are,Email,synthetic
+S0162,2025-06-26,Canterbury,25-34,6+,General,9,Cost,Email,synthetic
+S0163,2025-06-06,Canterbury,13-17,6+,Student,10,Cost,TikTok,synthetic
+S0164,2025-06-18,Nelson-Marlborough,18-24,0,No ticket,7,Travel distance,TikTok,synthetic
+S0165,2025-08-18,Northland,18-24,0,No ticket,7,Cost,TikTok,synthetic
+S0166,2025-08-08,Waikato,18-24,1-2,Family,9,Time,TikTok,synthetic
+S0167,2025-07-08,Auckland,35-44,0,No ticket,7,No barrier,Email,synthetic
+S0168,2025-08-09,Manawatū-Whanganui,35-44,6+,Student,8,Cost,Email,synthetic
+S0169,2025-08-05,Bay of Plenty,35-44,1-2,General,4,Not sure when games are,Website,synthetic
+S0170,2025-08-26,Otago,35-44,3-5,General,6,No barrier,Email,synthetic
+S0171,2025-06-22,Auckland,18-24,3-5,Student,5,Time,TikTok,synthetic
+S0172,2025-07-16,Nelson-Marlborough,35-44,3-5,Family,8,Not sure when games are,Website,synthetic
+S0173,2025-07-12,Wellington,35-44,1-2,General,7,Travel distance,Website,synthetic
+S0174,2025-08-22,Waikato,13-17,0,No ticket,8,Travel distance,Website,synthetic
+S0175,2025-08-28,Otago,35-44,3-5,General,5,Venue facilities,Email,synthetic
+S0176,2025-07-03,Wellington,35-44,3-5,General,7,Venue facilities,Email,synthetic
+S0177,2025-06-04,Nelson-Marlborough,25-34,3-5,General,8,Cost,Facebook,synthetic
+S0178,2025-07-20,Nelson-Marlborough,18-24,0,No ticket,6,Travel distance,TikTok,synthetic
+S0179,2025-07-18,Auckland,25-34,6+,General,8,Cost,Facebook,synthetic
+S0180,2025-08-23,Canterbury,35-44,3-5,General,6,No barrier,Email,synthetic
+S0181,2025-08-19,Bay of Plenty,18-24,1-2,General,6,No barrier,Facebook,synthetic
+S0182,2025-07-08,Southland,45+,1-2,General,9,Travel distance,Email,synthetic
+S0183,2025-07-14,Manawatū-Whanganui,18-24,0,No ticket,5,No barrier,Instagram,synthetic
+S0184,2025-07-24,Canterbury,13-17,1-2,General,6,Travel distance,TikTok,synthetic
+S0185,2025-08-10,Auckland,13-17,0,No ticket,4,Time,Instagram,synthetic
+S0186,2025-08-13,Auckland,35-44,3-5,General,9,Travel distance,TikTok,synthetic
+S0187,2025-06-06,Auckland,25-34,1-2,General,8,Venue facilities,Website,synthetic
+S0188,2025-06-16,Bay of Plenty,45+,3-5,Family,8,Travel distance,Email,synthetic
+S0189,2025-06-29,Taranaki,45+,0,No ticket,4,Cost,Email,synthetic
+S0190,2025-06-26,Auckland,18-24,6+,Student,8,Travel distance,TikTok,synthetic
+S0191,2025-06-25,Nelson-Marlborough,45+,0,No ticket,4,Time,Facebook,synthetic
+S0192,2025-08-02,Manawatū-Whanganui,35-44,1-2,General,6,Cost,Website,synthetic
+S0193,2025-06-30,Auckland,35-44,0,No ticket,8,Venue facilities,Email,synthetic
+S0194,2025-08-22,Auckland,18-24,3-5,General,9,Venue facilities,TikTok,synthetic
+S0195,2025-07-06,Nelson-Marlborough,13-17,1-2,General,6,Travel distance,Facebook,synthetic
+S0196,2025-08-01,Wellington,18-24,1-2,General,8,Cost,TikTok,synthetic
+S0197,2025-07-09,Otago,13-17,0,No ticket,5,Not sure when games are,Website,synthetic
+S0198,2025-08-13,Otago,25-34,1-2,Family,5,Cost,TikTok,synthetic
+S0199,2025-06-22,Auckland,45+,1-2,General,7,Cost,Email,synthetic
+S0200,2025-06-17,Auckland,35-44,3-5,General,8,Travel distance,Email,synthetic
+S0201,2025-08-24,Auckland,35-44,6+,General,6,Time,Website,synthetic
+S0202,2025-08-24,Auckland,18-24,1-2,General,9,Cost,Instagram,synthetic
+S0203,2025-06-05,Canterbury,18-24,0,No ticket,4,Not sure when games are,TikTok,synthetic
+S0204,2025-08-18,Otago,18-24,1-2,Student,6,Not sure when games are,Instagram,synthetic
+S0205,2025-08-08,Gisborne,18-24,1-2,Family,5,Travel distance,TikTok,synthetic
+S0206,2025-08-24,Bay of Plenty,18-24,3-5,General,6,Time,Instagram,synthetic
+S0207,2025-06-18,Waikato,25-34,0,No ticket,7,Cost,Facebook,synthetic
+S0208,2025-08-28,Auckland,45+,1-2,General,6,Travel distance,Facebook,synthetic
+S0209,2025-08-09,Auckland,18-24,3-5,Student,8,Cost,Website,synthetic
+S0210,2025-06-13,Auckland,13-17,6+,Family,10,Cost,Facebook,synthetic
+S0211,2025-06-02,Waikato,35-44,6+,General,10,Time,Instagram,synthetic
+S0212,2025-06-27,Auckland,35-44,1-2,General,10,No barrier,Instagram,synthetic
+S0213,2025-06-14,Canterbury,45+,6+,General,5,No barrier,Website,synthetic
+S0214,2025-06-21,Northland,18-24,3-5,General,8,Cost,Instagram,synthetic
+S0215,2025-08-01,Waikato,35-44,1-2,Student,5,Time,Email,synthetic
+S0216,2025-08-29,Canterbury,25-34,0,No ticket,6,Not sure when games are,Email,synthetic
+S0217,2025-07-10,Bay of Plenty,35-44,0,No ticket,8,No barrier,Instagram,synthetic
+S0218,2025-06-04,Auckland,45+,3-5,General,6,No barrier,Email,synthetic
+S0219,2025-06-22,Bay of Plenty,25-34,0,No ticket,3,Travel distance,TikTok,synthetic
+S0220,2025-08-13,Hawke's Bay,18-24,0,No ticket,2,Venue facilities,Instagram,synthetic
+S0221,2025-08-22,Bay of Plenty,18-24,0,No ticket,5,Travel distance,Facebook,synthetic
+S0222,2025-08-12,Auckland,25-34,1-2,Family,5,Travel distance,Facebook,synthetic
+S0223,2025-07-15,Auckland,18-24,1-2,General,7,Travel distance,Website,synthetic
+S0224,2025-08-10,Auckland,35-44,1-2,General,7,Cost,Website,synthetic
+S0225,2025-06-13,Auckland,45+,3-5,General,9,Travel distance,Website,synthetic
+S0226,2025-07-12,Southland,13-17,0,No ticket,3,Cost,TikTok,synthetic
+S0227,2025-07-04,Auckland,25-34,1-2,General,5,Time,Instagram,synthetic
+S0228,2025-08-13,Canterbury,25-34,1-2,General,9,Cost,Instagram,synthetic
+S0229,2025-07-04,Manawatū-Whanganui,25-34,3-5,General,9,Travel distance,TikTok,synthetic
+S0230,2025-08-03,Auckland,35-44,0,No ticket,8,Cost,Website,synthetic
+S0231,2025-08-24,Auckland,45+,1-2,General,7,Travel distance,Website,synthetic
+S0232,2025-06-18,Hawke's Bay,35-44,3-5,General,8,Cost,Instagram,synthetic
+S0233,2025-06-28,Auckland,35-44,0,No ticket,5,Cost,Website,synthetic
+S0234,2025-06-30,Bay of Plenty,45+,0,No ticket,7,No barrier,Facebook,synthetic
+S0235,2025-08-13,Wellington,18-24,6+,Student,9,Cost,TikTok,synthetic
+S0236,2025-08-11,Canterbury,18-24,6+,Student,9,Cost,TikTok,synthetic
+S0237,2025-06-19,Bay of Plenty,18-24,0,No ticket,5,Not sure when games are,Instagram,synthetic
+S0238,2025-06-03,Auckland,25-34,1-2,Family,9,Cost,TikTok,synthetic
+S0239,2025-06-08,Auckland,45+,1-2,Family,5,Venue facilities,Website,synthetic
+S0240,2025-07-19,Nelson-Marlborough,25-34,3-5,General,4,Time,TikTok,synthetic
+S0241,2025-08-09,Taranaki,18-24,1-2,General,6,Not sure when games are,Instagram,synthetic
+S0242,2025-07-10,Manawatū-Whanganui,25-34,1-2,Family,10,Travel distance,Website,synthetic
+S0243,2025-06-02,Auckland,18-24,0,No ticket,8,Travel distance,Instagram,synthetic
+S0244,2025-07-02,Auckland,13-17,1-2,General,7,Travel distance,TikTok,synthetic
+S0245,2025-07-15,Taranaki,35-44,1-2,General,4,Travel distance,Facebook,synthetic
+S0246,2025-07-05,Auckland,25-34,3-5,Student,5,Venue facilities,Website,synthetic
+S0247,2025-06-12,Auckland,25-34,1-2,General,5,Venue facilities,Instagram,synthetic
+S0248,2025-07-22,Auckland,25-34,6+,Family,10,Cost,TikTok,synthetic
+S0249,2025-06-19,Auckland,18-24,0,No ticket,6,Time,Website,synthetic
+S0250,2025-08-14,Auckland,45+,1-2,General,9,Cost,TikTok,synthetic
+S0251,2025-07-11,Bay of Plenty,25-34,3-5,General,10,No barrier,Website,synthetic
+S0252,2025-07-30,Canterbury,35-44,1-2,General,10,Not sure when games are,Email,synthetic
+S0253,2025-07-12,Auckland,35-44,6+,General,10,Travel distance,Website,synthetic
+S0254,2025-07-21,Bay of Plenty,45+,1-2,Family,8,Travel distance,Facebook,synthetic
+S0255,2025-07-11,Wellington,13-17,0,No ticket,7,Time,TikTok,synthetic
+S0256,2025-06-15,Waikato,35-44,1-2,General,10,Cost,Email,synthetic
+S0257,2025-08-06,Waikato,13-17,0,No ticket,5,Travel distance,TikTok,synthetic
+S0258,2025-06-28,Nelson-Marlborough,45+,1-2,Student,9,Not sure when games are,Instagram,synthetic
+S0259,2025-08-22,Wellington,13-17,0,No ticket,5,No barrier,Instagram,synthetic
+S0260,2025-07-17,Manawatū-Whanganui,25-34,3-5,Student,7,No barrier,Instagram,synthetic
+S0261,2025-07-21,Waikato,18-24,0,No ticket,7,Cost,Instagram,synthetic
+S0262,2025-07-11,Waikato,25-34,0,No ticket,5,Venue facilities,Email,synthetic
+S0263,2025-06-25,Auckland,25-34,0,No ticket,6,Cost,Website,synthetic
+S0264,2025-06-01,Southland,25-34,1-2,General,5,Cost,Facebook,synthetic
+S0265,2025-08-01,Wellington,18-24,0,No ticket,8,Travel distance,Facebook,synthetic
+S0266,2025-06-03,Hawke's Bay,45+,1-2,Student,6,Travel distance,Website,synthetic
+S0267,2025-08-24,Waikato,18-24,1-2,Family,5,Not sure when games are,Instagram,synthetic
+S0268,2025-07-07,Northland,35-44,3-5,Student,10,Cost,Email,synthetic
+S0269,2025-06-16,Taranaki,45+,1-2,General,9,Travel distance,TikTok,synthetic
+S0270,2025-07-23,Bay of Plenty,35-44,0,No ticket,6,No barrier,Facebook,synthetic
+S0271,2025-07-06,Bay of Plenty,13-17,1-2,General,9,Cost,TikTok,synthetic
+S0272,2025-08-27,Taranaki,13-17,3-5,General,8,No barrier,TikTok,synthetic
+S0273,2025-06-08,Auckland,18-24,6+,General,10,Travel distance,Facebook,synthetic
+S0274,2025-06-26,Wellington,45+,1-2,Family,8,Venue facilities,Website,synthetic
+S0275,2025-06-24,Waikato,25-34,3-5,General,7,Venue facilities,Facebook,synthetic
+S0276,2025-08-04,Auckland,13-17,0,No ticket,6,Travel distance,TikTok,synthetic
+S0277,2025-06-08,Bay of Plenty,13-17,0,No ticket,5,No barrier,TikTok,synthetic
+S0278,2025-08-14,Bay of Plenty,18-24,0,No ticket,7,Cost,Website,synthetic
+S0279,2025-06-18,Otago,25-34,0,No ticket,4,Time,TikTok,synthetic
+S0280,2025-06-14,Waikato,35-44,6+,Family,8,Travel distance,Facebook,synthetic
+S0281,2025-06-26,Otago,35-44,1-2,Student,6,Venue facilities,Website,synthetic
+S0282,2025-06-17,Bay of Plenty,25-34,1-2,General,9,Cost,Instagram,synthetic
+S0283,2025-06-07,West Coast,25-34,0,No ticket,2,Not sure when games are,TikTok,synthetic
+S0284,2025-06-25,Hawke's Bay,45+,3-5,General,10,Cost,Website,synthetic
+S0285,2025-08-19,Auckland,25-34,1-2,General,7,Time,Facebook,synthetic
+S0286,2025-06-11,Waikato,35-44,3-5,Family,4,Cost,Facebook,synthetic
+S0287,2025-07-28,Nelson-Marlborough,13-17,1-2,Family,5,Cost,Email,synthetic
+S0288,2025-08-04,Taranaki,25-34,3-5,Student,10,Travel distance,TikTok,synthetic
+S0289,2025-07-30,Manawatū-Whanganui,35-44,3-5,General,9,Venue facilities,Website,synthetic
+S0290,2025-08-03,Nelson-Marlborough,18-24,6+,Student,10,Travel distance,TikTok,synthetic
+S0291,2025-06-29,Manawatū-Whanganui,25-34,6+,Family,10,Travel distance,TikTok,synthetic
+S0292,2025-07-10,Waikato,18-24,0,No ticket,7,Travel distance,TikTok,synthetic
+S0293,2025-07-17,Bay of Plenty,25-34,1-2,Family,7,Time,Facebook,synthetic
+S0294,2025-06-15,Wellington,35-44,1-2,General,7,Cost,Instagram,synthetic
+S0295,2025-08-20,Northland,35-44,6+,General,7,Travel distance,Facebook,synthetic
+S0296,2025-08-13,Auckland,13-17,6+,General,9,Cost,TikTok,synthetic
+S0297,2025-08-13,Nelson-Marlborough,25-34,0,No ticket,7,Not sure when games are,Website,synthetic
+S0298,2025-06-25,Canterbury,13-17,6+,Student,9,Cost,TikTok,synthetic
+S0299,2025-08-11,Waikato,18-24,1-2,General,7,Not sure when games are,Email,synthetic
+S0300,2025-06-13,Auckland,13-17,3-5,Student,9,Time,TikTok,synthetic
+S0301,2025-08-15,Auckland,13-17,0,No ticket,6,Time,TikTok,synthetic
+S0302,2025-06-13,Otago,18-24,0,No ticket,5,Venue facilities,Instagram,synthetic
+S0303,2025-07-30,Southland,13-17,6+,Student,10,Travel distance,Instagram,synthetic
+S0304,2025-07-11,Wellington,13-17,0,No ticket,4,No barrier,Instagram,synthetic
+S0305,2025-06-25,Manawatū-Whanganui,25-34,6+,Family,10,Cost,TikTok,synthetic
+S0306,2025-07-19,Auckland,35-44,0,No ticket,4,No barrier,Website,synthetic
+S0307,2025-06-05,Southland,13-17,1-2,General,7,Travel distance,Instagram,synthetic
+S0308,2025-08-08,Waikato,18-24,1-2,General,6,Venue facilities,TikTok,synthetic
+S0309,2025-07-30,Waikato,18-24,1-2,Student,7,Venue facilities,Instagram,synthetic
+S0310,2025-07-14,Canterbury,25-34,1-2,Student,5,Travel distance,Email,synthetic
+S0311,2025-06-13,Manawatū-Whanganui,35-44,1-2,General,8,Cost,Website,synthetic
+S0312,2025-06-02,Wellington,35-44,1-2,General,7,Cost,Email,synthetic
+S0313,2025-06-18,Auckland,45+,0,No ticket,8,Cost,Email,synthetic
+S0314,2025-08-10,Waikato,18-24,0,No ticket,5,Time,TikTok,synthetic
+S0315,2025-06-08,Waikato,13-17,0,No ticket,8,Not sure when games are,Instagram,synthetic
+S0316,2025-07-04,Auckland,45+,1-2,Family,6,Time,Instagram,synthetic
+S0317,2025-08-02,Canterbury,18-24,0,No ticket,6,Travel distance,Facebook,synthetic
+S0318,2025-07-21,Nelson-Marlborough,18-24,0,No ticket,9,No barrier,Email,synthetic
+S0319,2025-08-05,Auckland,18-24,1-2,Family,7,Not sure when games are,Website,synthetic
+S0320,2025-06-16,Auckland,18-24,6+,Family,10,Travel distance,TikTok,synthetic
+S0321,2025-06-05,Waikato,13-17,0,No ticket,1,Time,TikTok,synthetic
+S0322,2025-08-13,Wellington,45+,6+,General,4,Time,Website,synthetic
+S0323,2025-08-19,Bay of Plenty,35-44,0,No ticket,5,Venue facilities,Website,synthetic
+S0324,2025-07-23,Auckland,35-44,3-5,Student,8,Cost,Facebook,synthetic
+S0325,2025-06-24,Auckland,13-17,0,No ticket,3,Cost,TikTok,synthetic
+S0326,2025-07-17,Wellington,25-34,1-2,General,7,Venue facilities,TikTok,synthetic
+S0327,2025-07-04,Wellington,25-34,1-2,Family,9,Cost,Email,synthetic
+S0328,2025-08-04,Waikato,25-34,0,No ticket,3,No barrier,Website,synthetic
+S0329,2025-07-16,Canterbury,35-44,6+,General,7,Cost,Website,synthetic
+S0330,2025-08-05,Canterbury,45+,1-2,Student,4,Cost,Email,synthetic
+S0331,2025-07-22,Canterbury,18-24,1-2,General,8,Not sure when games are,Instagram,synthetic
+S0332,2025-07-13,Auckland,45+,3-5,Student,5,Travel distance,Website,synthetic
+S0333,2025-06-21,Otago,18-24,1-2,General,7,Cost,TikTok,synthetic
+S0334,2025-07-25,Bay of Plenty,18-24,6+,General,8,Time,Instagram,synthetic
+S0335,2025-07-05,Manawatū-Whanganui,13-17,6+,General,8,Travel distance,TikTok,synthetic
+S0336,2025-08-08,Bay of Plenty,18-24,1-2,Student,6,Time,TikTok,synthetic
+S0337,2025-07-01,Canterbury,13-17,1-2,Family,5,Cost,TikTok,synthetic
+S0338,2025-07-17,Auckland,25-34,1-2,Student,9,Not sure when games are,Instagram,synthetic
+S0339,2025-06-09,Taranaki,35-44,0,No ticket,7,Time,Email,synthetic
+S0340,2025-06-30,Northland,35-44,0,No ticket,6,Venue facilities,Instagram,synthetic
+S0341,2025-06-10,Auckland,35-44,1-2,Student,6,Cost,Email,synthetic
+S0342,2025-07-04,Auckland,45+,0,No ticket,2,Cost,Email,synthetic
+S0343,2025-07-10,Waikato,35-44,1-2,General,10,Time,Email,synthetic
+S0344,2025-07-17,Auckland,35-44,6+,General,8,Cost,Instagram,synthetic
+S0345,2025-06-24,Auckland,25-34,1-2,Student,3,Cost,Instagram,synthetic
+S0346,2025-07-27,Canterbury,35-44,0,No ticket,7,Cost,Email,synthetic
+S0347,2025-06-13,Auckland,18-24,0,No ticket,4,Travel distance,TikTok,synthetic
+S0348,2025-08-22,Canterbury,18-24,3-5,Family,8,Not sure when games are,Instagram,synthetic
+S0349,2025-06-04,Waikato,45+,0,No ticket,6,No barrier,Instagram,synthetic
+S0350,2025-08-28,Wellington,18-24,0,No ticket,7,Cost,TikTok,synthetic
+S0351,2025-06-01,Auckland,45+,0,No ticket,7,Time,Email,synthetic
+S0352,2025-08-13,Auckland,18-24,0,No ticket,7,Venue facilities,Facebook,synthetic
+S0353,2025-07-31,Auckland,18-24,6+,General,7,Time,TikTok,synthetic
+S0354,2025-06-11,Otago,18-24,0,No ticket,5,Travel distance,Instagram,synthetic
+S0355,2025-06-15,Waikato,35-44,0,No ticket,10,Time,Facebook,synthetic
+S0356,2025-06-08,Auckland,18-24,1-2,General,9,Cost,TikTok,synthetic
+S0357,2025-07-18,Otago,35-44,0,No ticket,9,Venue facilities,Website,synthetic
+S0358,2025-07-20,Auckland,13-17,0,No ticket,6,Time,Instagram,synthetic
+S0359,2025-06-28,Auckland,45+,6+,Student,9,Cost,TikTok,synthetic
+S0360,2025-07-25,Bay of Plenty,35-44,1-2,Family,8,Not sure when games are,Instagram,synthetic
+S0361,2025-06-02,Otago,45+,3-5,General,8,Venue facilities,Email,synthetic
+S0362,2025-06-23,Waikato,35-44,0,No ticket,7,Travel distance,Facebook,synthetic
+S0363,2025-08-09,Nelson-Marlborough,35-44,3-5,General,4,No barrier,Facebook,synthetic
+S0364,2025-08-09,Bay of Plenty,18-24,1-2,Student,8,Travel distance,TikTok,synthetic
+S0365,2025-07-15,Northland,25-34,0,No ticket,5,Venue facilities,Website,synthetic
+S0366,2025-07-24,Manawatū-Whanganui,45+,0,No ticket,8,Cost,Facebook,synthetic
+S0367,2025-07-25,Auckland,18-24,0,No ticket,5,No barrier,TikTok,synthetic
+S0368,2025-07-24,Canterbury,18-24,1-2,General,6,Not sure when games are,TikTok,synthetic
+S0369,2025-07-07,Northland,45+,0,No ticket,3,Cost,Email,synthetic
+S0370,2025-06-30,Auckland,35-44,0,No ticket,6,Travel distance,Facebook,synthetic
+S0371,2025-08-27,Auckland,25-34,3-5,Family,8,Cost,Website,synthetic
+S0372,2025-07-20,Canterbury,35-44,3-5,Student,10,Travel distance,Email,synthetic
+S0373,2025-07-08,Auckland,18-24,3-5,Family,7,Cost,TikTok,synthetic
+S0374,2025-07-01,Canterbury,35-44,0,No ticket,6,Venue facilities,Facebook,synthetic
+S0375,2025-08-18,Otago,35-44,0,No ticket,8,No barrier,Email,synthetic
+S0376,2025-08-13,Auckland,13-17,1-2,Family,7,Cost,Instagram,synthetic
+S0377,2025-07-04,Northland,25-34,1-2,General,8,No barrier,Facebook,synthetic
+S0378,2025-06-16,West Coast,35-44,0,No ticket,6,Venue facilities,Email,synthetic
+S0379,2025-06-16,Auckland,18-24,0,No ticket,8,Time,Website,synthetic
+S0380,2025-07-20,Auckland,25-34,0,No ticket,7,Venue facilities,Email,synthetic
+S0381,2025-07-04,Auckland,35-44,1-2,Family,4,Time,Email,synthetic
+S0382,2025-08-21,Northland,45+,0,No ticket,9,Travel distance,Email,synthetic
+S0383,2025-08-16,Auckland,45+,0,No ticket,6,Cost,Facebook,synthetic
+S0384,2025-06-25,Northland,18-24,6+,Family,9,Time,Instagram,synthetic
+S0385,2025-08-10,Hawke's Bay,25-34,1-2,Family,6,Venue facilities,Email,synthetic
+S0386,2025-07-29,Auckland,35-44,1-2,General,7,Cost,Email,synthetic
+S0387,2025-07-16,Manawatū-Whanganui,25-34,0,No ticket,4,Cost,Website,synthetic
+S0388,2025-07-02,Bay of Plenty,45+,3-5,General,10,No barrier,Website,synthetic
+S0389,2025-06-15,Taranaki,35-44,3-5,Student,9,Travel distance,Website,synthetic
+S0390,2025-08-11,Northland,45+,3-5,Family,6,Travel distance,Facebook,synthetic
+S0391,2025-06-21,Auckland,18-24,1-2,General,9,Venue facilities,TikTok,synthetic
+S0392,2025-06-28,Taranaki,35-44,1-2,Student,10,Venue facilities,Website,synthetic
+S0393,2025-06-17,Canterbury,35-44,0,No ticket,5,No barrier,Facebook,synthetic
+S0394,2025-06-03,Nelson-Marlborough,25-34,0,No ticket,8,No barrier,Facebook,synthetic
+S0395,2025-06-09,Wellington,35-44,1-2,Student,7,Not sure when games are,TikTok,synthetic
+S0396,2025-08-20,Auckland,25-34,0,No ticket,7,Cost,Email,synthetic
+S0397,2025-06-12,Auckland,13-17,1-2,General,8,Venue facilities,Instagram,synthetic
+S0398,2025-06-27,Otago,13-17,0,No ticket,7,Venue facilities,TikTok,synthetic
+S0399,2025-07-05,Canterbury,13-17,6+,General,7,No barrier,TikTok,synthetic
+S0400,2025-08-02,Wellington,45+,1-2,Family,9,Travel distance,Website,synthetic
+S0401,2025-07-22,Otago,18-24,3-5,General,6,Travel distance,Facebook,synthetic
+S0402,2025-08-04,Wellington,35-44,3-5,Family,9,Cost,Email,synthetic
+S0403,2025-08-01,Canterbury,13-17,0,No ticket,8,Venue facilities,TikTok,synthetic
+S0404,2025-06-15,Taranaki,18-24,3-5,General,4,Cost,Facebook,synthetic
+S0405,2025-07-01,Wellington,45+,0,No ticket,7,Cost,Email,synthetic
+S0406,2025-07-18,Manawatū-Whanganui,18-24,6+,General,7,Cost,Instagram,synthetic
+S0407,2025-06-04,Auckland,25-34,1-2,Student,6,Time,Email,synthetic
+S0408,2025-06-09,Bay of Plenty,25-34,1-2,Student,2,Time,Facebook,synthetic
+S0409,2025-06-11,Auckland,45+,1-2,General,7,Venue facilities,Email,synthetic
+S0410,2025-07-22,Canterbury,18-24,0,No ticket,4,Venue facilities,Facebook,synthetic
+S0411,2025-06-22,Hawke's Bay,45+,0,No ticket,7,Not sure when games are,Facebook,synthetic
+S0412,2025-06-28,Canterbury,35-44,1-2,Student,7,Travel distance,Email,synthetic
+S0413,2025-08-01,Auckland,18-24,0,No ticket,6,Travel distance,Facebook,synthetic
+S0414,2025-08-24,Northland,45+,6+,General,8,Travel distance,Email,synthetic
+S0415,2025-08-09,Auckland,13-17,6+,Student,7,No barrier,Instagram,synthetic
+S0416,2025-08-29,Auckland,18-24,1-2,Student,10,Venue facilities,Facebook,synthetic
+S0417,2025-07-26,Hawke's Bay,35-44,6+,General,10,Cost,Instagram,synthetic
+S0418,2025-07-05,Auckland,13-17,3-5,Student,8,No barrier,TikTok,synthetic
+S0419,2025-07-28,Canterbury,45+,1-2,General,6,Travel distance,Website,synthetic
+S0420,2025-08-21,Auckland,18-24,1-2,Family,5,Cost,TikTok,synthetic
+S0421,2025-06-29,Auckland,35-44,6+,Student,9,Time,Email,synthetic
+S0422,2025-06-11,Bay of Plenty,25-34,3-5,General,5,No barrier,Email,synthetic
+S0423,2025-08-08,Canterbury,35-44,3-5,Student,7,Cost,Facebook,synthetic
+S0424,2025-06-03,Bay of Plenty,35-44,3-5,General,10,Travel distance,Facebook,synthetic
+S0425,2025-08-04,Wellington,25-34,0,No ticket,9,Venue facilities,Website,synthetic
+S0426,2025-07-20,Waikato,35-44,0,No ticket,7,Venue facilities,Instagram,synthetic
+S0427,2025-08-10,Otago,13-17,3-5,Student,4,Time,TikTok,synthetic
+S0428,2025-07-08,Nelson-Marlborough,35-44,0,No ticket,4,Time,Facebook,synthetic
+S0429,2025-06-25,Canterbury,13-17,1-2,General,9,No barrier,Instagram,synthetic
+S0430,2025-07-15,Canterbury,25-34,1-2,General,6,Travel distance,Facebook,synthetic
+S0431,2025-08-01,Auckland,18-24,6+,Student,10,Travel distance,Instagram,synthetic
+S0432,2025-06-27,Nelson-Marlborough,25-34,3-5,Student,10,Travel distance,Email,synthetic
+S0433,2025-07-16,Auckland,13-17,6+,Family,7,Cost,TikTok,synthetic
+S0434,2025-08-20,Hawke's Bay,35-44,0,No ticket,7,Cost,Facebook,synthetic
+S0435,2025-06-20,Waikato,13-17,3-5,Student,10,Time,Facebook,synthetic
+S0436,2025-07-22,Waikato,35-44,3-5,Family,9,Travel distance,Email,synthetic
+S0437,2025-07-30,Otago,13-17,1-2,Family,9,Travel distance,TikTok,synthetic
+S0438,2025-07-30,Auckland,25-34,0,No ticket,6,Travel distance,Facebook,synthetic
+S0439,2025-06-17,Hawke's Bay,45+,3-5,General,10,Venue facilities,Email,synthetic
+S0440,2025-06-01,Auckland,35-44,6+,General,8,Not sure when games are,Facebook,synthetic
+S0441,2025-06-17,Waikato,45+,3-5,Family,5,Travel distance,Facebook,synthetic
+S0442,2025-08-16,Auckland,45+,0,No ticket,4,Cost,Website,synthetic
+S0443,2025-06-03,Waikato,13-17,1-2,General,8,Travel distance,TikTok,synthetic
+S0444,2025-08-03,Hawke's Bay,18-24,1-2,Family,9,Time,Instagram,synthetic
+S0445,2025-06-22,Waikato,25-34,1-2,General,5,Venue facilities,Website,synthetic
+S0446,2025-06-14,Auckland,18-24,3-5,General,7,Travel distance,Facebook,synthetic
+S0447,2025-08-12,Auckland,18-24,1-2,General,8,Cost,TikTok,synthetic
+S0448,2025-08-16,Otago,18-24,6+,Family,10,Not sure when games are,Instagram,synthetic
+S0449,2025-06-07,Nelson-Marlborough,25-34,3-5,General,10,Travel distance,Facebook,synthetic
+S0450,2025-07-08,Auckland,35-44,1-2,General,9,Cost,Email,synthetic
+S0451,2025-08-23,Auckland,18-24,3-5,Family,8,Cost,Website,synthetic
+S0452,2025-07-29,Hawke's Bay,25-34,1-2,Family,9,Time,Facebook,synthetic
+S0453,2025-06-30,Auckland,35-44,6+,General,7,Not sure when games are,Website,synthetic
+S0454,2025-08-24,Auckland,25-34,1-2,General,4,Travel distance,Website,synthetic
+S0455,2025-06-11,Waikato,25-34,1-2,General,9,Not sure when games are,TikTok,synthetic
+S0456,2025-07-21,Auckland,18-24,1-2,Student,4,Cost,Facebook,synthetic
+S0457,2025-06-28,Auckland,45+,0,No ticket,7,Time,Email,synthetic
+S0458,2025-07-19,Wellington,45+,0,No ticket,8,Cost,Facebook,synthetic
+S0459,2025-06-05,Manawatū-Whanganui,18-24,1-2,General,8,Cost,Instagram,synthetic
+S0460,2025-06-04,Otago,18-24,0,No ticket,8,Travel distance,Facebook,synthetic
+S0461,2025-06-22,Otago,25-34,0,No ticket,5,Cost,TikTok,synthetic
+S0462,2025-06-06,Wellington,25-34,3-5,General,7,Time,TikTok,synthetic
+S0463,2025-08-02,Auckland,18-24,0,No ticket,5,Cost,TikTok,synthetic
+S0464,2025-06-20,Wellington,18-24,0,No ticket,5,Time,Website,synthetic
+S0465,2025-07-03,Canterbury,45+,1-2,General,4,Travel distance,Email,synthetic
+S0466,2025-07-26,Canterbury,35-44,6+,Student,8,Time,Email,synthetic
+S0467,2025-08-22,Manawatū-Whanganui,13-17,3-5,General,9,Travel distance,Website,synthetic
+S0468,2025-07-20,Northland,25-34,1-2,General,7,Not sure when games are,Email,synthetic
+S0469,2025-06-25,Auckland,35-44,0,No ticket,6,Time,TikTok,synthetic
+S0470,2025-07-13,Bay of Plenty,18-24,1-2,Student,7,Time,Website,synthetic
+S0471,2025-07-28,Manawatū-Whanganui,45+,1-2,General,5,Cost,Website,synthetic
+S0472,2025-07-08,Taranaki,25-34,0,No ticket,5,Cost,TikTok,synthetic
+S0473,2025-08-22,Canterbury,45+,0,No ticket,5,Not sure when games are,Website,synthetic
+S0474,2025-08-10,Bay of Plenty,13-17,3-5,General,8,Not sure when games are,Website,synthetic
+S0475,2025-08-18,Bay of Plenty,25-34,3-5,Family,5,Time,Website,synthetic
+S0476,2025-06-04,Bay of Plenty,13-17,1-2,Family,6,Not sure when games are,TikTok,synthetic
+S0477,2025-08-14,Manawatū-Whanganui,35-44,0,No ticket,8,Venue facilities,Email,synthetic
+S0478,2025-08-22,West Coast,25-34,1-2,General,7,Not sure when games are,Website,synthetic
+S0479,2025-06-02,Hawke's Bay,25-34,0,No ticket,7,Cost,Email,synthetic
+S0480,2025-08-16,Wellington,13-17,0,No ticket,5,No barrier,TikTok,synthetic
+S0481,2025-07-08,Manawatū-Whanganui,13-17,0,No ticket,2,Time,TikTok,synthetic
+S0482,2025-07-23,Canterbury,18-24,6+,General,10,Venue facilities,TikTok,synthetic
+S0483,2025-06-11,Northland,25-34,3-5,General,4,Venue facilities,Instagram,synthetic
+S0484,2025-08-22,Manawatū-Whanganui,18-24,0,No ticket,5,Travel distance,TikTok,synthetic
+S0485,2025-08-03,Hawke's Bay,35-44,1-2,General,7,No barrier,Website,synthetic
+S0486,2025-06-07,Auckland,25-34,0,No ticket,5,Time,TikTok,synthetic
+S0487,2025-08-10,Canterbury,18-24,3-5,General,7,Time,Instagram,synthetic
+S0488,2025-08-23,Hawke's Bay,18-24,1-2,Family,4,Venue facilities,Instagram,synthetic
+S0489,2025-06-10,Hawke's Bay,35-44,3-5,Student,9,Time,Instagram,synthetic
+S0490,2025-08-15,Northland,18-24,3-5,Student,8,Venue facilities,TikTok,synthetic
+S0491,2025-08-02,Hawke's Bay,13-17,3-5,Student,9,Time,TikTok,synthetic
+S0492,2025-06-07,Wellington,35-44,1-2,General,4,Not sure when games are,Email,synthetic
+S0493,2025-06-20,Auckland,18-24,1-2,General,8,Cost,TikTok,synthetic
+S0494,2025-08-04,Auckland,35-44,3-5,General,8,Venue facilities,Website,synthetic
+S0495,2025-06-15,Manawatū-Whanganui,35-44,0,No ticket,5,Cost,Instagram,synthetic
+S0496,2025-06-17,Wellington,18-24,1-2,General,5,No barrier,Instagram,synthetic
+S0497,2025-07-21,Wellington,13-17,3-5,Student,7,Not sure when games are,Instagram,synthetic
+S0498,2025-07-20,Canterbury,13-17,0,No ticket,7,Travel distance,Instagram,synthetic
+S0499,2025-06-14,Bay of Plenty,35-44,1-2,Student,6,Venue facilities,Facebook,synthetic
+S0500,2025-07-06,Taranaki,45+,0,No ticket,9,No barrier,Email,synthetic
+S0501,2025-06-15,Otago,45+,3-5,Family,10,Venue facilities,Facebook,synthetic
+S0502,2025-07-29,Bay of Plenty,13-17,0,No ticket,5,Travel distance,Instagram,synthetic
+S0503,2025-06-12,Auckland,35-44,3-5,General,6,Travel distance,Facebook,synthetic
+S0504,2025-07-03,Auckland,25-34,1-2,Student,7,No barrier,Email,synthetic
+S0505,2025-08-24,Otago,35-44,1-2,Student,5,Cost,Facebook,synthetic
+S0506,2025-07-01,Wellington,25-34,0,No ticket,9,Time,Facebook,synthetic
+S0507,2025-08-04,Waikato,45+,0,No ticket,7,Time,Website,synthetic
+S0508,2025-08-25,Wellington,13-17,0,No ticket,8,Venue facilities,Instagram,synthetic
+S0509,2025-08-13,Bay of Plenty,35-44,3-5,General,9,Cost,Email,synthetic
+S0510,2025-06-15,Waikato,35-44,6+,General,7,Travel distance,Website,synthetic
+S0511,2025-07-15,Manawatū-Whanganui,13-17,1-2,General,6,Travel distance,TikTok,synthetic
+S0512,2025-07-28,Auckland,25-34,0,No ticket,6,Venue facilities,Facebook,synthetic
+S0513,2025-06-26,Manawatū-Whanganui,13-17,6+,General,9,Time,TikTok,synthetic
+S0514,2025-08-13,Otago,18-24,3-5,General,10,Venue facilities,Facebook,synthetic
+S0515,2025-08-22,Wellington,25-34,0,No ticket,4,Venue facilities,Email,synthetic
+S0516,2025-08-03,Manawatū-Whanganui,13-17,0,No ticket,8,Venue facilities,TikTok,synthetic
+S0517,2025-08-26,Bay of Plenty,35-44,0,No ticket,6,Cost,Website,synthetic
+S0518,2025-08-14,Southland,25-34,0,No ticket,4,Travel distance,TikTok,synthetic
+S0519,2025-08-07,Auckland,35-44,3-5,General,8,Not sure when games are,Website,synthetic
+S0520,2025-06-08,Northland,35-44,1-2,General,6,Not sure when games are,Website,synthetic
+S0521,2025-08-20,Auckland,25-34,6+,General,8,Not sure when games are,TikTok,synthetic
+S0522,2025-06-05,Auckland,18-24,1-2,Student,9,Time,TikTok,synthetic
+S0523,2025-07-24,Wellington,18-24,1-2,General,4,Travel distance,Instagram,synthetic
+S0524,2025-06-13,Bay of Plenty,18-24,1-2,General,8,Time,Facebook,synthetic
+S0525,2025-07-27,Nelson-Marlborough,35-44,1-2,Student,9,No barrier,Facebook,synthetic
+S0526,2025-08-20,Canterbury,13-17,0,No ticket,5,Venue facilities,TikTok,synthetic
+S0527,2025-07-08,Hawke's Bay,18-24,0,No ticket,6,Time,TikTok,synthetic
+S0528,2025-08-17,Waikato,25-34,1-2,General,8,No barrier,Email,synthetic
+S0529,2025-07-11,Northland,45+,1-2,General,5,Time,Website,synthetic
+S0530,2025-07-21,Auckland,35-44,1-2,Student,5,Time,Facebook,synthetic
+S0531,2025-06-25,Hawke's Bay,35-44,1-2,General,8,Travel distance,Facebook,synthetic
+S0532,2025-07-05,Canterbury,13-17,1-2,Family,7,Time,TikTok,synthetic
+S0533,2025-07-04,Canterbury,25-34,1-2,Family,9,Cost,TikTok,synthetic
+S0534,2025-06-07,Northland,35-44,6+,Family,6,Travel distance,Website,synthetic
+S0535,2025-08-23,Wellington,13-17,3-5,Student,9,Not sure when games are,TikTok,synthetic
+S0536,2025-08-24,Gisborne,35-44,1-2,Family,6,Time,Website,synthetic
+S0537,2025-08-06,Canterbury,18-24,1-2,Family,8,Not sure when games are,TikTok,synthetic
+S0538,2025-06-29,Auckland,45+,1-2,General,9,Time,Email,synthetic
+S0539,2025-08-01,Canterbury,35-44,6+,General,9,Time,Website,synthetic
+S0540,2025-06-04,Waikato,25-34,1-2,Family,10,Travel distance,Instagram,synthetic
+S0541,2025-06-07,Nelson-Marlborough,35-44,1-2,General,4,Cost,TikTok,synthetic
+S0542,2025-08-18,Auckland,18-24,1-2,General,9,Travel distance,TikTok,synthetic
+S0543,2025-06-17,Nelson-Marlborough,35-44,0,No ticket,4,No barrier,Facebook,synthetic
+S0544,2025-08-07,Nelson-Marlborough,35-44,1-2,General,5,No barrier,TikTok,synthetic
+S0545,2025-07-03,Canterbury,18-24,1-2,General,8,Venue facilities,TikTok,synthetic
+S0546,2025-06-11,Taranaki,18-24,0,No ticket,6,Venue facilities,TikTok,synthetic
+S0547,2025-08-01,Waikato,35-44,1-2,General,5,Cost,Website,synthetic
+S0548,2025-08-17,Auckland,45+,0,No ticket,3,Not sure when games are,Website,synthetic
+S0549,2025-06-25,Otago,45+,0,No ticket,6,Cost,Email,synthetic
+S0550,2025-08-01,Manawatū-Whanganui,45+,0,No ticket,5,Time,Website,synthetic
+S0551,2025-08-18,Auckland,35-44,1-2,Student,10,Not sure when games are,Email,synthetic
+S0552,2025-06-17,Wellington,45+,1-2,General,4,Cost,Facebook,synthetic
+S0553,2025-07-22,Wellington,25-34,3-5,Family,8,Cost,Facebook,synthetic
+S0554,2025-06-12,Auckland,18-24,0,No ticket,6,Time,Instagram,synthetic
+S0555,2025-06-27,West Coast,35-44,3-5,General,10,Cost,Email,synthetic
+S0556,2025-08-25,Auckland,45+,1-2,General,6,Travel distance,Website,synthetic
+S0557,2025-08-23,Canterbury,25-34,1-2,General,6,Venue facilities,Facebook,synthetic
+S0558,2025-07-06,Taranaki,18-24,0,No ticket,9,No barrier,Instagram,synthetic
+S0559,2025-06-21,Wellington,35-44,6+,General,10,Venue facilities,Email,synthetic
+S0560,2025-08-18,Auckland,25-34,6+,Student,8,Venue facilities,Email,synthetic
+S0561,2025-06-02,Northland,13-17,0,No ticket,7,Travel distance,Instagram,synthetic
+S0562,2025-06-03,Manawatū-Whanganui,25-34,1-2,Family,7,Time,Website,synthetic
+S0563,2025-08-10,Waikato,13-17,6+,Family,7,Travel distance,TikTok,synthetic
+S0564,2025-08-11,Southland,13-17,0,No ticket,6,No barrier,TikTok,synthetic
+S0565,2025-08-05,Auckland,13-17,3-5,General,8,Cost,TikTok,synthetic
+S0566,2025-07-03,Waikato,35-44,3-5,General,7,Venue facilities,Facebook,synthetic
+S0567,2025-08-11,Auckland,45+,6+,Family,6,Travel distance,Website,synthetic
+S0568,2025-08-19,Canterbury,25-34,3-5,General,6,Time,TikTok,synthetic
+S0569,2025-07-05,Auckland,45+,1-2,Family,9,Time,Website,synthetic
+S0570,2025-07-26,Auckland,35-44,1-2,General,7,Travel distance,Email,synthetic
+S0571,2025-08-18,Waikato,45+,0,No ticket,6,Cost,Website,synthetic
+S0572,2025-06-02,Waikato,25-34,1-2,General,9,Cost,TikTok,synthetic
+S0573,2025-08-06,Northland,35-44,6+,Student,8,Time,Email,synthetic
+S0574,2025-08-13,Waikato,18-24,1-2,Student,9,Venue facilities,TikTok,synthetic
+S0575,2025-06-02,Wellington,18-24,0,No ticket,4,Time,TikTok,synthetic
+S0576,2025-06-24,Waikato,25-34,1-2,Student,9,Not sure when games are,Facebook,synthetic
+S0577,2025-06-07,Auckland,45+,1-2,Student,4,Travel distance,Website,synthetic
+S0578,2025-07-20,Waikato,13-17,3-5,Family,8,Cost,Instagram,synthetic
+S0579,2025-08-12,Wellington,35-44,1-2,General,6,Travel distance,Website,synthetic
+S0580,2025-06-19,Canterbury,13-17,6+,General,9,Travel distance,TikTok,synthetic
+S0581,2025-06-03,Canterbury,45+,0,No ticket,7,Cost,Instagram,synthetic
+S0582,2025-06-22,Canterbury,18-24,0,No ticket,3,Cost,TikTok,synthetic
+S0583,2025-07-26,Canterbury,45+,0,No ticket,6,Travel distance,Email,synthetic
+S0584,2025-07-19,Auckland,25-34,0,No ticket,8,Cost,Email,synthetic
+S0585,2025-08-26,Canterbury,25-34,1-2,Student,5,Time,TikTok,synthetic
+S0586,2025-07-12,Wellington,35-44,3-5,General,7,Travel distance,Website,synthetic
+S0587,2025-07-30,Canterbury,18-24,0,No ticket,8,Cost,Instagram,synthetic
+S0588,2025-06-29,Wellington,18-24,1-2,Student,6,No barrier,Instagram,synthetic
+S0589,2025-08-01,Canterbury,45+,3-5,Student,10,Not sure when games are,Email,synthetic
+S0590,2025-06-26,Auckland,25-34,0,No ticket,5,No barrier,Instagram,synthetic
+S0591,2025-08-17,Manawatū-Whanganui,35-44,1-2,General,4,Time,Email,synthetic
+S0592,2025-08-13,Auckland,25-34,1-2,Family,10,Venue facilities,Facebook,synthetic
+S0593,2025-07-05,Canterbury,18-24,0,No ticket,8,Time,TikTok,synthetic
+S0594,2025-06-22,Manawatū-Whanganui,18-24,6+,Student,10,Venue facilities,Instagram,synthetic
+S0595,2025-08-14,Canterbury,45+,1-2,Student,7,Cost,Facebook,synthetic
+S0596,2025-06-08,Wellington,45+,1-2,General,7,Travel distance,Website,synthetic
+S0597,2025-07-08,Auckland,35-44,0,No ticket,7,Cost,Email,synthetic
+S0598,2025-06-17,Bay of Plenty,35-44,0,No ticket,7,Time,Facebook,synthetic
+S0599,2025-08-13,Auckland,13-17,1-2,General,9,Travel distance,TikTok,synthetic
+S0600,2025-08-01,Auckland,35-44,0,No ticket,7,Cost,Website,synthetic
+S0601,2025-08-21,Bay of Plenty,25-34,0,No ticket,2,Cost,Website,synthetic
+S0602,2025-08-05,Waikato,13-17,6+,General,9,Travel distance,TikTok,synthetic
+S0603,2025-07-24,Manawatū-Whanganui,45+,3-5,General,7,Travel distance,Website,synthetic
+S0604,2025-06-03,Otago,25-34,0,No ticket,7,Travel distance,Email,synthetic
+S0605,2025-07-02,Auckland,18-24,1-2,Student,7,Time,TikTok,synthetic
+S0606,2025-06-01,Manawatū-Whanganui,25-34,3-5,General,9,Travel distance,Facebook,synthetic
+S0607,2025-08-22,Waikato,45+,1-2,General,9,Travel distance,Website,synthetic
+S0608,2025-07-04,Auckland,35-44,1-2,General,7,Time,Email,synthetic
+S0609,2025-08-02,Bay of Plenty,35-44,0,No ticket,10,No barrier,Website,synthetic
+S0610,2025-08-14,Waikato,13-17,0,No ticket,7,Travel distance,Instagram,synthetic
+S0611,2025-06-02,Auckland,35-44,1-2,Family,6,Cost,Facebook,synthetic
+S0612,2025-06-08,Otago,13-17,1-2,Family,7,Not sure when games are,Instagram,synthetic
+S0613,2025-08-04,Manawatū-Whanganui,25-34,3-5,Student,7,No barrier,Email,synthetic
+S0614,2025-07-29,Wellington,45+,3-5,Family,10,Venue facilities,Facebook,synthetic
+S0615,2025-07-30,Bay of Plenty,25-34,0,No ticket,3,Travel distance,Email,synthetic
+S0616,2025-07-15,Canterbury,25-34,6+,General,10,No barrier,Facebook,synthetic
+S0617,2025-07-28,Northland,13-17,1-2,General,4,Not sure when games are,Instagram,synthetic
+S0618,2025-06-27,Auckland,18-24,6+,Student,10,Cost,TikTok,synthetic
+S0619,2025-08-04,Auckland,18-24,1-2,General,9,Travel distance,Facebook,synthetic
+S0620,2025-08-13,Manawatū-Whanganui,35-44,0,No ticket,7,Time,Email,synthetic
+S0621,2025-08-23,Hawke's Bay,18-24,1-2,Student,5,Cost,TikTok,synthetic
+S0622,2025-06-21,Canterbury,13-17,3-5,Student,8,Cost,Facebook,synthetic
+S0623,2025-07-14,Auckland,35-44,1-2,General,8,Not sure when games are,Website,synthetic
+S0624,2025-08-27,Canterbury,35-44,3-5,Family,10,Cost,TikTok,synthetic
+S0625,2025-08-01,Waikato,13-17,1-2,General,5,Cost,Facebook,synthetic
+S0626,2025-06-26,Canterbury,35-44,1-2,Student,8,Cost,Facebook,synthetic
+S0627,2025-06-12,Hawke's Bay,25-34,3-5,Family,8,Venue facilities,Email,synthetic
+S0628,2025-06-07,Northland,25-34,3-5,General,8,Travel distance,Website,synthetic
+S0629,2025-08-08,Canterbury,35-44,1-2,General,9,Travel distance,Email,synthetic
+S0630,2025-06-03,Auckland,25-34,1-2,General,6,Not sure when games are,Website,synthetic
+S0631,2025-07-13,Wellington,45+,1-2,General,8,Cost,Facebook,synthetic
+S0632,2025-06-24,Auckland,18-24,0,No ticket,5,Venue facilities,Website,synthetic
+S0633,2025-06-27,Southland,13-17,1-2,General,9,Travel distance,TikTok,synthetic
+S0634,2025-08-21,Northland,25-34,3-5,General,6,Cost,TikTok,synthetic
+S0635,2025-07-07,Wellington,25-34,1-2,General,6,Cost,Email,synthetic
+S0636,2025-06-11,Manawatū-Whanganui,25-34,1-2,Student,6,Not sure when games are,Email,synthetic
+S0637,2025-06-24,Auckland,13-17,0,No ticket,8,No barrier,TikTok,synthetic
+S0638,2025-07-10,Auckland,18-24,1-2,General,7,Cost,Instagram,synthetic
+S0639,2025-07-26,Canterbury,45+,6+,General,9,Venue facilities,Email,synthetic
+S0640,2025-08-27,Auckland,25-34,3-5,General,9,Travel distance,Website,synthetic

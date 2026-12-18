@@ -1,0 +1,29 @@
+campaign_id,campaign_name,channel,audience,objective,start_date,end_date,data_origin
+CMP-001,Instagram - Adults 18-34 (Mar),Instagram,Adults 18-34,Registration,2025-03-10,2025-03-24,synthetic
+CMP-002,Google Ads - Adults 18-34 (Aug),Google Ads,Adults 18-34,Registration,2025-08-11,2025-09-01,synthetic
+CMP-003,Facebook - Existing members (Nov),Facebook,Existing members,Registration,2025-11-17,2025-12-08,synthetic
+CMP-004,Facebook - Lapsed members (Jun),Facebook,Lapsed members,Registration,2025-06-09,2025-06-23,synthetic
+CMP-005,School outreach - Secondary students (Oct),School outreach,Secondary students,Registration,2025-10-13,2025-11-17,synthetic
+CMP-006,Google Ads - Secondary students (Jun),Google Ads,Secondary students,Registration,2025-06-02,2025-06-16,synthetic
+CMP-007,Email - Parents of juniors (Mar),Email,Parents of juniors,Re-engagement,2025-03-17,2025-04-14,synthetic
+CMP-008,Google Ads - Existing members (Jul),Google Ads,Existing members,Registration,2025-07-21,2025-08-25,synthetic
+CMP-009,Instagram - Existing members (Jun),Instagram,Existing members,Re-engagement,2025-06-02,2025-07-07,synthetic
+CMP-010,Club newsletters - Existing members (Apr),Club newsletters,Existing members,Registration,2025-04-07,2025-05-19,synthetic
+CMP-011,Instagram - Parents of juniors (May),Instagram,Parents of juniors,Registration,2025-05-19,2025-06-30,synthetic
+CMP-012,Email - Parents of juniors (Sep),Email,Parents of juniors,Registration,2025-09-22,2025-10-27,synthetic
+CMP-013,Email - Existing members (Feb),Email,Existing members,Re-engagement,2025-02-24,2025-03-10,synthetic
+CMP-014,Instagram - Secondary students (Jul),Instagram,Secondary students,Registration,2025-07-07,2025-08-18,synthetic
+CMP-015,Email - Lapsed members (Feb),Email,Lapsed members,Registration,2025-02-10,2025-03-24,synthetic
+CMP-016,School outreach - Lapsed members (Jul),School outreach,Lapsed members,Registration,2025-07-21,2025-09-01,synthetic
+CMP-017,School outreach - Lapsed members (Jul),School outreach,Lapsed members,Registration,2025-07-28,2025-09-08,synthetic
+CMP-018,Club newsletters - Parents of juniors (May),Club newsletters,Parents of juniors,Registration,2025-05-05,2025-05-26,synthetic
+CMP-019,Google Ads - Parents of juniors (Feb),Google Ads,Parents of juniors,Re-engagement,2025-02-24,2025-03-17,synthetic
+CMP-020,Facebook - Lapsed members (Sep),Facebook,Lapsed members,Registration,2025-09-01,2025-09-22,synthetic
+CMP-021,Google Ads - Secondary students (Nov),Google Ads,Secondary students,Registration,2025-11-17,2025-12-01,synthetic
+CMP-022,Facebook - Existing members (Feb),Facebook,Existing members,Registration,2025-02-17,2025-03-24,synthetic
+CMP-023,Club newsletters - Adults 18-34 (Nov),Club newsletters,Adults 18-34,Registration,2025-11-10,2025-12-01,synthetic
+CMP-024,Instagram - Adults 18-34 (Mar),Instagram,Adults 18-34,Registration,2025-03-31,2025-05-05,synthetic
+CMP-025,Facebook - Adults 18-34 (May),Facebook,Adults 18-34,Registration,2025-05-19,2025-06-02,synthetic
+CMP-026,Google Ads - Adults 18-34 (Feb),Google Ads,Adults 18-34,Registration,2025-02-10,2025-03-17,synthetic
+CMP-027,Facebook - Adults 18-34 (Sep),Facebook,Adults 18-34,Registration,2025-09-29,2025-10-27,synthetic
+CMP-028,Instagram - Secondary students (Jul),Instagram,Secondary students,Registration,2025-07-14,2025-08-18,synthetic

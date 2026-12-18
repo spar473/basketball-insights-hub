@@ -1,0 +1,627 @@
+association_code,region,programme_name,season,registrations,suppress
+ASSOC-01,Auckland,3x3 Social,2023,10,0
+ASSOC-01,Auckland,3x3 Social,2024,26,0
+ASSOC-01,Auckland,3x3 Social,2025,22,0
+ASSOC-01,Auckland,Junior League,2023,37,0
+ASSOC-01,Auckland,Junior League,2024,72,0
+ASSOC-01,Auckland,Junior League,2025,83,0
+ASSOC-01,Auckland,Kiwi Hoops,2023,58,0
+ASSOC-01,Auckland,Kiwi Hoops,2024,70,0
+ASSOC-01,Auckland,Kiwi Hoops,2025,105,0
+ASSOC-01,Auckland,Masters & Social,2023,14,0
+ASSOC-01,Auckland,Masters & Social,2024,23,0
+ASSOC-01,Auckland,Masters & Social,2025,38,0
+ASSOC-01,Auckland,Secondary School,2023,57,0
+ASSOC-01,Auckland,Secondary School,2024,77,0
+ASSOC-01,Auckland,Secondary School,2025,99,0
+ASSOC-01,Auckland,Senior Club,2023,33,0
+ASSOC-01,Auckland,Senior Club,2024,45,0
+ASSOC-01,Auckland,Senior Club,2025,61,0
+ASSOC-02,Auckland,3x3 Social,2023,27,0
+ASSOC-02,Auckland,3x3 Social,2024,26,0
+ASSOC-02,Auckland,3x3 Social,2025,33,0
+ASSOC-02,Auckland,Junior League,2023,69,0
+ASSOC-02,Auckland,Junior League,2024,100,0
+ASSOC-02,Auckland,Junior League,2025,129,0
+ASSOC-02,Auckland,Kiwi Hoops,2023,76,0
+ASSOC-02,Auckland,Kiwi Hoops,2024,104,0
+ASSOC-02,Auckland,Kiwi Hoops,2025,126,0
+ASSOC-02,Auckland,Masters & Social,2023,31,0
+ASSOC-02,Auckland,Masters & Social,2024,40,0
+ASSOC-02,Auckland,Masters & Social,2025,46,0
+ASSOC-02,Auckland,Secondary School,2023,72,0
+ASSOC-02,Auckland,Secondary School,2024,132,0
+ASSOC-02,Auckland,Secondary School,2025,167,0
+ASSOC-02,Auckland,Senior Club,2023,48,0
+ASSOC-02,Auckland,Senior Club,2024,71,0
+ASSOC-02,Auckland,Senior Club,2025,76,0
+ASSOC-03,Auckland,3x3 Social,2023,35,0
+ASSOC-03,Auckland,3x3 Social,2024,50,0
+ASSOC-03,Auckland,3x3 Social,2025,62,0
+ASSOC-03,Auckland,Junior League,2023,92,0
+ASSOC-03,Auckland,Junior League,2024,146,0
+ASSOC-03,Auckland,Junior League,2025,185,0
+ASSOC-03,Auckland,Kiwi Hoops,2023,111,0
+ASSOC-03,Auckland,Kiwi Hoops,2024,158,0
+ASSOC-03,Auckland,Kiwi Hoops,2025,195,0
+ASSOC-03,Auckland,Masters & Social,2023,29,0
+ASSOC-03,Auckland,Masters & Social,2024,51,0
+ASSOC-03,Auckland,Masters & Social,2025,71,0
+ASSOC-03,Auckland,Secondary School,2023,105,0
+ASSOC-03,Auckland,Secondary School,2024,198,0
+ASSOC-03,Auckland,Secondary School,2025,257,0
+ASSOC-03,Auckland,Senior Club,2023,73,0
+ASSOC-03,Auckland,Senior Club,2024,113,0
+ASSOC-03,Auckland,Senior Club,2025,141,0
+ASSOC-04,Auckland,3x3 Social,2023,44,0
+ASSOC-04,Auckland,3x3 Social,2024,47,0
+ASSOC-04,Auckland,3x3 Social,2025,66,0
+ASSOC-04,Auckland,Junior League,2023,77,0
+ASSOC-04,Auckland,Junior League,2024,134,0
+ASSOC-04,Auckland,Junior League,2025,172,0
+ASSOC-04,Auckland,Kiwi Hoops,2023,112,0
+ASSOC-04,Auckland,Kiwi Hoops,2024,155,0
+ASSOC-04,Auckland,Kiwi Hoops,2025,197,0
+ASSOC-04,Auckland,Masters & Social,2023,29,0
+ASSOC-04,Auckland,Masters & Social,2024,62,0
+ASSOC-04,Auckland,Masters & Social,2025,80,0
+ASSOC-04,Auckland,Secondary School,2023,122,0
+ASSOC-04,Auckland,Secondary School,2024,198,0
+ASSOC-04,Auckland,Secondary School,2025,248,0
+ASSOC-04,Auckland,Senior Club,2023,69,0
+ASSOC-04,Auckland,Senior Club,2024,94,0
+ASSOC-04,Auckland,Senior Club,2025,133,0
+ASSOC-05,Auckland,3x3 Social,2023,18,0
+ASSOC-05,Auckland,3x3 Social,2024,28,0
+ASSOC-05,Auckland,3x3 Social,2025,28,0
+ASSOC-05,Auckland,Junior League,2023,55,0
+ASSOC-05,Auckland,Junior League,2024,78,0
+ASSOC-05,Auckland,Junior League,2025,109,0
+ASSOC-05,Auckland,Kiwi Hoops,2023,50,0
+ASSOC-05,Auckland,Kiwi Hoops,2024,98,0
+ASSOC-05,Auckland,Kiwi Hoops,2025,109,0
+ASSOC-05,Auckland,Masters & Social,2023,14,0
+ASSOC-05,Auckland,Masters & Social,2024,21,0
+ASSOC-05,Auckland,Masters & Social,2025,39,0
+ASSOC-05,Auckland,Secondary School,2023,66,0
+ASSOC-05,Auckland,Secondary School,2024,94,0
+ASSOC-05,Auckland,Secondary School,2025,131,0
+ASSOC-05,Auckland,Senior Club,2023,36,0
+ASSOC-05,Auckland,Senior Club,2024,47,0
+ASSOC-05,Auckland,Senior Club,2025,68,0
+ASSOC-06,Auckland,3x3 Social,2023,35,0
+ASSOC-06,Auckland,3x3 Social,2024,33,0
+ASSOC-06,Auckland,3x3 Social,2025,37,0
+ASSOC-06,Auckland,Junior League,2023,64,0
+ASSOC-06,Auckland,Junior League,2024,107,0
+ASSOC-06,Auckland,Junior League,2025,153,0
+ASSOC-06,Auckland,Kiwi Hoops,2023,93,0
+ASSOC-06,Auckland,Kiwi Hoops,2024,127,0
+ASSOC-06,Auckland,Kiwi Hoops,2025,141,0
+ASSOC-06,Auckland,Masters & Social,2023,29,0
+ASSOC-06,Auckland,Masters & Social,2024,52,0
+ASSOC-06,Auckland,Masters & Social,2025,57,0
+ASSOC-06,Auckland,Secondary School,2023,103,0
+ASSOC-06,Auckland,Secondary School,2024,142,0
+ASSOC-06,Auckland,Secondary School,2025,176,0
+ASSOC-06,Auckland,Senior Club,2023,46,0
+ASSOC-06,Auckland,Senior Club,2024,67,0
+ASSOC-06,Auckland,Senior Club,2025,88,0
+ASSOC-07,Waikato,3x3 Social,2023,25,0
+ASSOC-07,Waikato,3x3 Social,2024,26,0
+ASSOC-07,Waikato,3x3 Social,2025,32,0
+ASSOC-07,Waikato,Junior League,2023,44,0
+ASSOC-07,Waikato,Junior League,2024,61,0
+ASSOC-07,Waikato,Junior League,2025,60,0
+ASSOC-07,Waikato,Kiwi Hoops,2023,47,0
+ASSOC-07,Waikato,Kiwi Hoops,2024,58,0
+ASSOC-07,Waikato,Kiwi Hoops,2025,87,0
+ASSOC-07,Waikato,Masters & Social,2023,23,0
+ASSOC-07,Waikato,Masters & Social,2024,28,0
+ASSOC-07,Waikato,Masters & Social,2025,35,0
+ASSOC-07,Waikato,Secondary School,2023,55,0
+ASSOC-07,Waikato,Secondary School,2024,72,0
+ASSOC-07,Waikato,Secondary School,2025,97,0
+ASSOC-07,Waikato,Senior Club,2023,42,0
+ASSOC-07,Waikato,Senior Club,2024,49,0
+ASSOC-07,Waikato,Senior Club,2025,66,0
+ASSOC-08,Waikato,3x3 Social,2023,14,0
+ASSOC-08,Waikato,3x3 Social,2024,18,0
+ASSOC-08,Waikato,3x3 Social,2025,20,0
+ASSOC-08,Waikato,Junior League,2023,26,0
+ASSOC-08,Waikato,Junior League,2024,44,0
+ASSOC-08,Waikato,Junior League,2025,48,0
+ASSOC-08,Waikato,Kiwi Hoops,2023,39,0
+ASSOC-08,Waikato,Kiwi Hoops,2024,45,0
+ASSOC-08,Waikato,Kiwi Hoops,2025,47,0
+ASSOC-08,Waikato,Masters & Social,2023,8,1
+ASSOC-08,Waikato,Masters & Social,2024,18,0
+ASSOC-08,Waikato,Masters & Social,2025,19,0
+ASSOC-08,Waikato,Secondary School,2023,34,0
+ASSOC-08,Waikato,Secondary School,2024,53,0
+ASSOC-08,Waikato,Secondary School,2025,55,0
+ASSOC-08,Waikato,Senior Club,2023,21,0
+ASSOC-08,Waikato,Senior Club,2024,24,0
+ASSOC-08,Waikato,Senior Club,2025,28,0
+ASSOC-09,Waikato,3x3 Social,2023,8,1
+ASSOC-09,Waikato,3x3 Social,2024,6,1
+ASSOC-09,Waikato,3x3 Social,2025,8,1
+ASSOC-09,Waikato,Junior League,2023,21,0
+ASSOC-09,Waikato,Junior League,2024,29,0
+ASSOC-09,Waikato,Junior League,2025,42,0
+ASSOC-09,Waikato,Kiwi Hoops,2023,29,0
+ASSOC-09,Waikato,Kiwi Hoops,2024,43,0
+ASSOC-09,Waikato,Kiwi Hoops,2025,60,0
+ASSOC-09,Waikato,Masters & Social,2023,13,0
+ASSOC-09,Waikato,Masters & Social,2024,20,0
+ASSOC-09,Waikato,Masters & Social,2025,20,0
+ASSOC-09,Waikato,Secondary School,2023,33,0
+ASSOC-09,Waikato,Secondary School,2024,42,0
+ASSOC-09,Waikato,Secondary School,2025,57,0
+ASSOC-09,Waikato,Senior Club,2023,20,0
+ASSOC-09,Waikato,Senior Club,2024,22,0
+ASSOC-09,Waikato,Senior Club,2025,34,0
+ASSOC-10,Bay of Plenty,3x3 Social,2023,10,0
+ASSOC-10,Bay of Plenty,3x3 Social,2024,13,0
+ASSOC-10,Bay of Plenty,3x3 Social,2025,18,0
+ASSOC-10,Bay of Plenty,Junior League,2023,29,0
+ASSOC-10,Bay of Plenty,Junior League,2024,37,0
+ASSOC-10,Bay of Plenty,Junior League,2025,44,0
+ASSOC-10,Bay of Plenty,Kiwi Hoops,2023,20,0
+ASSOC-10,Bay of Plenty,Kiwi Hoops,2024,32,0
+ASSOC-10,Bay of Plenty,Kiwi Hoops,2025,41,0
+ASSOC-10,Bay of Plenty,Masters & Social,2023,11,0
+ASSOC-10,Bay of Plenty,Masters & Social,2024,11,0
+ASSOC-10,Bay of Plenty,Masters & Social,2025,10,0
+ASSOC-10,Bay of Plenty,Secondary School,2023,27,0
+ASSOC-10,Bay of Plenty,Secondary School,2024,35,0
+ASSOC-10,Bay of Plenty,Secondary School,2025,54,0
+ASSOC-10,Bay of Plenty,Senior Club,2023,13,0
+ASSOC-10,Bay of Plenty,Senior Club,2024,18,0
+ASSOC-10,Bay of Plenty,Senior Club,2025,24,0
+ASSOC-11,Bay of Plenty,3x3 Social,2023,9,1
+ASSOC-11,Bay of Plenty,3x3 Social,2024,8,1
+ASSOC-11,Bay of Plenty,3x3 Social,2025,12,0
+ASSOC-11,Bay of Plenty,Junior League,2023,17,0
+ASSOC-11,Bay of Plenty,Junior League,2024,30,0
+ASSOC-11,Bay of Plenty,Junior League,2025,42,0
+ASSOC-11,Bay of Plenty,Kiwi Hoops,2023,35,0
+ASSOC-11,Bay of Plenty,Kiwi Hoops,2024,42,0
+ASSOC-11,Bay of Plenty,Kiwi Hoops,2025,47,0
+ASSOC-11,Bay of Plenty,Masters & Social,2023,12,0
+ASSOC-11,Bay of Plenty,Masters & Social,2024,20,0
+ASSOC-11,Bay of Plenty,Masters & Social,2025,30,0
+ASSOC-11,Bay of Plenty,Secondary School,2023,28,0
+ASSOC-11,Bay of Plenty,Secondary School,2024,51,0
+ASSOC-11,Bay of Plenty,Secondary School,2025,57,0
+ASSOC-11,Bay of Plenty,Senior Club,2023,26,0
+ASSOC-11,Bay of Plenty,Senior Club,2024,30,0
+ASSOC-11,Bay of Plenty,Senior Club,2025,30,0
+ASSOC-12,Bay of Plenty,3x3 Social,2023,2,1
+ASSOC-12,Bay of Plenty,3x3 Social,2024,1,1
+ASSOC-12,Bay of Plenty,3x3 Social,2025,3,1
+ASSOC-12,Bay of Plenty,Junior League,2023,23,0
+ASSOC-12,Bay of Plenty,Junior League,2024,23,0
+ASSOC-12,Bay of Plenty,Junior League,2025,34,0
+ASSOC-12,Bay of Plenty,Kiwi Hoops,2023,25,0
+ASSOC-12,Bay of Plenty,Kiwi Hoops,2024,24,0
+ASSOC-12,Bay of Plenty,Kiwi Hoops,2025,27,0
+ASSOC-12,Bay of Plenty,Masters & Social,2023,1,1
+ASSOC-12,Bay of Plenty,Masters & Social,2024,8,1
+ASSOC-12,Bay of Plenty,Masters & Social,2025,18,0
+ASSOC-12,Bay of Plenty,Secondary School,2023,21,0
+ASSOC-12,Bay of Plenty,Secondary School,2024,31,0
+ASSOC-12,Bay of Plenty,Secondary School,2025,37,0
+ASSOC-12,Bay of Plenty,Senior Club,2023,11,0
+ASSOC-12,Bay of Plenty,Senior Club,2024,22,0
+ASSOC-12,Bay of Plenty,Senior Club,2025,24,0
+ASSOC-13,Wellington,3x3 Social,2023,7,1
+ASSOC-13,Wellington,3x3 Social,2024,12,0
+ASSOC-13,Wellington,3x3 Social,2025,16,0
+ASSOC-13,Wellington,Junior League,2023,32,0
+ASSOC-13,Wellington,Junior League,2024,45,0
+ASSOC-13,Wellington,Junior League,2025,42,0
+ASSOC-13,Wellington,Kiwi Hoops,2023,25,0
+ASSOC-13,Wellington,Kiwi Hoops,2024,38,0
+ASSOC-13,Wellington,Kiwi Hoops,2025,47,0
+ASSOC-13,Wellington,Masters & Social,2023,15,0
+ASSOC-13,Wellington,Masters & Social,2024,17,0
+ASSOC-13,Wellington,Masters & Social,2025,23,0
+ASSOC-13,Wellington,Secondary School,2023,41,0
+ASSOC-13,Wellington,Secondary School,2024,50,0
+ASSOC-13,Wellington,Secondary School,2025,61,0
+ASSOC-13,Wellington,Senior Club,2023,18,0
+ASSOC-13,Wellington,Senior Club,2024,29,0
+ASSOC-13,Wellington,Senior Club,2025,45,0
+ASSOC-14,Wellington,3x3 Social,2023,13,0
+ASSOC-14,Wellington,3x3 Social,2024,22,0
+ASSOC-14,Wellington,3x3 Social,2025,24,0
+ASSOC-14,Wellington,Junior League,2023,49,0
+ASSOC-14,Wellington,Junior League,2024,80,0
+ASSOC-14,Wellington,Junior League,2025,81,0
+ASSOC-14,Wellington,Kiwi Hoops,2023,64,0
+ASSOC-14,Wellington,Kiwi Hoops,2024,84,0
+ASSOC-14,Wellington,Kiwi Hoops,2025,70,0
+ASSOC-14,Wellington,Masters & Social,2023,25,0
+ASSOC-14,Wellington,Masters & Social,2024,38,0
+ASSOC-14,Wellington,Masters & Social,2025,48,0
+ASSOC-14,Wellington,Secondary School,2023,48,0
+ASSOC-14,Wellington,Secondary School,2024,86,0
+ASSOC-14,Wellington,Secondary School,2025,113,0
+ASSOC-14,Wellington,Senior Club,2023,47,0
+ASSOC-14,Wellington,Senior Club,2024,65,0
+ASSOC-14,Wellington,Senior Club,2025,70,0
+ASSOC-15,Wellington,3x3 Social,2023,5,1
+ASSOC-15,Wellington,3x3 Social,2024,13,0
+ASSOC-15,Wellington,3x3 Social,2025,11,0
+ASSOC-15,Wellington,Junior League,2023,20,0
+ASSOC-15,Wellington,Junior League,2024,30,0
+ASSOC-15,Wellington,Junior League,2025,40,0
+ASSOC-15,Wellington,Kiwi Hoops,2023,26,0
+ASSOC-15,Wellington,Kiwi Hoops,2024,37,0
+ASSOC-15,Wellington,Kiwi Hoops,2025,37,0
+ASSOC-15,Wellington,Masters & Social,2023,10,0
+ASSOC-15,Wellington,Masters & Social,2024,16,0
+ASSOC-15,Wellington,Masters & Social,2025,15,0
+ASSOC-15,Wellington,Secondary School,2023,21,0
+ASSOC-15,Wellington,Secondary School,2024,34,0
+ASSOC-15,Wellington,Secondary School,2025,49,0
+ASSOC-15,Wellington,Senior Club,2023,15,0
+ASSOC-15,Wellington,Senior Club,2024,23,0
+ASSOC-15,Wellington,Senior Club,2025,29,0
+ASSOC-16,Canterbury,3x3 Social,2023,15,0
+ASSOC-16,Canterbury,3x3 Social,2024,18,0
+ASSOC-16,Canterbury,3x3 Social,2025,20,0
+ASSOC-16,Canterbury,Junior League,2023,24,0
+ASSOC-16,Canterbury,Junior League,2024,38,0
+ASSOC-16,Canterbury,Junior League,2025,52,0
+ASSOC-16,Canterbury,Kiwi Hoops,2023,37,0
+ASSOC-16,Canterbury,Kiwi Hoops,2024,55,0
+ASSOC-16,Canterbury,Kiwi Hoops,2025,68,0
+ASSOC-16,Canterbury,Masters & Social,2023,15,0
+ASSOC-16,Canterbury,Masters & Social,2024,32,0
+ASSOC-16,Canterbury,Masters & Social,2025,39,0
+ASSOC-16,Canterbury,Secondary School,2023,47,0
+ASSOC-16,Canterbury,Secondary School,2024,71,0
+ASSOC-16,Canterbury,Secondary School,2025,83,0
+ASSOC-16,Canterbury,Senior Club,2023,21,0
+ASSOC-16,Canterbury,Senior Club,2024,38,0
+ASSOC-16,Canterbury,Senior Club,2025,47,0
+ASSOC-17,Canterbury,3x3 Social,2023,21,0
+ASSOC-17,Canterbury,3x3 Social,2024,23,0
+ASSOC-17,Canterbury,3x3 Social,2025,26,0
+ASSOC-17,Canterbury,Junior League,2023,49,0
+ASSOC-17,Canterbury,Junior League,2024,79,0
+ASSOC-17,Canterbury,Junior League,2025,95,0
+ASSOC-17,Canterbury,Kiwi Hoops,2023,57,0
+ASSOC-17,Canterbury,Kiwi Hoops,2024,79,0
+ASSOC-17,Canterbury,Kiwi Hoops,2025,85,0
+ASSOC-17,Canterbury,Masters & Social,2023,21,0
+ASSOC-17,Canterbury,Masters & Social,2024,30,0
+ASSOC-17,Canterbury,Masters & Social,2025,38,0
+ASSOC-17,Canterbury,Secondary School,2023,54,0
+ASSOC-17,Canterbury,Secondary School,2024,88,0
+ASSOC-17,Canterbury,Secondary School,2025,113,0
+ASSOC-17,Canterbury,Senior Club,2023,31,0
+ASSOC-17,Canterbury,Senior Club,2024,45,0
+ASSOC-17,Canterbury,Senior Club,2025,65,0
+ASSOC-18,Canterbury,3x3 Social,2023,13,0
+ASSOC-18,Canterbury,3x3 Social,2024,13,0
+ASSOC-18,Canterbury,3x3 Social,2025,22,0
+ASSOC-18,Canterbury,Junior League,2023,22,0
+ASSOC-18,Canterbury,Junior League,2024,29,0
+ASSOC-18,Canterbury,Junior League,2025,35,0
+ASSOC-18,Canterbury,Kiwi Hoops,2023,42,0
+ASSOC-18,Canterbury,Kiwi Hoops,2024,54,0
+ASSOC-18,Canterbury,Kiwi Hoops,2025,60,0
+ASSOC-18,Canterbury,Masters & Social,2023,13,0
+ASSOC-18,Canterbury,Masters & Social,2024,22,0
+ASSOC-18,Canterbury,Masters & Social,2025,27,0
+ASSOC-18,Canterbury,Secondary School,2023,18,0
+ASSOC-18,Canterbury,Secondary School,2024,35,0
+ASSOC-18,Canterbury,Secondary School,2025,51,0
+ASSOC-18,Canterbury,Senior Club,2023,22,0
+ASSOC-18,Canterbury,Senior Club,2024,32,0
+ASSOC-18,Canterbury,Senior Club,2025,35,0
+ASSOC-19,Otago,3x3 Social,2023,21,0
+ASSOC-19,Otago,3x3 Social,2024,24,0
+ASSOC-19,Otago,3x3 Social,2025,30,0
+ASSOC-19,Otago,Junior League,2023,37,0
+ASSOC-19,Otago,Junior League,2024,54,0
+ASSOC-19,Otago,Junior League,2025,62,0
+ASSOC-19,Otago,Kiwi Hoops,2023,51,0
+ASSOC-19,Otago,Kiwi Hoops,2024,69,0
+ASSOC-19,Otago,Kiwi Hoops,2025,88,0
+ASSOC-19,Otago,Masters & Social,2023,19,0
+ASSOC-19,Otago,Masters & Social,2024,33,0
+ASSOC-19,Otago,Masters & Social,2025,37,0
+ASSOC-19,Otago,Secondary School,2023,42,0
+ASSOC-19,Otago,Secondary School,2024,47,0
+ASSOC-19,Otago,Secondary School,2025,96,0
+ASSOC-19,Otago,Senior Club,2023,27,0
+ASSOC-19,Otago,Senior Club,2024,38,0
+ASSOC-19,Otago,Senior Club,2025,51,0
+ASSOC-20,Otago,3x3 Social,2023,2,1
+ASSOC-20,Otago,3x3 Social,2024,3,1
+ASSOC-20,Otago,3x3 Social,2025,5,1
+ASSOC-20,Otago,Junior League,2023,13,0
+ASSOC-20,Otago,Junior League,2024,23,0
+ASSOC-20,Otago,Junior League,2025,25,0
+ASSOC-20,Otago,Kiwi Hoops,2023,10,0
+ASSOC-20,Otago,Kiwi Hoops,2024,14,0
+ASSOC-20,Otago,Kiwi Hoops,2025,21,0
+ASSOC-20,Otago,Masters & Social,2023,7,1
+ASSOC-20,Otago,Masters & Social,2024,10,0
+ASSOC-20,Otago,Masters & Social,2025,9,1
+ASSOC-20,Otago,Secondary School,2023,20,0
+ASSOC-20,Otago,Secondary School,2024,31,0
+ASSOC-20,Otago,Secondary School,2025,34,0
+ASSOC-20,Otago,Senior Club,2023,9,1
+ASSOC-20,Otago,Senior Club,2024,18,0
+ASSOC-20,Otago,Senior Club,2025,20,0
+ASSOC-21,Manawatū-Whanganui,3x3 Social,2023,7,1
+ASSOC-21,Manawatū-Whanganui,3x3 Social,2024,10,0
+ASSOC-21,Manawatū-Whanganui,3x3 Social,2025,13,0
+ASSOC-21,Manawatū-Whanganui,Junior League,2023,21,0
+ASSOC-21,Manawatū-Whanganui,Junior League,2024,26,0
+ASSOC-21,Manawatū-Whanganui,Junior League,2025,32,0
+ASSOC-21,Manawatū-Whanganui,Kiwi Hoops,2023,23,0
+ASSOC-21,Manawatū-Whanganui,Kiwi Hoops,2024,29,0
+ASSOC-21,Manawatū-Whanganui,Kiwi Hoops,2025,30,0
+ASSOC-21,Manawatū-Whanganui,Masters & Social,2023,5,1
+ASSOC-21,Manawatū-Whanganui,Masters & Social,2024,14,0
+ASSOC-21,Manawatū-Whanganui,Masters & Social,2025,19,0
+ASSOC-21,Manawatū-Whanganui,Secondary School,2023,23,0
+ASSOC-21,Manawatū-Whanganui,Secondary School,2024,48,0
+ASSOC-21,Manawatū-Whanganui,Secondary School,2025,53,0
+ASSOC-21,Manawatū-Whanganui,Senior Club,2023,18,0
+ASSOC-21,Manawatū-Whanganui,Senior Club,2024,24,0
+ASSOC-21,Manawatū-Whanganui,Senior Club,2025,34,0
+ASSOC-22,Manawatū-Whanganui,3x3 Social,2023,13,0
+ASSOC-22,Manawatū-Whanganui,3x3 Social,2024,11,0
+ASSOC-22,Manawatū-Whanganui,3x3 Social,2025,5,1
+ASSOC-22,Manawatū-Whanganui,Junior League,2023,19,0
+ASSOC-22,Manawatū-Whanganui,Junior League,2024,20,0
+ASSOC-22,Manawatū-Whanganui,Junior League,2025,24,0
+ASSOC-22,Manawatū-Whanganui,Kiwi Hoops,2023,22,0
+ASSOC-22,Manawatū-Whanganui,Kiwi Hoops,2024,24,0
+ASSOC-22,Manawatū-Whanganui,Kiwi Hoops,2025,37,0
+ASSOC-22,Manawatū-Whanganui,Masters & Social,2023,6,1
+ASSOC-22,Manawatū-Whanganui,Masters & Social,2024,9,1
+ASSOC-22,Manawatū-Whanganui,Masters & Social,2025,14,0
+ASSOC-22,Manawatū-Whanganui,Secondary School,2023,22,0
+ASSOC-22,Manawatū-Whanganui,Secondary School,2024,34,0
+ASSOC-22,Manawatū-Whanganui,Secondary School,2025,51,0
+ASSOC-22,Manawatū-Whanganui,Senior Club,2023,10,0
+ASSOC-22,Manawatū-Whanganui,Senior Club,2024,11,0
+ASSOC-22,Manawatū-Whanganui,Senior Club,2025,22,0
+ASSOC-23,Manawatū-Whanganui,3x3 Social,2023,5,1
+ASSOC-23,Manawatū-Whanganui,3x3 Social,2024,11,0
+ASSOC-23,Manawatū-Whanganui,3x3 Social,2025,15,0
+ASSOC-23,Manawatū-Whanganui,Junior League,2023,11,0
+ASSOC-23,Manawatū-Whanganui,Junior League,2024,22,0
+ASSOC-23,Manawatū-Whanganui,Junior League,2025,31,0
+ASSOC-23,Manawatū-Whanganui,Kiwi Hoops,2023,23,0
+ASSOC-23,Manawatū-Whanganui,Kiwi Hoops,2024,35,0
+ASSOC-23,Manawatū-Whanganui,Kiwi Hoops,2025,37,0
+ASSOC-23,Manawatū-Whanganui,Masters & Social,2023,6,1
+ASSOC-23,Manawatū-Whanganui,Masters & Social,2024,8,1
+ASSOC-23,Manawatū-Whanganui,Masters & Social,2025,17,0
+ASSOC-23,Manawatū-Whanganui,Secondary School,2023,18,0
+ASSOC-23,Manawatū-Whanganui,Secondary School,2024,28,0
+ASSOC-23,Manawatū-Whanganui,Secondary School,2025,40,0
+ASSOC-23,Manawatū-Whanganui,Senior Club,2023,5,1
+ASSOC-23,Manawatū-Whanganui,Senior Club,2024,17,0
+ASSOC-23,Manawatū-Whanganui,Senior Club,2025,18,0
+ASSOC-24,Northland,3x3 Social,2023,4,1
+ASSOC-24,Northland,3x3 Social,2024,5,1
+ASSOC-24,Northland,3x3 Social,2025,7,1
+ASSOC-24,Northland,Junior League,2023,12,0
+ASSOC-24,Northland,Junior League,2024,19,0
+ASSOC-24,Northland,Junior League,2025,27,0
+ASSOC-24,Northland,Kiwi Hoops,2023,20,0
+ASSOC-24,Northland,Kiwi Hoops,2024,26,0
+ASSOC-24,Northland,Kiwi Hoops,2025,31,0
+ASSOC-24,Northland,Masters & Social,2023,11,0
+ASSOC-24,Northland,Masters & Social,2024,10,0
+ASSOC-24,Northland,Masters & Social,2025,12,0
+ASSOC-24,Northland,Secondary School,2023,14,0
+ASSOC-24,Northland,Secondary School,2024,23,0
+ASSOC-24,Northland,Secondary School,2025,32,0
+ASSOC-24,Northland,Senior Club,2023,5,1
+ASSOC-24,Northland,Senior Club,2024,9,1
+ASSOC-24,Northland,Senior Club,2025,12,0
+ASSOC-25,Northland,3x3 Social,2023,9,1
+ASSOC-25,Northland,3x3 Social,2024,11,0
+ASSOC-25,Northland,3x3 Social,2025,14,0
+ASSOC-25,Northland,Junior League,2023,25,0
+ASSOC-25,Northland,Junior League,2024,33,0
+ASSOC-25,Northland,Junior League,2025,48,0
+ASSOC-25,Northland,Kiwi Hoops,2023,25,0
+ASSOC-25,Northland,Kiwi Hoops,2024,44,0
+ASSOC-25,Northland,Kiwi Hoops,2025,52,0
+ASSOC-25,Northland,Masters & Social,2023,25,0
+ASSOC-25,Northland,Masters & Social,2024,28,0
+ASSOC-25,Northland,Masters & Social,2025,28,0
+ASSOC-25,Northland,Secondary School,2023,36,0
+ASSOC-25,Northland,Secondary School,2024,47,0
+ASSOC-25,Northland,Secondary School,2025,69,0
+ASSOC-25,Northland,Senior Club,2023,28,0
+ASSOC-25,Northland,Senior Club,2024,35,0
+ASSOC-25,Northland,Senior Club,2025,38,0
+ASSOC-26,Hawke's Bay,3x3 Social,2023,4,1
+ASSOC-26,Hawke's Bay,3x3 Social,2024,8,1
+ASSOC-26,Hawke's Bay,3x3 Social,2025,7,1
+ASSOC-26,Hawke's Bay,Junior League,2023,18,0
+ASSOC-26,Hawke's Bay,Junior League,2024,36,0
+ASSOC-26,Hawke's Bay,Junior League,2025,41,0
+ASSOC-26,Hawke's Bay,Kiwi Hoops,2023,16,0
+ASSOC-26,Hawke's Bay,Kiwi Hoops,2024,29,0
+ASSOC-26,Hawke's Bay,Kiwi Hoops,2025,56,0
+ASSOC-26,Hawke's Bay,Masters & Social,2023,11,0
+ASSOC-26,Hawke's Bay,Masters & Social,2024,21,0
+ASSOC-26,Hawke's Bay,Masters & Social,2025,24,0
+ASSOC-26,Hawke's Bay,Secondary School,2023,27,0
+ASSOC-26,Hawke's Bay,Secondary School,2024,48,0
+ASSOC-26,Hawke's Bay,Secondary School,2025,54,0
+ASSOC-26,Hawke's Bay,Senior Club,2023,14,0
+ASSOC-26,Hawke's Bay,Senior Club,2024,26,0
+ASSOC-26,Hawke's Bay,Senior Club,2025,35,0
+ASSOC-27,Hawke's Bay,3x3 Social,2023,9,1
+ASSOC-27,Hawke's Bay,3x3 Social,2024,11,0
+ASSOC-27,Hawke's Bay,3x3 Social,2025,24,0
+ASSOC-27,Hawke's Bay,Junior League,2023,22,0
+ASSOC-27,Hawke's Bay,Junior League,2024,37,0
+ASSOC-27,Hawke's Bay,Junior League,2025,38,0
+ASSOC-27,Hawke's Bay,Kiwi Hoops,2023,29,0
+ASSOC-27,Hawke's Bay,Kiwi Hoops,2024,50,0
+ASSOC-27,Hawke's Bay,Kiwi Hoops,2025,53,0
+ASSOC-27,Hawke's Bay,Masters & Social,2023,12,0
+ASSOC-27,Hawke's Bay,Masters & Social,2024,17,0
+ASSOC-27,Hawke's Bay,Masters & Social,2025,16,0
+ASSOC-27,Hawke's Bay,Secondary School,2023,38,0
+ASSOC-27,Hawke's Bay,Secondary School,2024,47,0
+ASSOC-27,Hawke's Bay,Secondary School,2025,56,0
+ASSOC-27,Hawke's Bay,Senior Club,2023,26,0
+ASSOC-27,Hawke's Bay,Senior Club,2024,40,0
+ASSOC-27,Hawke's Bay,Senior Club,2025,38,0
+ASSOC-28,Taranaki,3x3 Social,2023,5,1
+ASSOC-28,Taranaki,3x3 Social,2024,6,1
+ASSOC-28,Taranaki,3x3 Social,2025,9,1
+ASSOC-28,Taranaki,Junior League,2023,12,0
+ASSOC-28,Taranaki,Junior League,2024,22,0
+ASSOC-28,Taranaki,Junior League,2025,33,0
+ASSOC-28,Taranaki,Kiwi Hoops,2023,23,0
+ASSOC-28,Taranaki,Kiwi Hoops,2024,30,0
+ASSOC-28,Taranaki,Kiwi Hoops,2025,42,0
+ASSOC-28,Taranaki,Masters & Social,2023,8,1
+ASSOC-28,Taranaki,Masters & Social,2024,15,0
+ASSOC-28,Taranaki,Masters & Social,2025,20,0
+ASSOC-28,Taranaki,Secondary School,2023,25,0
+ASSOC-28,Taranaki,Secondary School,2024,31,0
+ASSOC-28,Taranaki,Secondary School,2025,46,0
+ASSOC-28,Taranaki,Senior Club,2023,13,0
+ASSOC-28,Taranaki,Senior Club,2024,21,0
+ASSOC-28,Taranaki,Senior Club,2025,32,0
+ASSOC-29,Southland,3x3 Social,2024,2,1
+ASSOC-29,Southland,3x3 Social,2025,3,1
+ASSOC-29,Southland,Junior League,2023,8,1
+ASSOC-29,Southland,Junior League,2024,14,0
+ASSOC-29,Southland,Junior League,2025,9,1
+ASSOC-29,Southland,Kiwi Hoops,2023,4,1
+ASSOC-29,Southland,Kiwi Hoops,2024,1,1
+ASSOC-29,Southland,Kiwi Hoops,2025,10,0
+ASSOC-29,Southland,Masters & Social,2023,4,1
+ASSOC-29,Southland,Masters & Social,2024,7,1
+ASSOC-29,Southland,Masters & Social,2025,5,1
+ASSOC-29,Southland,Secondary School,2023,10,0
+ASSOC-29,Southland,Secondary School,2024,11,0
+ASSOC-29,Southland,Secondary School,2025,24,0
+ASSOC-29,Southland,Senior Club,2023,3,1
+ASSOC-29,Southland,Senior Club,2024,7,1
+ASSOC-29,Southland,Senior Club,2025,11,0
+ASSOC-30,Southland,3x3 Social,2023,6,1
+ASSOC-30,Southland,3x3 Social,2024,4,1
+ASSOC-30,Southland,3x3 Social,2025,5,1
+ASSOC-30,Southland,Junior League,2023,12,0
+ASSOC-30,Southland,Junior League,2024,15,0
+ASSOC-30,Southland,Junior League,2025,20,0
+ASSOC-30,Southland,Kiwi Hoops,2023,20,0
+ASSOC-30,Southland,Kiwi Hoops,2024,32,0
+ASSOC-30,Southland,Kiwi Hoops,2025,33,0
+ASSOC-30,Southland,Masters & Social,2023,8,1
+ASSOC-30,Southland,Masters & Social,2024,14,0
+ASSOC-30,Southland,Masters & Social,2025,18,0
+ASSOC-30,Southland,Secondary School,2023,19,0
+ASSOC-30,Southland,Secondary School,2024,19,0
+ASSOC-30,Southland,Secondary School,2025,22,0
+ASSOC-30,Southland,Senior Club,2023,12,0
+ASSOC-30,Southland,Senior Club,2024,13,0
+ASSOC-30,Southland,Senior Club,2025,15,0
+ASSOC-31,Nelson-Marlborough,3x3 Social,2023,2,1
+ASSOC-31,Nelson-Marlborough,3x3 Social,2024,6,1
+ASSOC-31,Nelson-Marlborough,3x3 Social,2025,8,1
+ASSOC-31,Nelson-Marlborough,Junior League,2023,9,1
+ASSOC-31,Nelson-Marlborough,Junior League,2024,21,0
+ASSOC-31,Nelson-Marlborough,Junior League,2025,25,0
+ASSOC-31,Nelson-Marlborough,Kiwi Hoops,2023,10,0
+ASSOC-31,Nelson-Marlborough,Kiwi Hoops,2024,19,0
+ASSOC-31,Nelson-Marlborough,Kiwi Hoops,2025,29,0
+ASSOC-31,Nelson-Marlborough,Masters & Social,2023,4,1
+ASSOC-31,Nelson-Marlborough,Masters & Social,2024,6,1
+ASSOC-31,Nelson-Marlborough,Masters & Social,2025,7,1
+ASSOC-31,Nelson-Marlborough,Secondary School,2023,16,0
+ASSOC-31,Nelson-Marlborough,Secondary School,2024,16,0
+ASSOC-31,Nelson-Marlborough,Secondary School,2025,26,0
+ASSOC-31,Nelson-Marlborough,Senior Club,2023,4,1
+ASSOC-31,Nelson-Marlborough,Senior Club,2024,9,1
+ASSOC-31,Nelson-Marlborough,Senior Club,2025,10,0
+ASSOC-32,Nelson-Marlborough,3x3 Social,2024,5,1
+ASSOC-32,Nelson-Marlborough,3x3 Social,2025,7,1
+ASSOC-32,Nelson-Marlborough,Junior League,2023,16,0
+ASSOC-32,Nelson-Marlborough,Junior League,2024,17,0
+ASSOC-32,Nelson-Marlborough,Junior League,2025,19,0
+ASSOC-32,Nelson-Marlborough,Kiwi Hoops,2023,5,1
+ASSOC-32,Nelson-Marlborough,Kiwi Hoops,2024,8,1
+ASSOC-32,Nelson-Marlborough,Kiwi Hoops,2025,18,0
+ASSOC-32,Nelson-Marlborough,Masters & Social,2023,4,1
+ASSOC-32,Nelson-Marlborough,Masters & Social,2024,5,1
+ASSOC-32,Nelson-Marlborough,Masters & Social,2025,7,1
+ASSOC-32,Nelson-Marlborough,Secondary School,2023,13,0
+ASSOC-32,Nelson-Marlborough,Secondary School,2024,17,0
+ASSOC-32,Nelson-Marlborough,Secondary School,2025,22,0
+ASSOC-32,Nelson-Marlborough,Senior Club,2023,4,1
+ASSOC-32,Nelson-Marlborough,Senior Club,2024,6,1
+ASSOC-32,Nelson-Marlborough,Senior Club,2025,7,1
+ASSOC-33,Nelson-Marlborough,3x3 Social,2023,5,1
+ASSOC-33,Nelson-Marlborough,3x3 Social,2024,3,1
+ASSOC-33,Nelson-Marlborough,3x3 Social,2025,7,1
+ASSOC-33,Nelson-Marlborough,Junior League,2023,11,0
+ASSOC-33,Nelson-Marlborough,Junior League,2024,9,1
+ASSOC-33,Nelson-Marlborough,Junior League,2025,16,0
+ASSOC-33,Nelson-Marlborough,Kiwi Hoops,2023,11,0
+ASSOC-33,Nelson-Marlborough,Kiwi Hoops,2024,10,0
+ASSOC-33,Nelson-Marlborough,Kiwi Hoops,2025,9,1
+ASSOC-33,Nelson-Marlborough,Masters & Social,2023,4,1
+ASSOC-33,Nelson-Marlborough,Masters & Social,2024,6,1
+ASSOC-33,Nelson-Marlborough,Masters & Social,2025,7,1
+ASSOC-33,Nelson-Marlborough,Secondary School,2023,12,0
+ASSOC-33,Nelson-Marlborough,Secondary School,2024,15,0
+ASSOC-33,Nelson-Marlborough,Secondary School,2025,15,0
+ASSOC-33,Nelson-Marlborough,Senior Club,2023,6,1
+ASSOC-33,Nelson-Marlborough,Senior Club,2024,10,0
+ASSOC-33,Nelson-Marlborough,Senior Club,2025,11,0
+ASSOC-34,Gisborne,3x3 Social,2023,4,1
+ASSOC-34,Gisborne,3x3 Social,2024,4,1
+ASSOC-34,Gisborne,3x3 Social,2025,4,1
+ASSOC-34,Gisborne,Junior League,2023,6,1
+ASSOC-34,Gisborne,Junior League,2024,8,1
+ASSOC-34,Gisborne,Junior League,2025,7,1
+ASSOC-34,Gisborne,Kiwi Hoops,2023,6,1
+ASSOC-34,Gisborne,Kiwi Hoops,2024,7,1
+ASSOC-34,Gisborne,Kiwi Hoops,2025,8,1
+ASSOC-34,Gisborne,Masters & Social,2023,1,1
+ASSOC-34,Gisborne,Masters & Social,2024,4,1
+ASSOC-34,Gisborne,Masters & Social,2025,7,1
+ASSOC-34,Gisborne,Secondary School,2023,8,1
+ASSOC-34,Gisborne,Secondary School,2024,13,0
+ASSOC-34,Gisborne,Secondary School,2025,14,0
+ASSOC-34,Gisborne,Senior Club,2023,5,1
+ASSOC-34,Gisborne,Senior Club,2024,8,1
+ASSOC-34,Gisborne,Senior Club,2025,13,0
+ASSOC-35,West Coast,3x3 Social,2023,2,1
+ASSOC-35,West Coast,3x3 Social,2025,1,1
+ASSOC-35,West Coast,Junior League,2023,6,1
+ASSOC-35,West Coast,Junior League,2024,9,1
+ASSOC-35,West Coast,Junior League,2025,11,0
+ASSOC-35,West Coast,Kiwi Hoops,2023,5,1
+ASSOC-35,West Coast,Kiwi Hoops,2024,7,1
+ASSOC-35,West Coast,Kiwi Hoops,2025,6,1
+ASSOC-35,West Coast,Masters & Social,2023,1,1
+ASSOC-35,West Coast,Masters & Social,2025,1,1
+ASSOC-35,West Coast,Secondary School,2023,8,1
+ASSOC-35,West Coast,Secondary School,2024,10,0
+ASSOC-35,West Coast,Secondary School,2025,14,0
+ASSOC-35,West Coast,Senior Club,2023,1,1
+ASSOC-35,West Coast,Senior Club,2024,4,1
+ASSOC-35,West Coast,Senior Club,2025,7,1

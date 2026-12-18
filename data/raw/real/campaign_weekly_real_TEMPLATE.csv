@@ -1,0 +1,2 @@
+campaign_id,campaign_name,channel,audience,objective,start_date,end_date,week_start,impressions,clicks,conversions,spend_nzd
+REAL-EXAMPLE,EXAMPLE ROW - DELETE: Example campaign - Instagram reels,Instagram,University students,Registration,2026-10-01,2026-10-29,2026-10-05,12000,340,25,0
