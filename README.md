@@ -1,177 +1,192 @@
 # Basketball Insights Hub
 
-An end-to-end analytics project for community sport: registration data quality, participation, marketing and web funnel, fan survey, ticketing and budget-vs-actual reporting. It pairs a synthetic, reproducible data pipeline with a separate layer of real public New Zealand data, and delivers the results as a SQLite analytic database, an Excel workbook, a Power BI report and a one-page executive brief.
+[![Pipeline & Tests](https://github.com/spar473/basketball-insights-hub/actions/workflows/ci.yml/badge.svg)](https://github.com/spar473/basketball-insights-hub/actions/workflows/ci.yml)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
+![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
+
+An end-to-end community sport analytics pipeline covering registration data quality, participation, marketing and web funnels, fan surveys, ticketing, and budget-vs-actual reporting. It pairs a reproducible synthetic pipeline (scored against a ground-truth defect log) with a walled-off layer of real New Zealand public sport data, delivered as a SQLite star schema, an Excel workbook, a reconciled seven-page Power BI report, and a one-page executive brief.
 
 **Stack:** Python · SQLite / SQL · Power BI · Excel · pytest
 
-> **Data notice.** This is an independent portfolio project. It is not affiliated with, endorsed by or made for Basketball New Zealand, and it uses no Basketball NZ data. Unless a table row says `data_origin = 'real'`, **all data is synthetic (fictional)** and its findings illustrate a method; they are not facts about any organisation. Real public-data results are labelled **REAL**, are kept in separate tables, and are never combined with synthetic numbers in one figure.
+![Executive summary dashboard](images/01_executive.png)
+
+> [!NOTE]
+> **Independent portfolio project — synthetic and real data are kept strictly separate.**
+> This project is not affiliated with, endorsed by, or built with data from Basketball New Zealand. Unless labelled `data_origin = 'real'` (**REAL**), all records are synthetic and demonstrate methodology rather than real organisational results. Synthetic and real layers live in separate tables, are never joined, and never share a figure.
 
 ## Table of Contents
 - [Overview](#overview)
-- [How It Was Built](#how-it-was-built)
-- [Key Features](#key-features)
-- [Results at a Glance](#results-at-a-glance)
+- [Architecture & Data Layers](#architecture--data-layers)
+- [Key Capabilities](#key-capabilities)
+- [Results & Verification](#results--verification)
 - [Dashboard Preview](#dashboard-preview)
 - [Getting Started](#getting-started)
 - [Project Structure](#project-structure)
 - [Documentation](#documentation)
-- [Data Sources and Attribution](#data-sources-and-attribution)
+- [Data Sources & Attribution](#data-sources--attribution)
 - [Limitations](#limitations)
 - [License](#license)
 
 ## Overview
-Sport organisations collect registration, commercial, fan and finance data in separate systems, and the exports are rarely clean. This project builds a realistic stand-in for that situation and works through it end to end:
+Sport organisations collect registration, commercial, fan, and finance data across disconnected systems, and raw exports are rarely clean. This repository models that workflow end to end:
 
-1. **Generate** a messy registration export with *known, recorded defects* (duplicates, invalid emails, inconsistent regions and others).
-2. **Clean and validate** it with a rules-based data-quality framework, then measure how well the rules recover the planted defects.
-3. **Model** the result in a SQLite star schema and answer business questions with 26 SQL queries.
-4. **Report** through an Excel workbook, a seven-page Power BI report and an executive brief, with every dashboard figure reconciled back to an independent SQL result.
+1. **Generate** a seeded, messy registration export containing *known, recorded defects* (exact/fuzzy duplicates, invalid emails, inconsistent regions, impossible dates of birth, and more).
+2. **Clean and validate** it with 14 rules-based data-quality checks, then score rule precision and recall against the ground-truth defect log.
+3. **Model and query** the cleaned tables in a SQLite star schema across 26 analytical SQL queries.
+4. **Deliver and reconcile** outputs across a formula-driven Excel workbook, a seven-page Power BI report, and an executive brief—verifying every dashboard KPI back to independent SQL results.
 
-A second layer applies the same approach to **real public data** (Sport NZ's Active NZ survey, Stats NZ population estimates and the Charities Register). It is deliberately walled off from the synthetic layer.
+A parallel **real public-data layer** (Sport NZ Active NZ 2023 survey tables, Stats NZ population estimates, and the Charities Register) applies the same reporting discipline to genuine public figures while remaining walled off from synthetic tables.
 
-## How It Was Built
-**The pitch.** Real registration, finance and campaign data is internal to an organisation, so it cannot be published. Instead, the project generates a *realistic but fictional* dataset with a known list of planted defects, then shows that the cleaning rules find them. Because the right answer is known, the quality checks can be tested rather than just asserted. Real public data sits alongside it, in separate tables, to show the same reporting approach on numbers that are genuine.
+## Architecture & Data Layers
 
+### Design Rationale
+Real registration, finance, and campaign records are confidential and cannot be published. Rather than using an unrealistically clean toy CSV, this project generates a *seeded fictional export* with an explicit log of planted defects—allowing the cleaning rules to be quantitatively tested (precision and recall) rather than merely asserted. Publicly available New Zealand sport data sits alongside it in isolated tables to demonstrate the same pipeline on real-world aggregates.
+
+```mermaid
+flowchart LR
+    SYN["Synthetic Generator<br/>(fixed seed + defect log)"] --> DQ["14 Data-Quality Rules<br/>(src/quality.py)"]
+    DQ --> DB[("SQLite Star Schema<br/>db/insights.sqlite")]
+    REAL["Real Public Aggregates<br/>(Sport NZ, Stats NZ, Charities)"] --> DB
+    DB --> SQL["26 Analytical SQL Queries<br/>(sql/analysis.sql)"]
+    SQL --> BI["26 Power BI CSVs +<br/>Reconciliation Targets"]
+    SQL --> XL["Excel Workbook<br/>(406 formulas)"]
+    BI --> PBI["Power BI Report<br/>(7 pages, Okabe-Ito theme)"]
+    SQL --> DOCS["Executive Brief &<br/>Data Dictionary"]
+    DB --> TEST["49 Automated Tests<br/>(pytest)"]
 ```
-generate synthetic data (seeded)        real public aggregates (Sport NZ, Stats NZ, Charities Register)
-        |  + ground-truth defect log              |
-        v                                         v
-  14 data-quality rules  -->  SQLite star schema  <--  real tables (kept separate, never joined)
-                                   |
-                  26 SQL queries --+--> 26 Power BI CSVs, reconciliation targets, data dictionary
-                                   |
-        Excel workbook  |  Power BI report (7 pages)  |  executive brief  |  49 tests
-```
 
-### What is synthetic and what is real
-| | Synthetic | Real |
+### Synthetic vs. Real Layers
+| | Synthetic Layer | Real Public-Data Layer |
 |---|---|---|
-| **Covers** | Registrations (about 23,100 raw rows, seasons 2023 to 2025, 35 associations in 14 regions, 6 programmes), web sessions, campaigns, fan survey, ticket sales, events and finance ledger | Basketball participation rates and player profile (2017 to 2023), regional population estimates, and income and expenditure for 8 regional basketball charities |
-| **Where it comes from** | Generated by `src/generate_synthetic.py` | Sport NZ Active NZ 2023 survey tables (fieldwork by Verian), Stats NZ population estimates (via figure.nz), and Charities Services' public Charities Register |
-| **Stored in** | `data/raw/synthetic/` | `data/raw/real/` (derived aggregates only; no personal data) |
-| **Label in the database** | `data_origin = 'synthetic'` | `data_origin = 'real'` |
-| **Used for** | Demonstrating the method: data quality, funnel, finance and reconciliation | Real-world context pages (6 and 7 in Power BI) and queries q23 to q26 |
+| **Scope** | Registrations (~23,100 raw rows, seasons 2023–2025, 35 associations, 14 regions, 6 programmes), web sessions, campaigns, fan survey, ticket sales, events, and finance ledger | Basketball participation rates and player profile (2017–2023), regional population estimates, and income/expenditure for 8 regional basketball charities |
+| **Source** | Generated by [`src/generate_synthetic.py`](src/generate_synthetic.py) (fixed seed `20261211`) | Sport NZ Active NZ 2023 survey tables (fieldwork by Verian), Stats NZ population estimates (via figure.nz), and Charities Services' public Charities Register |
+| **Raw location** | `data/raw/synthetic/` (plus `_validation/defect_log_groundtruth.csv`, unread by DQ rules) | `data/raw/real/` (derived aggregates only; no personal data) |
+| **Database flag** | `data_origin = 'synthetic'` | `data_origin = 'real'` |
+| **Outputs** | DQ validation, funnel, retention, ticketing, finance, reconciliation (Power BI pages 1–5; queries q01–q22) | Real-world context benchmarks (Power BI pages 6–7; queries q23–q26) |
 
-The two layers are never joined and never share a figure. Every Power BI page and table carries a visible SYNTHETIC or REAL label.
+- **Synthetic generation details:** Associations follow rough regional weights, programmes carry realistic age bands, fees, and retention curves, and participants carry over across seasons. Every planted defect is recorded in `data/raw/synthetic/_validation/defect_log_groundtruth.csv` strictly for scoring rule precision and recall. Names, emails, and figures are fictional draws.
+- **Real public-data adapters:** Dedicated loaders in [`src/real_active_nz.py`](src/real_active_nz.py) and [`src/real_adapters.py`](src/real_adapters.py) validate schemas loudly on load and enforce isolation from synthetic tables (verified by automated tests). An optional schema template (`data/raw/real/campaign_weekly_real_TEMPLATE.csv`) is also included as a drop-in hook for aggregate campaign data.
 
-### How the synthetic data is generated
-- **Seeded and reproducible.** A fixed random seed (`20261211`) means every run produces identical data, so results and tests are stable.
-- **Realistic structure.** Associations are sized by a rough regional weighting, programmes have age bands, fees and retention rates, people carry over between seasons, and the web, campaign, ticketing, survey and finance tables are drawn from seeded distributions. These are modelling assumptions, not measurements.
-- **Planted defects with a ground-truth log.** The registration export is deliberately messy: duplicate registrations (exact, fuzzy and across associations), missing, impossible or badly formatted dates of birth, ages that do not fit the programme, non-standard or wrong regions, invalid emails, blank consent, out-of-season dates, inconsistent gender values and fee outliers. Every injected defect is written to `data/raw/synthetic/_validation/defect_log_groundtruth.csv`, which the quality rules never read. It is used only to score them (precision and recall per rule).
-- **Fictional by design.** Names, emails, counts and money are random draws, and nothing in it describes any real organisation or person.
-
-### Where the real data comes from
-- **Sport NZ, Active NZ 2023 (Sports and Activities tables):** national participation rates for basketball and nine other team ball sports, plus a profile of basketball players by gender, age group and Regional Sports Trust. Only derived aggregates are committed, each citing its source cell.
-- **Stats NZ:** estimated resident population by region, age group and sex, used to scale survey rates into approximate player counts (shown only for 2018 and 2023, where a population year exists).
-- **Charities Register (Charities Services, DIA):** total income and expenditure for 8 regional basketball charities (77 annual returns), read from public register pages. Marked `check_status = not_checked`; indicative only.
-
-Full provenance, access dates and terms are in [`docs/source_register.csv`](docs/source_register.csv).
-
-## Key Features
-| Area | What is included |
+## Key Capabilities
+| Area | Implementation |
 |---|---|
-| Data quality and governance | 14 validation rules in `src/quality.py`, per-rule precision and recall in `reports/dq_rule_validation.csv`, headline duplicate-detection figures in `reports/dq_duplicate_detection_overall.csv`, and a privacy note (`docs/privacy_and_governance.md`) |
-| SQL analytics | Star schema (`sql/schema.sql`) and 26 queries (`sql/analysis.sql`) using joins, aggregations and window functions |
-| Real public data | Adapters and extractors in `src/real_active_nz.py` and `src/real_adapters.py`; queries q23 to q26; Power BI pages 6 and 7 |
-| Excel | `excel/Basketball_Insights_Workbook.xlsx`, formula-driven (406 formulas) |
-| Power BI | `powerbi/Basketball_Insights_final.pbix` (Home plus six report pages), Okabe-Ito colour-blind-safe theme, model and measure notes in `powerbi/BUILD_SPEC.md` |
-| Reconciliation | 20 report figures checked against independent SQL results (`powerbi/reconciliation_targets.csv`, all PASS) |
-| Web, campaign and CRM analytics | Queries q09 to q13: attribution, contactable audience, registration funnel by device |
-| Finance reporting | Queries q18 to q20: budget-vs-actual variance with favourable/unfavourable logic and ledger reconciliation |
-| Documentation | Requirements and UAT, KPI definitions, data dictionary (18 tables), dashboard guide, one-page executive brief |
-| Testing | 49 automated tests; the pipeline is deterministic (fixed seed) |
+| **Data quality & governance** | 14 validation rules in [`src/quality.py`](src/quality.py), per-rule precision/recall (`reports/dq_rule_validation.csv`), headline duplicate metrics (`reports/dq_duplicate_detection_overall.csv`), salted-hash `person_key`, small-number suppression, and [`docs/privacy_and_governance.md`](docs/privacy_and_governance.md) |
+| **SQL analytics** | Star schema ([`sql/schema.sql`](sql/schema.sql)) and 26 reporting queries ([`sql/analysis.sql`](sql/analysis.sql)) using CTEs, joins, aggregations, and window functions |
+| **Real public data** | Schema-validated adapters ([`src/real_active_nz.py`](src/real_active_nz.py), [`src/real_adapters.py`](src/real_adapters.py)), queries q23–q26, and isolated Power BI context pages |
+| **Power BI reporting** | [`powerbi/Basketball_Insights_Hub.pbix`](powerbi/Basketball_Insights_Hub.pbix) (Home + 6 report pages), Okabe-Ito colour-blind-safe theme ([`powerbi/theme_okabe_ito.json`](powerbi/theme_okabe_ito.json)), and full rebuild spec ([`powerbi/BUILD_SPEC.md`](powerbi/BUILD_SPEC.md)) |
+| **BI-to-SQL reconciliation** | All 20 headline KPIs in [`powerbi/reconciliation_targets.csv`](powerbi/reconciliation_targets.csv) verified via DAX against independent SQL outputs (**20/20 PASS**) |
+| **Excel reporting** | Formula-driven workbook ([`excel/Basketball_Insights_Workbook.xlsx`](excel/Basketball_Insights_Workbook.xlsx), 406 formulas) generated programmatically via `openpyxl` |
+| **Marketing, web & finance** | Attribution, contactable audience, device conversion funnel (q09–q13), and budget-vs-actual variance with favourable/unfavourable logic and ticketing ledger reconciliation (q18–q20) |
+| **Testing & documentation** | 49 `pytest` tests (`48 passed, 1 skipped` out-of-the-box) run on every push via GitHub Actions; full UAT, KPI definitions, data dictionary (18 tables), and executive brief |
 
-## Results at a Glance
-**Synthetic data (method demonstration)**
-- An unchecked export **overstated 2025 registrations by 3.5%** (9,895 rows vs 9,559 unique registrations); year-on-year growth is 25.6%.
-- The duplicate rules found **99.6% of injected duplicates with 99.2% precision** (733 of 736). Simple field rules matched the injected defects almost exactly, which shows the code works, not that real data has no other problems.
-- **61%** of registrations are contactable (consent recorded and a valid email).
-- Mobile is **57% of web sessions** but completes registration **52%** of the time vs **72%** on desktop.
+## Results & Verification
 
-**REAL: Active NZ 2023 survey (Sport NZ), national figures**
-- **11.9%** of young people aged 5 to 17 played basketball in the last 7 days. Adults: **4.8%** in the last 12 months and **1.3%** in the last 7 days.
-- Basketball ranks **2nd of ten team ball sports** for young people and for adults over 12 months, and ties netball for 2nd over 7 days.
-- Roughly **103,000** young people (96,000 to 111,000) and **193,000** adults (180,000 to 207,000). These are survey rates multiplied by Stats NZ population, with a stated assumption for splitting the 15 to 19 age band; the interval reflects sampling error only.
-- Among basketball players, **75% of young people and 81% of adults are male** (a share of players, not a participation rate).
+### Pipeline Verification
+- **Duplicate detection:** Recovered **99.6%** of planted duplicates at **99.2% precision** (733 of 736). Single-field validation rules matched planted defects almost exactly, confirming rule correctness on known failure modes.
+- **Dashboard reconciliation:** All **20/20** target metrics in `powerbi/reconciliation_targets.csv` match SQL outputs via DAX queries (counts exact to the unit; percentages to 1 decimal place; currency within tolerance).
+- **Automated testing:** Reproducible end-to-end build (`python run_all.py`) with 49 automated tests covering DQ logic, real/synthetic isolation, schema validation, and query accuracy.
+
+### Headline Findings — Synthetic Layer *(method demonstration)*
+- An unchecked export **overstated 2025 registrations by 3.5%** (9,895 raw rows vs. 9,559 unique registrations); year-on-year growth is **25.6%**.
+- **61%** of registrations are contactable (explicit marketing consent + valid email).
+- Mobile accounts for **57% of web sessions** but completes registration **52%** of the time vs. **72%** on desktop.
+
+### Headline Findings — **REAL** Public Data *(Sport NZ Active NZ 2023, national)*
+- **11.9%** of young people (ages 5–17) played basketball in the last 7 days; among adults, **4.8%** played in the last 12 months and **1.3%** in the last 7 days.
+- Basketball ranks **2nd of 10 team ball sports** for young people (7 days) and adults (12 months), and ties netball for 2nd among adults (7 days).
+- Scaling survey rates by Stats NZ population yields approximately **103,000 young people** (96,000–111,000) and **193,000 adults** (180,000–207,000) in 2023 *(uses an explicit 60/40 split on the 15–19 age band; intervals reflect sampling error only)*.
+- Among basketball players, **75% of young people and 81% of adults are male** *(share of players, not a participation rate)*.
 
 ## Dashboard Preview
-Synthetic-data pages carry a footer saying so, and the two real-data pages are labelled as real. Every page footer states that it is not Basketball New Zealand data.
+Every Power BI page carries an explicit **SYNTHETIC DATA** or **REAL PUBLIC DATA** banner and footer. The Executive Summary is shown above; below is the real-world benchmark page followed by all remaining pages.
 
-**Home and read-me**
-![Home page](images/00_home.png)
-
-**Executive summary (SYNTHETIC)**
-![Executive summary](images/01_executive.png)
-
-**Participation and data quality (SYNTHETIC)**
-![Participation and data quality](images/02_participation_dq.png)
-
-**Marketing, web and fans (SYNTHETIC)**
-![Marketing, web and fans](images/03_marketing_web_fans.png)
-
-**Finance (SYNTHETIC)**
-![Finance](images/04_finance.png)
-
-**Real-world context A (REAL)**
-![Real-world context A](images/05_real_context_a.png)
-
-**Real-world context B (REAL)**
+**Real-world context B (REAL — Active NZ 2023 & Stats NZ)**
 ![Real-world context B](images/06_real_context_b.png)
 
+<details>
+<summary><strong>View all remaining dashboard pages (5 screenshots)</strong></summary>
+
+#### Home and read-me
+![Home page](images/00_home.png)
+
+#### Participation and data quality (SYNTHETIC)
+![Participation and data quality](images/02_participation_dq.png)
+
+#### Marketing, web and fans (SYNTHETIC)
+![Marketing, web and fans](images/03_marketing_web_fans.png)
+
+#### Finance (SYNTHETIC)
+![Finance](images/04_finance.png)
+
+#### Real-world context A (REAL — Charities Register)
+![Real-world context A](images/05_real_context_a.png)
+
+</details>
+
 ## Getting Started
+
 ### Prerequisites
-- Python 3.10 or later (developed on 3.13)
-- Power BI Desktop (Windows), only to open the report
-- Excel, only to view the workbook
+- **Python 3.10+** (developed and tested in CI on Python 3.13)
+- **Power BI Desktop** (Windows), optional — only needed to open the `.pbix` report
+- **Microsoft Excel**, optional — only needed to open the `.xlsx` workbook
 
 ### Run the pipeline
 ```bash
-python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
+python -m venv .venv
+source .venv/bin/activate          # Windows PowerShell: .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 python run_all.py
 ```
-`run_all.py` generates the data, cleans and loads SQLite, runs the 26 queries, exports the Power BI CSVs, reconciliation targets and data dictionary, builds the Excel workbook and runs the tests. It is deterministic and should finish with `48 passed, 1 skipped`. The skipped test compares the extractor against the Active NZ workbook, which is not distributed (see [Data Sources and Attribution](#data-sources-and-attribution)).
 
-### Open the Power BI report
-Open `powerbi/Basketball_Insights_final.pbix` in Power BI Desktop. The file was saved with data-source paths from the author's machine (`C:\Users\User\Documents\basketball-insights-hub\powerbi\data\`), so point the sources at your local `powerbi/data/` folder when prompted (Transform data > Data source settings). `powerbi/BUILD_SPEC.md` describes how to rebuild the model and measures from scratch. The Excel workbook is saved without cached values; Excel calculates when it opens.
+`run_all.py` runs the full deterministic build: generates synthetic data, cleans and loads `db/insights.sqlite`, executes all 26 SQL queries, exports the Power BI CSVs, writes reconciliation targets and the data dictionary, builds the Excel workbook, and runs the test suite.
+
+Expected test summary: `48 passed, 1 skipped`. The single skipped test compares the committed Active NZ CSV extracts against the raw source workbook, which is intentionally excluded from this repository (see [Data Sources & Attribution](#data-sources--attribution)).
+
+### Open the Power BI report & Excel workbook
+- **Power BI:** Open `powerbi/Basketball_Insights_Hub.pbix` in Power BI Desktop and repoint the CSV data sources to your local `powerbi/data/` folder when prompted (**Transform data → Data source settings**). See [`powerbi/BUILD_SPEC.md`](powerbi/BUILD_SPEC.md) for full model, DAX measure, and rebuild details.
+- **Excel:** Open `excel/Basketball_Insights_Workbook.xlsx`. Formulas are saved without cached values, so Excel recalculates automatically on open.
 
 ## Project Structure
-```
-data/raw/synthetic/   fictional source files (+ _validation/ ground-truth defect log, never read by the rules)
-data/raw/real/        derived aggregates from public sources (see its README)
-src/                  generation, quality rules, database build, queries, BI export, workbook, real-data adapters
-sql/                  schema.sql, analysis.sql
-db/insights.sqlite    analytic database, rebuilt by run_all.py (no names, emails or dates of birth)
-reports/              rule validation, issue detail, query results
-excel/                reporting workbook
-powerbi/              report (.pbix), BUILD_SPEC.md, theme, 26 data CSVs, reconciliation_targets.csv
-docs/                 KPI definitions, data dictionary, requirements and UAT, privacy note, brief, source register
-tests/                49 automated tests
-images/               dashboard screenshots
+> Generated CSVs and the Excel workbook are committed intentionally so reviewers can inspect pipeline outputs directly on GitHub without running Python locally.
+
+```text
+.github/workflows/    CI workflow running the full pipeline and test suite on push
+data/raw/synthetic/   Fictional source files (+ _validation/ ground-truth defect log, never read by DQ rules)
+data/raw/real/        Derived public-data aggregates and optional campaign schema template (see its README)
+src/                  Data generation, DQ rules, DB build, query runner, BI export, Excel builder, real-data adapters
+sql/                  schema.sql (star schema) and analysis.sql (26 analytical queries)
+db/insights.sqlite    Analytic database rebuilt by run_all.py (git-ignored; contains no names, emails, or DOBs)
+reports/              DQ rule validation, issue detail, and 26 SQL query result CSVs
+excel/                Formula-driven reporting workbook (.xlsx)
+powerbi/              Power BI report (.pbix), BUILD_SPEC.md, Okabe-Ito theme, 26 CSVs, reconciliation_targets.csv
+docs/                 Executive brief, KPI definitions, data dictionary, requirements/UAT, privacy note, source register
+tests/                49 automated pytest checks
+images/               Dashboard page screenshots
 ```
 
 ## Documentation
-- [`docs/executive_brief.md`](docs/executive_brief.md): one-page summary for a non-technical reader
-- [`docs/kpi_definitions.md`](docs/kpi_definitions.md): how each KPI is calculated
-- [`docs/data_dictionary.md`](docs/data_dictionary.md): the 18 tables and their columns
-- [`docs/requirements_and_uat.md`](docs/requirements_and_uat.md): requirements, stakeholder needs and acceptance checks
-- [`docs/how_to_read_the_dashboard.md`](docs/how_to_read_the_dashboard.md): guide for report users
-- [`docs/privacy_and_governance.md`](docs/privacy_and_governance.md): handling of personal data
-- [`docs/source_register.csv`](docs/source_register.csv): every source with access dates and terms
+- [`docs/executive_brief.md`](docs/executive_brief.md) — one-page summary written for non-technical leadership
+- [`docs/kpi_definitions.md`](docs/kpi_definitions.md) — exact calculation rules for each KPI
+- [`docs/data_dictionary.md`](docs/data_dictionary.md) — generated schema reference for all 18 tables
+- [`docs/requirements_and_uat.md`](docs/requirements_and_uat.md) — stakeholder requirements and user acceptance checks
+- [`docs/how_to_read_the_dashboard.md`](docs/how_to_read_the_dashboard.md) — end-user guide to navigating the report
+- [`docs/privacy_and_governance.md`](docs/privacy_and_governance.md) — privacy-by-design controls and production checklist
+- [`docs/source_register.csv`](docs/source_register.csv) — source provenance, access dates, and licence notes
 
-## Data Sources and Attribution
-All sources are listed, with access dates and terms, in `docs/source_register.csv`.
-- **Active NZ 2023, Sports and Activities tables:** Sport NZ; fieldwork by Verian. Only derived aggregates are included (`active_nz_rates_extract.csv`, `active_nz_profile_extract.csv`), each row citing its source cell. The original workbook carries a Verian "confidential and proprietary" notice and is **not** included in this repository. Reuse terms for these aggregates have not yet been confirmed with Sport NZ.
-- **Estimated resident population by region, age group and sex:** Stats NZ (via figure.nz). 2025 values are provisional.
-- **Charities Register:** Charities Services (DIA). Income and expenditure for 8 regional basketball charities (77 annual returns), read from public register pages. These figures are marked `check_status = not_checked` and should be treated as indicative only.
+## Data Sources & Attribution
+Full source details, access dates, and terms are documented in [`docs/source_register.csv`](docs/source_register.csv):
+
+- **Sport NZ — Active NZ 2023 (Sports and Activities tables; fieldwork by Verian):** Only minimal derived national aggregates are included (`active_nz_rates_extract.csv`, `active_nz_profile_extract.csv`), each row citing its source cell. The original workbook carries a Verian proprietary notice and is **excluded** from this repository. Confirm reuse terms with Sport NZ (`Policy@sportnz.org.nz`) before any non-portfolio or commercial reuse.
+- **Stats NZ (via figure.nz):** Estimated resident population by region, age group, and sex at 30 June (2025 boundaries; 2025 values are provisional).
+- **Charities Services (DIA) — Charities Register:** Total income and expenditure for 8 regional basketball charities (77 annual returns) collected from public register pages. Rows are marked `check_status = not_checked` and should be treated as indicative until independently verified against live filings.
 
 ## Limitations
-- **Synthetic data.** The defects are ones I imagined; real exports will have problems this project does not. The generator seeds some effects (for example the mobile completion gap), so synthetic findings demonstrate the method rather than discover anything.
-- **Reconciliation.** All 20 expected values in `powerbi/reconciliation_targets.csv` were compared with the report using DAX queries and pass (counts to the unit, percentages to one decimal place). One difference is worth knowing: Power BI sums unrounded ledger values (43,117.30) while the SQL query rounds each category to whole dollars first (43,116), a $1.30 difference inside the $2 tolerance (check UAT-19).
-- **Report scope.** Finance figures cover calendar 2025 only and do not respond to the Season slicer. The Retention chart is blank when 2025 is selected because retention cannot yet be measured for the latest season (the page says so). Tooltips are Power BI defaults.
-- **Real-data limits.** Active NZ rates are survey estimates with sampling error, and the confidence intervals use unweighted bases, so they understate uncertainty. There was no 2020 survey. Population estimates exist only for some years, so player counts are shown only for 2018 and 2023. The regional profile is a share of players, not a regional participation rate.
-- **Scope.** The registration platform and CRM are simulated through exports. There is no live platform integration and no live campaign data; attribution and ROI use platform-reported conversions and an assumed value per registration.
-- **Person matching** uses name and date of birth, which fails for twins, name changes and typos; fuzzy duplicates should get human review before exclusion.
+- **Synthetic scope:** Injected defects represent common sports-registration failure modes rather than an exhaustive taxonomy; production exports will introduce novel anomalies. Effects such as the mobile completion gap are seeded by the generator to illustrate analytical methodology rather than real-world discovery.
+- **Rounding nuance in reconciliation:** While all 20 DAX reconciliation checks pass, Power BI sums unrounded ledger values (`43,117.30`) whereas the SQL query rounds each category to whole dollars first (`43,116`), creating a `$1.30` variance within the `$2` tolerance (check UAT-19).
+- **Report slicer scope:** Finance figures cover calendar 2025 only and are intentionally unaffected by the Season slicer. Retention is blank when `2025` is selected because a following season does not yet exist (noted directly on the report page). Tooltips use Power BI defaults.
+- **Real-data constraints:** Active NZ rates are survey estimates with sampling error, and displayed confidence intervals use unweighted bases (understating true variance). No survey ran in 2020. Population denominators exist only for census/benchmark years, so estimated player counts are restricted to 2018 and 2023. The regional profile shows the share of players rather than a regional participation rate.
+- **Platform integration & attribution:** Registration and CRM systems are simulated via exports rather than live APIs; campaign ROI relies on platform-reported conversions and an assumed value per registration.
+- **Entity resolution:** Person matching uses name and date of birth, which is vulnerable to twins, name changes, and typos; fuzzy matches (`DQ03`) should pass through human review prior to exclusion.
 
 ## License
-Code and documentation are released under the MIT License (see [`LICENSE`](LICENSE)). Data under `data/raw/real/` remains subject to the terms of its original publishers (Sport NZ and Verian, Stats NZ, Charities Services); synthetic data is free to reuse.
+Code and documentation are released under the MIT License ([`LICENSE`](LICENSE)). Synthetic data is free to reuse. Public-data extracts under `data/raw/real/` remain subject to the terms of their respective publishers (Sport NZ / Verian, Stats NZ, and Charities Services).

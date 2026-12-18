@@ -69,7 +69,7 @@ def test_exact_duplicate_is_excluded_and_original_kept():
 
 
 # ------------------------------------------------------- pipeline / database
-@pytest.fixture(scope="session")
+@pytest.fixture(scope="module")
 def db():
     if not (SYN / "registrations_export_raw.csv").exists():
         pytest.skip("synthetic data not generated; run src/generate_synthetic.py")

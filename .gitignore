@@ -15,16 +15,12 @@ data/raw/real/campaign_weekly_real.csv
 data/raw/real/ga4_*.csv
 data/raw/real/*.xlsx
 
-# Power BI autosaves; only the final report is published (older versions and test copies live in archive/)
+# Power BI autosaves; only the published report is tracked
 *.pbi~
 powerbi/*.pbix
-!powerbi/Basketball_Insights_final.pbix
+!powerbi/Basketball_Insights_Hub.pbix
 
-# Local archive: superseded reports, raw screenshots, old images
+# Local archive
 archive/
 
-# Private working notes (application planning and interview prep)
-docs/PLAN.md
-docs/jd_evidence_map.md
-
-# Ground-truth defect log is committed on purpose (it is how the rules are validated).
+# Ground-truth defect log is committed intentionally to validate DQ rules.

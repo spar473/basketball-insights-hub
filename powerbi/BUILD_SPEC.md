@@ -158,5 +158,5 @@ Notes:
 
 ## 5. Evidence to export
 - `images/00_home.png` ... `images/06_real_context_b.png` (screenshots, slicers reset).
-- Save the `.pbix` as `powerbi/Basketball_Insights_final.pbix` (it is a binary; commit via Git LFS or attach to a GitHub release if over 100 MB; this one should be small).
+- Save the `.pbix` as `powerbi/Basketball_Insights_Hub.pbix` (it is a binary; commit via Git LFS or attach to a GitHub release if over 100 MB; this one should be small).
 - 2-minute screen recording (Windows Game Bar `Win+G`, or Loom): one page per 30 seconds, finishing on "what I'd do first if this were real".
